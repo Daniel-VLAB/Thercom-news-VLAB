@@ -30,10 +30,10 @@ def fetch_news(keywords: list[str]) -> str:
     seen_titles = set()
 
     for kw in keywords:
-    url = (
-        f"https://news.google.com/rss/search?"
-        f"q={quote(kw)}+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
-    )
+        url = (
+            f"https://news.google.com/rss/search?"
+            f"q={quote(kw)}+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
+        )
         feed = feedparser.parse(url)
         items = []
         for entry in feed.entries[:MAX_ARTICLES_PER_KEYWORD]:

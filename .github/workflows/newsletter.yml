@@ -1,8 +1,8 @@
-name: 2-Day News Radar Page
+name: Daily News Radar Page
 
 on:
   schedule:
-    - cron: "0 7 */2 * *"
+    - cron: "0 7 * * *"
   workflow_dispatch:
 
 permissions:

@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "pillar": "innovation",
+    "title": "Alex Stefanov secures €3 million for AI project to protect power grids against cyber attacks - TU Delft",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRnBwR3RmWXVjRlVSWkhjQWtqa2NOdERUWDdRTkVhX1BXR2xlU09Yd3pZNFFkQkxIWHVaVTdwSkNGQ2F0N2NsVWdmNHZyLXZEOWUxeXQ3Nm5oTUZncWhNTWt3SFNybzVITUFINjc4OFhtRlNabDRIWUl1bkpxWlc3VVRLNnpsSEdlRjdDRHNSMVNKckJmVWhUWXRfc0dKajBXckp5TGsyZFlaVjN0RUE?oc=5",
+    "summary": "TU Delft has secured major funding to advance AI-driven protection schemes for decentralized power grids facing cyber threats. Developing resilient digital architectures is essential as intermittent renewables and distributed residential energy assets scale.",
+    "angle": "THERCOM-BRIDGE aligns with Europe's frontier research, engineering AI-enabled energy frameworks that maintain network reliability and operational resilience.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "innovation",
+    "title": "Federated Trees Reached Comparable Error in 17 Rounds on Home-Energy Data - Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc?oc=5",
+    "summary": "New research shows federated tree-based machine learning models achieve high accuracy on home energy forecasting within just 17 training rounds. This decentralized AI technique trains high-performing predictive models without centralizing sensitive household consumption records.",
+    "angle": "This breakthrough mirrors the ODEON and THERCOM-BRIDGE approach to using privacy-preserving federated intelligence for smart thermal and energy management.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "comfort",
+    "title": "German home could cut energy bills up to 76% with solar, batteries, a heat pump, and an EV, study finds - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPam1DSjZTMi1YZG9YOGNuVUtLa2lILUJDNEF0LTVOMUZBWGEzM3ZKVzRFVjB5bjN3S0xZb1k5cVpZZHVXLUROOVhPcWNwbTFTSmxuY0lqTEZMcDA2MXNRbGJDVGlnSUpYTW5xVm5OWGdsUVR2aENUd1ppa2E0aFphaGtiOA?oc=5",
+    "summary": "A German case study demonstrates that co-optimizing domestic clean energy assets can reduce household energy expenditure by up to 76%. Unlocking these massive savings depends on smart coordination between heating comfort and self-generation.",
+    "angle": "THERCOM-BRIDGE provides the open, intelligent energy orchestration that turns complex multi-asset homes into cost-effective, self-balancing ecosystems.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "comfort",
+    "title": "The impact of air-to-air heat pump cooling use on electricity grid demand - Nesta | UK innovation agency for social good",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlNRQ21NVUdCS1hBZjJiMU0zMVpkdE5hMUF2am90MmRmV25MMkRoU3ZqSHJ0bEVvMHhvRmJwaDE5UGV0REV0dkhrcEUydW5EMG5vTkVzLWR6VC1lUkhPU3NMcEtaYkt3bjduRmJoclNueWd0NmJnSjJ5azFfXzVGY0tEcjZRdnpRSTVDX05pSEI5XzBEd1NqOHd5Ykp1YWMwYUpka3huUWxEZw?oc=5",
+    "summary": "Nesta's research explores whether increased summertime cooling through air-to-air heat pumps will create acute grid congestion across the UK. The analysis highlights the dual role of heat pumps in delivering year-round thermal comfort while requiring intelligent load shifting.",
+    "angle": "THERCOM-BRIDGE models heat pump dynamics to deliver peak seasonal indoor comfort while automatically buffering grid strain through smart demand management.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "comfort",
+    "title": "E.ON Next partners with energy platform Amber to offer access to dynamic energy prices - Solar Power Portal",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSktHVlAwdnBkb0JreEM4WnpWVURLU0lkOW9TMmhZdDFBYXBzWnpyQzlPZjQteV9pZklYRHA5LURqV2xUSTBVNWk3R1I5cUF0QUxNU19pd1J0YmlsZEwtRVRWcldmSzRSR0tZaWlkV0w2NHUxTjNWaFFXa2JsRXRleVJ1NWI3MmVMSXRGbmM5VWNRek5vMk1NSXpVbEJKZw?oc=5",
+    "summary": "E.ON Next is rolling out access to real-time wholesale power pricing for UK domestic consumers in collaboration with Amber. This enables householders to optimize flexible loads like heat pumps and home batteries against variable price spikes.",
+    "angle": "Dynamic pricing only works when consumers can automate response without losing thermal comfort, exactly what THERCOM-BRIDGE's user-centric controls achieve.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "privacy",
+    "title": "More than 11,000 Dutch smart homes vulnerable to hacking because of security flaw - NL Times",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXFPYnAzRXpTWHhDT1ZXa1UtdkhFQ0ZMM0FWSDJ3bnRmZE5XQmZ1YmtNX281NUdsMjdEMkJwMXhMZW1xTTdLTmpodVZfT0VGYXVjOXpVLWtWNlppbFl3aFNkSl9KUjdmMFN3RE9xZ0p1a1JUcTRjbnpUaUFobWFxNUpoeThjWEN5d3Bhd29tNA?oc=5",
+    "summary": "Security researchers uncovered significant vulnerabilities leaving thousands of Dutch smart home gateways exposed to remote exploitation. The incident highlights the recurring risks associated with centralized, insecure cloud integrations for domestic energy assets.",
+    "angle": "THERCOM-BRIDGE addresses these vulnerabilities head-on by advocating for secure-by-default, privacy-preserving edge architectures that keep home energy data shielded from external breaches.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "privacy",
+    "title": "One year until EU Cyber Resilience Act deadline, but manufacturers lag on compliance - IOT Insider",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEFNSndnLW5ENzBpd0xPbEozcWlGMDNCNGJVdy01bGMxaVJpbjl4c2JiYWZ0V3JKaUFwSGlnSXdMNmJ3RkdtY3diZlM1QU83YTRlLTFvcDVpRHgyU2puLWVFOUJLLW1kNk5yd1p4U0ZHWVFhZm8wS3paVzMyVmF0WktKOTlqT25maDl3TWZianZRVWZjV3FXcGhQbU1oTWxCeWFZeHA3b2NLbm1SSWotQzZlczFDdm14Y080MjU2RERFUQ?oc=5",
+    "summary": "With EU Cyber Resilience Act enforcement approaching, many connected device manufacturers remain unprepared for strict baseline cybersecurity standards. The legislation mandates security-by-design and transparent vulnerability management across all commercial IoT hardware.",
+    "angle": "As cybersecurity requirements tighten across Europe, THERCOM-BRIDGE embeds robust edge security and data protection into smart energy architecture from day one.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "interop",
+    "title": "Tuya Smart, Conow, and Survoltage Partner to Connect Residential Energy Storage with Energy Flexibility Services in France - PR Newswire UK",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM21BRmxwWldlVkk4c2gyRnlDQk10dVl2akg4bkJyczE0aDlfZ2JDejBEUnpQN1dpZjlsMFB1dUc1RVhudld1eTlzcHhwT1FyVzVCVTJrdW91RVdKVkJHaFJYclVWbkZjWlZvYkpSd0d1XzA3c3B4THp1SndlYUZCSHpva0xTSEJKTGtCeWFFY0dDdnRuVU52VlNydkJUb3lRcURZTXZVT1lIMFplM2tGU1dPQkx0dVZHbWpmZ01OVFBqLVR0clJiN2dQbVRZTmRFb3I1VlVLajFYbFNoNm1MMlZSaDRlMWhxR21pQk1ldnVGT2V4X0tYMkI2MDFOa2h4M194bXhFTUhsdw?oc=5",
+    "summary": "A new partnership in France connects residential battery storage and IoT hardware to national demand-response mechanisms. Bridging consumer-grade hardware with flexibility aggregators proves the growing importance of multi-vendor interoperability.",
+    "angle": "THERCOM-BRIDGE is validating the semantic frameworks that allow behind-the-meter domestic devices to plug directly into grid-level flexibility markets without proprietary friction.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "interop",
+    "title": "Tesla Halts Gen 3 Wall Connector Sales in Europe Ahead of 2027 EU Rules - BASENOR",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnlTWi1nOUMtNTZOWURSd04weS1mQmwtT3JOS2JvZEJPVmtGcnl4NUdQQzl1VGVyLVZBbm5Wa0ZxSVVPTTFzM01DTTQ5UFdFZ0IwRVRoYWpJSjdFTnlpUEM0Q0dXekJYaGw3Q1dKZllDejVGRnFvQ2ktQWRMOTVJN2FJSEhGSmtXTTBwdFllM1NoaFNwYW1oTlIwQUtHMmo0MTRidm40NGdldw?oc=5",
+    "summary": "Anticipated European regulatory mandates are pushing major EV hardware providers to adapt their charging hardware for upcoming open interoperability requirements. Proprietary ecosystems are giving way to standardized smart grid and home communication protocols.",
+    "angle": "This regulatory shift underscores THERCOM-BRIDGE's mission: building an open, interoperable energy ecosystem where consumers never face hardware lock-in.",
+    "date": "2026-12-13"
+  },
+  {
+    "pillar": "interop",
+    "title": "Scaling Interoperable V2X: Bidirectional Charging (UK) - fundsforNGOs - Grants and Resources for Sustainability",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1pXTFlENWdHY0NIUUJyM3FpVXRDX1dZWTMyU3hkTWpWeG9xN0hJQnJ3QjdOTWdyYU9vTTZLSVJBdUExWXR6M001dkhqYVZFM1htTS1hclhwSTBWcE43ZklBVW1kVTFDYmxuUEljMnZycHFWdHRfdDZ0ajdUMjNlUWlCVk16R1F4RV9UVmR5dHdyZTA3clloUVNrNlMzbWZoX1hzZmZ1LUJHQklibS1R0gG0AUFVX3lxTE53bU5yVlRmMmVCd3ZpUm9sak5aOUhqV1VidnlDMDUtNTVzNGFpRFNqdW9ZWFZ6cGV1SEs3cWNqNUl5aGVvaGxpdFFvNzEwaVNMYXFLUXRSM3E5ZEY0UzhiSFNmUGRycWMtMGE4UFdRUzg2eU9IV3l1Rm1sRUgyWnVWaDd2cU5qeEZWM3YxNUpRU3ZXa2h2Z0NkZjJjcWVOLWROQ1lrTEVIbTUzVEsyQXZLRTRVNg?oc=5",
+    "summary": "The UK is targeting funding toward scaling interoperable bidirectional vehicle-to-everything (V2X) infrastructure. Open charging communications standards are critical to enabling electric vehicles to reliably export energy back into homes and the grid.",
+    "angle": "At THERCOM-BRIDGE, we champion open semantic standards like SAREF to ensure bidirectional EV integration works seamlessly alongside domestic heat pumps and smart home systems.",
+    "date": "2026-12-13"
+  }
+]

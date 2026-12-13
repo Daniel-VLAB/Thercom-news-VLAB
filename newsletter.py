@@ -23,7 +23,7 @@ KEYWORDS = [
     '(site:euractiv.com OR site:smart-energy.com OR site:current-news.co.uk) (flexibility OR "heat pump" OR grid OR "smart meter")',
 ]
 
-MAX_ARTICLES_PER_KEYWORD = 6
+MAX_ARTICLES_PER_KEYWORD = 10
 ARCHIVE_PATH = Path("data/archive.json")
 ARCHIVE_DAYS = 30
 
@@ -32,6 +32,24 @@ PILLARS = {
     "privacy": ("Privacy & Security", "Privacy"),
     "comfort": ("Comfort & Empowerment", "Empowerment"),
     "innovation": ("Innovation, Open Source & EU Policy", "Innovation & EU"),
+}
+
+ARTICLE_SCHEMA = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {
+            "pillar": {
+                "type": "STRING",
+                "enum": ["interop", "privacy", "comfort", "innovation"],
+            },
+            "title": {"type": "STRING"},
+            "url": {"type": "STRING"},
+            "summary": {"type": "STRING"},
+            "angle": {"type": "STRING"},
+        },
+        "required": ["pillar", "title", "url", "summary", "angle"],
+    },
 }
 
 
@@ -58,6 +76,7 @@ def save_archive(items: list[dict]) -> None:
 def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
     sections = []
     seen_titles = set(archived_titles)
+    total_fetched = 0
 
     for kw in keywords:
         url = (
@@ -71,23 +90,18 @@ def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
             if norm_title not in seen_titles:
                 seen_titles.add(norm_title)
                 items.append(f"- {entry.title} | {entry.link}")
+                total_fetched += 1
         if items:
             sections.append(f"### Query: {kw}\n" + "\n".join(items))
 
+    print(f"RSS fetched {total_fetched} new headlines across {len(sections)} queries.")
     return "\n\n".join(sections)
 
 
 def curate_articles(raw_news: str) -> list[dict]:
     client = genai.Client()  # Reads GEMINI_API_KEY from environment
     prompt = f"""You are the communications editor for V-LAB's THERCOM-BRIDGE / ODEON smart-energy project.
-Using ONLY the headlines and links below, return a JSON array of the most relevant stories.
-
-Each object in the JSON array MUST have these exact keys:
-- "pillar": one of "interop", "privacy", "comfort", "innovation"
-- "title": exact headline string
-- "url": exact URL string from the input
-- "summary": 1-2 sentence summary of why it matters
-- "angle": one sharp sentence on how V-LAB can connect this to THERCOM-BRIDGE for LinkedIn
+Using ONLY the headlines and links below, select the most relevant stories.
 
 Pillar definitions:
 - "interop": Interoperability & Standards (SAREF, smart home/heat pump standards, protocols)
@@ -98,8 +112,8 @@ Pillar definitions:
 Rules:
 - Select 8 to 12 of the most relevant stories total, balanced across the 4 pillars whenever possible.
 - Prioritize UK and European Union news, regulations, and energy pilots; skip US-only consumer product news unless it introduces a major technical standard.
-- Skip duplicate or off-topic stories.
-- Return ONLY valid JSON (an array of objects). If no stories are relevant, return [].
+- Write a 1-2 sentence "summary" of why each story matters, and a sharp 1-sentence "angle" for LinkedIn connecting it to THERCOM-BRIDGE.
+- Preserve the exact "title" and "url" strings from the input.
 
 Articles:
 {raw_news}
@@ -109,18 +123,24 @@ Articles:
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
+            response_schema=ARTICLE_SCHEMA,
         ),
     )
-    text = response.text.strip()
-    for fence in ("```json", "```"):
-        text = text.replace(fence, "")
-
+    text = (response.text or "").strip()
     try:
-        parsed = json.loads(text.strip())
-    except json.JSONDecodeError:
+        parsed = json.loads(text)
+    except json.JSONDecodeError as e:
+        print(f"JSON decode failed: {e}\nRaw output: {text[:500]}")
         return []
 
+    if isinstance(parsed, dict):
+        for val in parsed.values():
+            if isinstance(val, list):
+                parsed = val
+                break
+
     if not isinstance(parsed, list):
+        print(f"Unexpected JSON type: {type(parsed)}")
         return []
 
     valid = []
@@ -141,6 +161,7 @@ Articles:
             "summary": str(item.get("summary", "")).strip(),
             "angle": str(item.get("angle", "")).strip(),
         })
+    print(f"Gemini curated {len(valid)} articles.")
     return valid
 
 
@@ -225,7 +246,7 @@ def render_page(latest_items: list[dict], past_items: list[dict]) -> str:
     latest_html = render_latest_html(latest_items)
     archive_html = render_archive_html(past_items)
 
-    template = """<!DOCTYPE html>
+    template = r"""<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />

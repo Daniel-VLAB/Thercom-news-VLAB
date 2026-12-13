@@ -9,16 +9,17 @@ from google import genai
 # Mapped to the 4 ODEON / THERCOM-BRIDGE Content Pillars
 KEYWORDS = [
     '"SAREF" OR "SAREF4ENER"',
-    '"smart home" interoperability energy',
-    '"heat pump" OR "smart thermostat" interoperability',
-    '"smart home" "data privacy" OR "data sovereignty"',
-    '"privacy by design" energy OR IoT',
-    'residential "energy flexibility" OR "demand response"',
-    '"bidirectional" home energy',
-    '"federated learning" energy OR "smart grid"',
-    '"Horizon Europe" "smart energy" OR "energy transition"',
-    '"open source" "smart energy" OR "home energy"',
-    '"ODEON" "Horizon Europe" OR energy',
+    '"smart home" interoperability energy (EU OR Europe OR UK)',
+    '"heat pump" OR "smart thermostat" interoperability (EU OR UK OR Europe)',
+    '"smart home" ("data privacy" OR "data sovereignty") (EU OR UK OR GDPR)',
+    '"privacy by design" (energy OR IoT) (EU OR UK)',
+    'residential ("energy flexibility" OR "demand response") (EU OR UK OR Europe)',
+    '"bidirectional" (V2G OR "home energy") (EU OR UK OR Europe)',
+    '"federated learning" (energy OR "smart grid")',
+    '"Horizon Europe" ("smart energy" OR "energy transition" OR "smart buildings")',
+    '"open source" ("smart energy" OR "home energy") (EU OR Europe OR UK)',
+    '"ODEON" ("Horizon Europe" OR energy)',
+    '(site:euractiv.com OR site:smart-energy.com) (flexibility OR "smart home" OR "heat pump" OR interoperability)',
 ]
 
 MAX_ARTICLES_PER_KEYWORD = 4
@@ -29,10 +30,10 @@ def fetch_news(keywords: list[str]) -> str:
     seen_titles = set()
 
     for kw in keywords:
-        url = (
-            f"https://news.google.com/rss/search?"
-            f"q={quote(kw)}+when:2d&hl=en-US&gl=US&ceid=US:en"
-        )
+    url = (
+        f"https://news.google.com/rss/search?"
+        f"q={quote(kw)}+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
+    )
         feed = feedparser.parse(url)
         items = []
         for entry in feed.entries[:MAX_ARTICLES_PER_KEYWORD]:

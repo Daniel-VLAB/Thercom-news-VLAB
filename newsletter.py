@@ -454,7 +454,7 @@ def render_page(body_html: str) -> str:
       <div>
         <div class="eyebrow"><span class="dot"></span> V-LAB &middot; Horizon Europe ODEON</div>
         <h1>THERCOM-BRIDGE News Radar</h1>
-        <div class="meta">Auto-updated every 2 days &middot; Last refresh: {updated}</div>
+        <div class="meta">Auto-updated daily &middot; Last refresh: {updated}</div>
       </div>
       <button class="theme-btn" id="themeToggle" type="button">Light mode</button>
     </header>

@@ -85,7 +85,7 @@ def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
     total_fetched = 0
 
     for kw in keywords:
-        query = f"({kw}) when:{MAX_AGE_DAYS}d"
+        query = f"{kw} when:{MAX_AGE_DAYS}d"
         url = (
             f"https://news.google.com/rss/search?"
             f"q={quote(query)}&hl=en-GB&gl=GB&ceid=GB:en"

@@ -5,7 +5,7 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit, urlunsplit
 
 import feedparser
 from google import genai
@@ -67,6 +67,17 @@ ARTICLE_SCHEMA = {
 }
 
 
+def _normalize_title(title: str) -> str:
+    cleaned = re.sub(r"\s+[-–—|]\s+[^-–—|]+$", "", title.strip())
+    return re.sub(r"\s+", " ", cleaned).strip().lower()
+
+
+def _normalize_url(url: str) -> str:
+    parts = urlsplit(url.strip())
+    clean_path = parts.path.rstrip("/")
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), clean_path, "", ""))
+
+
 def load_archive() -> list[dict]:
     if not ARCHIVE_PATH.exists():
         return []
@@ -87,9 +98,14 @@ def save_archive(items: list[dict]) -> None:
     )
 
 
-def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
+def fetch_news(
+    keywords: list[str],
+    archived_titles: set[str],
+    archived_urls: set[str] | None = None,
+) -> str:
     sections = []
-    seen_titles = set(archived_titles)
+    seen_titles = {_normalize_title(t) for t in archived_titles}
+    seen_urls = {_normalize_url(u) for u in (archived_urls or set()) if u}
     cutoff_dt = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     total_fetched = 0
 
@@ -117,9 +133,12 @@ def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
         for pub_dt, entry in fresh_entries:
             if len(items) >= MAX_ARTICLES_PER_KEYWORD:
                 break
-            norm_title = entry.title.strip().lower()
-            if norm_title not in seen_titles:
+            norm_title = _normalize_title(entry.title)
+            norm_url = _normalize_url(entry.link)
+            if norm_title not in seen_titles and (not norm_url or norm_url not in seen_urls):
                 seen_titles.add(norm_title)
+                if norm_url:
+                    seen_urls.add(norm_url)
                 pub_str = pub_dt.strftime("%Y-%m-%d")
                 items.append(f"- [{pub_str}] {entry.title} | {entry.link}")
                 total_fetched += 1
@@ -151,6 +170,8 @@ def _infer_pillar_from_query(query: str) -> str:
 
 def _fallback_from_raw_news(raw_news: str, limit: int = 10) -> list[dict]:
     fallback_items: list[dict] = []
+    seen_titles: set[str] = set()
+    seen_urls: set[str] = set()
     current_pillar = "innovation"
     line_pattern = re.compile(r"^-\s*\[\d{4}-\d{2}-\d{2}\]\s*(.+?)\s*\|\s*(https?://\S+)\s*$")
 
@@ -163,6 +184,13 @@ def _fallback_from_raw_news(raw_news: str, limit: int = 10) -> list[dict]:
         if not match:
             continue
         title, url = match.group(1).strip(), match.group(2).strip()
+        nt = _normalize_title(title)
+        nu = _normalize_url(url)
+        if nt in seen_titles or (nu and nu in seen_urls):
+            continue
+        seen_titles.add(nt)
+        if nu:
+            seen_urls.add(nu)
         fallback_items.append({
             "pillar": current_pillar,
             "title": title,
@@ -214,7 +242,6 @@ Articles:
                 break
             except Exception as exc:
                 if not _is_retryable_error(exc):
-                    # e.g., if a preview model ID returns 404/400, move to the next model
                     print(f"Model {model_name} failed with non-retryable error: {exc}")
                     break
                 if attempt < max_attempts_per_model:
@@ -250,6 +277,8 @@ Articles:
         return _fallback_from_raw_news(raw_news)
 
     valid = []
+    seen_curated_titles: set[str] = set()
+    seen_curated_urls: set[str] = set()
     for item in parsed:
         if not isinstance(item, dict):
             continue
@@ -257,6 +286,13 @@ Articles:
         url = str(item.get("url", "")).strip()
         if not title or not url:
             continue
+        nt = _normalize_title(title)
+        nu = _normalize_url(url)
+        if nt in seen_curated_titles or (nu and nu in seen_curated_urls):
+            continue
+        seen_curated_titles.add(nt)
+        if nu:
+            seen_curated_urls.add(nu)
         pillar = item.get("pillar", "innovation")
         if pillar not in PILLARS:
             pillar = "innovation"
@@ -824,16 +860,32 @@ def render_page(latest_items: list[dict], past_items: list[dict]) -> str:
 
 if __name__ == "__main__":
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    archive = load_archive()
-    archived_titles = {item["title"].strip().lower() for item in archive}
+    raw_archive = load_archive()
 
-    raw_news = fetch_news(KEYWORDS, archived_titles)
+    deduped_archive: list[dict] = []
+    archived_titles: set[str] = set()
+    archived_urls: set[str] = set()
+    for item in raw_archive:
+        nt = _normalize_title(item.get("title", ""))
+        nu = _normalize_url(item.get("url", ""))
+        if not nt or nt in archived_titles or (nu and nu in archived_urls):
+            continue
+        archived_titles.add(nt)
+        if nu:
+            archived_urls.add(nu)
+        deduped_archive.append(item)
+    archive = deduped_archive
+
+    raw_news = fetch_news(KEYWORDS, archived_titles, archived_urls)
     new_items = curate_articles(raw_news) if raw_news else []
 
     for item in new_items:
-        norm = item["title"].strip().lower()
-        if norm not in archived_titles:
-            archived_titles.add(norm)
+        nt = _normalize_title(item["title"])
+        nu = _normalize_url(item["url"])
+        if nt and nt not in archived_titles and (not nu or nu not in archived_urls):
+            archived_titles.add(nt)
+            if nu:
+                archived_urls.add(nu)
             item["date"] = today
             archive.insert(0, item)
 

@@ -11,21 +11,24 @@ from google.genai import types
 
 # Mapped to the 4 ODEON / THERCOM-BRIDGE Content Pillars (UK/EU focus)
 KEYWORDS = [
-    '"SAREF" OR "SAREF4ENER" OR ("smart home" interoperability energy)',
-    '("heat pump" OR "smart thermostat" OR "smart meter") (UK OR EU OR Europe)',
-    '("dynamic tariff" OR "time-of-use" OR "energy flexibility") (UK OR EU OR Europe)',
-    '("V2G" OR "vehicle-to-grid" OR "bidirectional") (UK OR EU OR Europe)',
-    '("smart grid" OR "demand response" OR "grid flexibility") (UK OR EU OR Europe)',
-    '("smart home" OR "smart energy" OR IoT) ("data privacy" OR "cybersecurity" OR GDPR) (UK OR EU)',
-    '"federated learning" (energy OR grid OR IoT)',
-    '("Horizon Europe" OR "EU energy" OR "EPBD") ("smart buildings" OR "energy transition" OR "clean energy")',
-    '"open source" ("smart energy" OR "home energy" OR "home assistant" OR "smart grid")',
-    '"ODEON" ("Horizon Europe" OR energy)',
-    '(site:euractiv.com OR site:smart-energy.com OR site:current-news.co.uk) (flexibility OR "heat pump" OR grid OR "smart meter")',
+    "SAREF OR SAREF4ENER",
+    '"smart home" interoperability energy',
+    '"heat pump" UK OR Europe',
+    '"smart meter" UK OR Europe',
+    '"dynamic tariff" OR "time-of-use" energy',
+    "vehicle-to-grid OR V2G Europe OR UK",
+    '"demand response" OR "grid flexibility" Europe OR UK',
+    '"smart home" privacy OR cybersecurity GDPR',
+    '"federated learning" energy OR grid',
+    '"Horizon Europe" energy OR "smart buildings"',
+    '"open source" "smart energy" OR "home assistant"',
+    "site:euractiv.com energy OR grid OR heat pump",
+    "site:smart-energy.com flexibility OR grid OR meter",
+    "site:current-news.co.uk flexibility OR grid OR heat pump",
 ]
 
 MAX_ARTICLES_PER_KEYWORD = 6
-MAX_AGE_DAYS = 2
+MAX_AGE_DAYS = 7
 ARCHIVE_PATH = Path("data/archive.json")
 ARCHIVE_DAYS = 30
 

@@ -2,7 +2,7 @@ name: Daily News Radar Page
 
 on:
   schedule:
-    - cron: "20 20 * * *"
+    - cron: "47 20 * * *"
   workflow_dispatch:
 
 permissions:

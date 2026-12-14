@@ -1,6 +1,86 @@
 [
   {
     "pillar": "innovation",
+    "title": "Turning community solar into grid-ready assets in PVSmile",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0s4X3VjS2tzN2MzTVNkY0JMWkQwSkN2YlNYSERmMkx6NFdDQVM3d21IU28yVnhvelIyOGtFODFhUDZGYUxoQlJLR1RvaXo4TDk3Q1loZkQ5bVB3MkN1Sy14Rm80UXpqb2dzQzhQdGt3RDRGUTRKbVo4RXFOSFZNZkx1dWdqM3lKLU1KOGpPV1RxY3M?oc=5",
+    "summary": "The EU-supported PVSmile project is successfully converting localized community solar installations into flexible, grid-ready balancing assets through advanced digital controls. This pilot illustrates how European collaborative research turns distributed clean energy generation into active support for distribution system operators.",
+    "angle": "Collaborative European initiatives like PVSmile and THERCOM-BRIDGE prove that open innovation and standardized digital twins are key to transforming distributed renewables into viable grid assets.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "innovation",
+    "title": "How home energy systems could reshape Europe’s clean energy future",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CU01rOGFxVFFneE1aQkJKSGV1SnJMQ25fTlZYWmFRdllUZmxfY053WHE0TjJFWTItQmo5bE9zUUwtb0NEek04Z3VPMEF2U1Z3czd3aUxHQ05NeDVm?oc=5",
+    "summary": "Academic modeling highlights how coordinated home energy management systems across Europe can dramatically alleviate grid reinforcement costs and drive decarbonization. Decentralized residential assets are shown to be essential building blocks for achieving EU climate targets if managed as an orchestrated network.",
+    "angle": "This research confirms the foundational premise of THERCOM-BRIDGE and ODEON: that smart, federated residential energy management is critical to delivering Europe's clean energy transition.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "UK Residential Battery Storage Growth in 2026: Installations, Tariffs and New Entrants",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWljQldqOE1zcGZCT2Q2a2JBSVNibHZmMUhzd1NsbkxhRTB1NlRNcE1WSS13ZzJhWFN2YmtVMGdUZXZ2QUxLSlRyUVp1bFh3enJyekhoNzZIbklzMmdjQUE5T25tWklQV0NzdWFYb0FyaHYxSDl1V0ZNU2RlQmZUcmVMLUpLUDNBUEdkbTBHcklGSy03TDE3RzdqeHU?oc=5",
+    "summary": "A comprehensive industry analysis reveals accelerated uptake of residential battery storage across the UK, fueled by new market entrants and granular time-of-use tariffs. Combining domestic battery installations with dynamic energy pricing gives consumers greater autonomy to buffer grid charges and support network stability.",
+    "angle": "Our ODEON and THERCOM-BRIDGE frameworks orchestrate domestic batteries alongside heat pumps, delivering unified residential flexibility that reduces consumer bills.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "EDF offering customers eight hours of free electricity on December 25 or 26",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGRjVUNqNHFCMklFb0lqQWVSSHNfUVY4bFFFUVJtbDl5V0VhaFB0UG9HQW85R21UMHJDLWRfSXFoRFgwQTlwaWdwdmZ3NU0xZlBadHJyTVBjejY2R1NESHgxUXdyNENzYXBUV0dHbGI5YUt6eXBmMzh5UXY5TnVqUlpfUlloYUhQUlgxWFlyanXSAZYBQVVfeXFMTXlURjloeDVlLUJiSE8wdmlaNEZ6RXdScVJuanBVV19OWUpabDZlUDBmdFhBbGNmTUwxM2dIV3lvejZ1OXlvMkphU0RJYjBTTlBTM05RNS1reHFIbzNzb2xkcmdqb3JOLS1Meko4V1FmSU1FNFJMeENRaUtQZVZmZ3h1N25UUmxtMm9LdHRoXzVCRElndUJR?oc=5",
+    "summary": "EDF is providing British smart meter households with up to eight hours of free power during the festive period to incentivize load shifting during off-peak times. The campaign reflects an intensifying market competition to engage consumers directly in residential demand-side management.",
+    "angle": "THERCOM-BRIDGE empowers end users to capitalize on flexible pricing schemes through intelligent, hands-off automation that aligns energy savings with personal heating preferences.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "Octopus confirms 4 hour boost for smart meter households in December",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTdvdW40WXZRdEdCaVJNckIzLVFmbWxxaWFQQ0prQzBZS3Q0NDhPdXJsdWtaTW80aVN0a3RMUjFFNUFlM1dNeUttWlJhR3BkUVZKRWpDMFB0N0R2VERGdnRPUlFsV2hnOHA4YmUwVl9BR0djb3RVaUlLLTQ2eXBvUEZ3MlNoemM0R000OVdhZVrSAZYBQVVfeXFMUEJ5cVlQNzlMWk0xVzVsSEtReGVjVlRTSTVzaTdnRzRKYl9MWEdFLVNtVm42c0hEOWtRcGNzWWV4X0Q0MFF6cWZkaUNNNUZuUFpDaUl4YXlFUWFnRE9mSDhxdlViVTVicVhtU1EyOFhMR1pEaUZSNzJrYlpJN0Y2blhrY1BacjQ4Y2dlaGphU3JHSEY1VHZn?oc=5",
+    "summary": "Octopus Energy has announced special four-hour free electricity windows in December for smart meter customers to capitalize on green generation surges. Such initiatives highlight how innovative dynamic retail tariffs can actively steer domestic power consumption without compromising daily household routines.",
+    "angle": "By automating thermal storage and appliance flexibility, THERCOM-BRIDGE enables homes to effortlessly seize these dynamic tariff windfalls while preserving peak comfort.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "Renault Group and Tohmo launch Europe's first bidirectional charging (V2G) offer for apartment buildings",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
+    "summary": "Renault Group and Tohmo have launched Europe's first commercial bidirectional V2G offering specifically tailored for multi-family apartment complexes in France. The system allows residents to lower communal electricity bills and relieve grid stress while maintaining personal vehicle usability.",
+    "angle": "THERCOM-BRIDGE expands this collective flexibility model from vehicle batteries to domestic heat pumps, unlocking distributed storage capacity across multi-unit buildings while protecting tenant comfort.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "privacy",
+    "title": "Home Assistant closes its core to new integrations without Marketplace ready",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajdwZ2YydzBqcUtUWllseTd1TWRmc05QY2s1RWgtdFlTQWFnSGh4OXZOSkhBWGhVenZWMTgtWGs5M1ZTWS1mUW1hV2VKLXRiRVlia0o4cEFVNC0yS2xJeWtYNERTWmVjUU9Fb0Z6bXZvcFVmTWtEN0pSVzAzMFRkdGpNRWVJX3VoN05hQmZDNmpPMElNa21xcjZyTEJtSzdPY0pQYmlha3l3QzV6WXo5V3lR?oc=5",
+    "summary": "Home Assistant has introduced stricter core governance by pausing new direct integrations until an isolated, marketplace-oriented architecture is completed. This move illustrates the growing industry priority of isolating third-party code to safeguard smart home cybersecurity and privacy.",
+    "angle": "THERCOM-BRIDGE champions open architectures that maintain uncompromising edge privacy, proving that energy ecosystems can integrate multi-vendor devices without sacrificing security.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "privacy",
+    "title": "EQT, GIC to jointly acquire UK’s smart metering biz Calisen",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcDJXaVJNVzR1dURFRUt3dnp6RzhNUUhGT0M4ZjBaekUwZ2h0NFdMVTFCWVNDNE1EMHZtQ3BaWkdNaDZIcnpXZGZGVFFPVmlNT2d6eTUzcHpzRmpsVU1uNElqMlQ0YURtYzN2SjJZd0tLcW9vdE15QTY2WlBhVFZRX3R6ZDVCeTM5QkxiMWItMHQzeDRONThrc2Y5bXBfYi11TXZN?oc=5",
+    "summary": "Infrastructure investors EQT and GIC are acquiring Calisen, one of the UK's leading smart metering and distributed energy asset operators. The transaction underscores the critical systemic and financial value of smart meter fleets as the trusted backbone of modern grid digitization.",
+    "angle": "As smart metering infrastructure scales under institutional ownership, THERCOM-BRIDGE ensures that consumer telemetry adheres to strict data sovereignty and edge cybersecurity principles.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "interop",
+    "title": "Tuya Smart, Conow, and Survoltage Partner to Connect Residential Energy Storage with Energy Flexibility Services in France",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnBEdThkS0pObG8wMkhmakRTWEFSUHoyLWNDTGs0bnh4MFctX095UkRFYVdqZmN1MER3cXBBalRkVXFKN3FwOVViWklWbHJmbC10YmlPM3htcU11T0tPUldMdUt5YUlhNGZxd0ZCcTRkdld4c1c3RkplWG04RzRNVjhmV1dOS2V0dXZzUmYxYnpNWU9CN2EwUXhKWVBwbF9LYzRibEVXTFF4LXppeVlWaTRJbklPUVZRMV9sQlh3YlEtYWgtTTBtYzdhTnF3djVES1Y3NDd2Mk92SVBIRW4wRjZ5d3U?oc=5",
+    "summary": "IoT provider Tuya Smart is collaborating with French energy innovators to connect domestic battery storage directly to national grid flexibility services. This commercial partnership demonstrates how standardizing device-to-cloud protocols enables residential assets to participate in active demand response.",
+    "angle": "At THERCOM-BRIDGE, we bridge domestic smart hardware with flexibility markets through interoperable communication frameworks that turn connected homes into grid-responsive assets.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "interop",
+    "title": "Home Assistant energy study identifies three user archetypes and persistent setup friction",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1A4VkNIZ3h2UGRGWWREQV9vQ2RtWm5JWlVIYkN2Qk03Q21zLWtMNktoaFctUHc0a1laVWNvVm1zZUVCaXRGbDk1d3dadTFhNFR5T2ZIT1JMVjFpZ05JRXAyNmFwRTZabDQ3eHhaM3Z4UV9TdFdWdFZmZkdfallWUDB4YUhWVDA2eTY4QzV5OUxlX2JMOUJ4blRIaHY3anNYeW92ZTFWRlNwWXoyd1lEbHRR?oc=5",
+    "summary": "A newly published user study examines home energy management adoption, highlighting distinct user profiles and persistent friction during setup and onboarding. The findings demonstrate that overcoming protocol and setup fragmentation is essential for driving wider consumer uptake of smart energy automation.",
+    "angle": "THERCOM-BRIDGE is tackling these exact configuration hurdles by establishing seamless, standardized interoperability so households can automate energy flexibility without technical friction.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "innovation",
     "title": "Next-gen HVDC cables get ready for validation in EasyDC-FOS - Enlit World",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVhobWhTOUVZQTloVnN3c0lVZWJoT2V4Sm1MSThYZjNmUHZUZmRsaUhwRHQwbVg5V1VlNjJQcUgzV2VNMllxM0lZMFN4bGtIc1J2azlnV3lpVC1UNDJrRHk4OWhwYWRlRTRqVC0tWXkxMFA3R1cwbkptb0FaY2d2SlVQbGZCeV9NVmNkclFWZ1c1cFJFalE?oc=5",
     "summary": "Validation testing for high-efficiency direct-current infrastructure moves forward under EU research frameworks to integrate bulk renewable energy. It demonstrates how European funding accelerates high-impact electrical engineering for the wider energy transition.",

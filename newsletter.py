@@ -23,7 +23,8 @@ KEYWORDS = [
     '(site:euractiv.com OR site:smart-energy.com OR site:current-news.co.uk) (flexibility OR "heat pump" OR grid OR "smart meter")',
 ]
 
-MAX_ARTICLES_PER_KEYWORD = 10
+MAX_ARTICLES_PER_KEYWORD = 6
+MAX_AGE_DAYS = 2
 ARCHIVE_PATH = Path("data/archive.json")
 ARCHIVE_DAYS = 30
 
@@ -76,25 +77,44 @@ def save_archive(items: list[dict]) -> None:
 def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
     sections = []
     seen_titles = set(archived_titles)
+    cutoff_dt = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     total_fetched = 0
 
     for kw in keywords:
+        query = f"({kw}) when:{MAX_AGE_DAYS}d"
         url = (
             f"https://news.google.com/rss/search?"
-            f"q={quote(kw)}+when:7d&hl=en-GB&gl=GB&ceid=GB:en"
+            f"q={quote(query)}&hl=en-GB&gl=GB&ceid=GB:en"
         )
         feed = feedparser.parse(url)
+
+        fresh_entries = []
+        for entry in feed.entries:
+            parsed_time = entry.get("published_parsed")
+            if not parsed_time:
+                continue
+            pub_dt = datetime.fromtimestamp(calendar.timegm(parsed_time), tz=timezone.utc)
+            if pub_dt >= cutoff_dt:
+                fresh_entries.append((pub_dt, entry))
+
+        # Sort newest first before applying the per-keyword cap
+        fresh_entries.sort(key=lambda pair: pair[0], reverse=True)
+
         items = []
-        for entry in feed.entries[:MAX_ARTICLES_PER_KEYWORD]:
+        for pub_dt, entry in fresh_entries:
+            if len(items) >= MAX_ARTICLES_PER_KEYWORD:
+                break
             norm_title = entry.title.strip().lower()
             if norm_title not in seen_titles:
                 seen_titles.add(norm_title)
-                items.append(f"- {entry.title} | {entry.link}")
+                pub_str = pub_dt.strftime("%Y-%m-%d")
+                items.append(f"- [{pub_str}] {entry.title} | {entry.link}")
                 total_fetched += 1
+
         if items:
             sections.append(f"### Query: {kw}\n" + "\n".join(items))
 
-    print(f"RSS fetched {total_fetched} new headlines across {len(sections)} queries.")
+    print(f"RSS fetched {total_fetched} fresh headlines (<= {MAX_AGE_DAYS}d) across {len(sections)} queries.")
     return "\n\n".join(sections)
 
 

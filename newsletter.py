@@ -1,6 +1,8 @@
 import calendar
 import html
 import json
+import re
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -8,6 +10,7 @@ from urllib.parse import quote
 import feedparser
 from google import genai
 from google.genai import types
+from google.genai.errors import ServerError
 
 # Mapped to the 4 ODEON / THERCOM-BRIDGE Content Pillars (UK/EU focus)
 KEYWORDS = [
@@ -31,6 +34,12 @@ MAX_ARTICLES_PER_KEYWORD = 6
 MAX_AGE_DAYS = 7
 ARCHIVE_PATH = Path("data/archive.json")
 ARCHIVE_DAYS = 30
+
+MODELS_TO_TRY = [
+    "gemini-3.8-flash",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+]
 
 PILLARS = {
     "interop": ("Interoperability & Standards", "Interoperability"),
@@ -122,6 +131,52 @@ def fetch_news(keywords: list[str], archived_titles: set[str]) -> str:
     return "\n\n".join(sections)
 
 
+def _is_retryable_error(exc: Exception) -> bool:
+    if isinstance(exc, ServerError):
+        return True
+    msg = str(exc)
+    return any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED"))
+
+
+def _infer_pillar_from_query(query: str) -> str:
+    q = query.lower()
+    if any(k in q for k in ("saref", "interoperability", "heat pump", "smart meter")):
+        return "interop"
+    if any(k in q for k in ("privacy", "cybersecurity", "gdpr")):
+        return "privacy"
+    if any(k in q for k in ("dynamic tariff", "time-of-use", "v2g", "vehicle-to-grid", "demand response", "flexibility")):
+        return "comfort"
+    return "innovation"
+
+
+def _fallback_from_raw_news(raw_news: str, limit: int = 10) -> list[dict]:
+    fallback_items: list[dict] = []
+    current_pillar = "innovation"
+    line_pattern = re.compile(r"^-\s*\[\d{4}-\d{2}-\d{2}\]\s*(.+?)\s*\|\s*(https?://\S+)\s*$")
+
+    for line in raw_news.splitlines():
+        line = line.strip()
+        if line.startswith("### Query:"):
+            current_pillar = _infer_pillar_from_query(line)
+            continue
+        match = line_pattern.match(line)
+        if not match:
+            continue
+        title, url = match.group(1).strip(), match.group(2).strip()
+        fallback_items.append({
+            "pillar": current_pillar,
+            "title": title,
+            "url": url,
+            "summary": "Automatically surfaced from RSS feed during temporary AI curation outage.",
+            "angle": f"Relevant smart-energy market signal for THERCOM-BRIDGE & ODEON: {title}",
+        })
+        if len(fallback_items) >= limit:
+            break
+
+    print(f"Fallback parser prepared {len(fallback_items)} raw articles without AI curation.")
+    return fallback_items
+
+
 def curate_articles(raw_news: str) -> list[dict]:
     client = genai.Client()  # Reads GEMINI_API_KEY from environment
     prompt = f"""You are the communications editor for V-LAB's THERCOM-BRIDGE / ODEON smart-energy project.
@@ -142,20 +197,47 @@ Rules:
 Articles:
 {raw_news}
 """
-    response = client.models.generate_content(
-        model="gemini-3.8-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=ARTICLE_SCHEMA,
-        ),
-    )
+    response = None
+    max_attempts_per_model = 3
+
+    for model_name in MODELS_TO_TRY:
+        for attempt in range(1, max_attempts_per_model + 1):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        response_schema=ARTICLE_SCHEMA,
+                    ),
+                )
+                break
+            except Exception as exc:
+                if not _is_retryable_error(exc):
+                    # e.g., if a preview model ID returns 404/400, move to the next model
+                    print(f"Model {model_name} failed with non-retryable error: {exc}")
+                    break
+                if attempt < max_attempts_per_model:
+                    sleep_seconds = 2 ** attempt
+                    print(
+                        f"Gemini {model_name} temporary error (attempt {attempt}/{max_attempts_per_model}); "
+                        f"retrying in {sleep_seconds}s..."
+                    )
+                    time.sleep(sleep_seconds)
+                else:
+                    print(f"Gemini {model_name} unavailable after {max_attempts_per_model} attempts.")
+        if response is not None:
+            break
+
+    if response is None:
+        return _fallback_from_raw_news(raw_news)
+
     text = (response.text or "").strip()
     try:
         parsed = json.loads(text)
     except json.JSONDecodeError as e:
         print(f"JSON decode failed: {e}\nRaw output: {text[:500]}")
-        return []
+        return _fallback_from_raw_news(raw_news)
 
     if isinstance(parsed, dict):
         for val in parsed.values():
@@ -165,7 +247,7 @@ Articles:
 
     if not isinstance(parsed, list):
         print(f"Unexpected JSON type: {type(parsed)}")
-        return []
+        return _fallback_from_raw_news(raw_news)
 
     valid = []
     for item in parsed:
@@ -186,7 +268,7 @@ Articles:
             "angle": str(item.get("angle", "")).strip(),
         })
     print(f"Gemini curated {len(valid)} articles.")
-    return valid
+    return valid if valid else _fallback_from_raw_news(raw_news)
 
 
 def render_card(item: dict, show_date: bool = False) -> str:

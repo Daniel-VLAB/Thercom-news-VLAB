@@ -1,6 +1,86 @@
 [
   {
     "pillar": "innovation",
+    "title": "EWE brings 330 kW heat pump online in Germany - pv magazine Global",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGRFZjhaMzhrMmtMbFp3bGJWeFRSZnNZNnJmbF81Vzg1RFEzclIwaUUza2xCcGhGVk1rTmlpM3poSUhvWjY4SGVrTG02dWRKaVFBbmdnd0pRblkwRGtPa3VuQVkta0l0MFV2STdZcXVENlRaTTI3dEp6X3JYeTJJNlI5ZGJUNE1yTkxyaUFR?oc=5",
+    "summary": "German utility EWE has commissioned a 330 kW large-scale heat pump in Oldenburg to supply low-carbon heat to regional district heating networks. The deployment underscores the accelerating shift toward electrified district-level heating solutions across the European Union.",
+    "angle": "Connecting heat pump systems to coordinated energy networks validates the scalable thermal flexibility models developed within ODEON and THERCOM-BRIDGE.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "innovation",
+    "title": "No more complicated installations: Home Assistant unveils its universal installer - Maison et Domotique",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnJOYURjUHo1RG9YV2Z5VVVhRm1OcUU0am1aRFUxV3ktLWhxZEctUmttX2VCZkM0MjREQnpPXzhJeWtOX2lJakVDVGJyRDVDR2hLVmUzcVFhT3NVcDFMRnBhTVVDbEstTnF2SUhFMXo1QlBMSDBwNHA1UVVNMXlxd3VlcVZCMFk1R3NnWGxJdzYwYnRrMl9fdlR6dlBqcXJPYTZ2ZWxDZ0htY1QyRTZyU2c5OFZFR05JblRCTjBWa093TXoyRlE?oc=5",
+    "summary": "Open-source platform Home Assistant has launched a universal installer to remove technical installation hurdles for smart home automation. Simplifying software deployment is critical for broadening mainstream public engagement with smart energy tech.",
+    "angle": "THERCOM-BRIDGE shares this dedication to open-source innovation, ensuring modular smart energy software is accessible and maintainable across building types.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "innovation",
+    "title": "Turning community solar into grid-ready assets in PVSmile - Enlit World",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0s4X3VjS2tzN2MzTVNkY0JMWkQwSkN2YlNYSERmMkx6NFdDQVM3d21IU28yVnhvelIyOGtFODFhUDZGYUxoQlJLR1RvaXo4TDk3Q1loZkQ5bVB3MkN1Sy14Rm80UXpqb2dzQzhQdGt3RDRGUTRKbVo4RXFOSFZNZkx1dWdqM3lKLU1KOGpPV1RxY3M?oc=5",
+    "summary": "The EU-supported PVSmile project demonstrates how collective community solar assets can be transformed into coordinated, grid-ready flexibility resources. The pilot provides a blueprint for European clean energy initiatives seeking to aggregate decentralized renewables.",
+    "angle": "Parallel to PVSmile, THERCOM-BRIDGE advances EU Horizon goals by coordinating residential thermal and solar assets into robust grid flexibility tools.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "privacy",
+    "title": "Woman, 52, took her own life near canal after being ‘hounded’ by energy firm over bogus £10,000 bill from faulty meter - The Sun",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ybXF0b0ZLMXFoT3o0Tzktd2djZkhId3Jla2dqQ2RnWFdwNXFmQW1PMTh0VlRpb2R0WXYzaF9wSk5Kb005a2dCRHk2ZGctTlRUQWhsbXpfOWxjMGJhWkRnUktqcVlyQkNocndCckNYZ3VIcE1MQ3JjbHIxM0Fqdw?oc=5",
+    "summary": "A tragic incident in the UK highlights the extreme human consequences of faulty smart meter telemetry and automated billing errors. The case emphasizes the urgent requirement for transparent data validation and consumer safeguards in energy digitization.",
+    "angle": "Consumer trust in the energy transition hinges on data integrity, reinforcing THERCOM-BRIDGE's commitment to verifiable and auditable energy telemetry.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "privacy",
+    "title": "How home energy systems could reshape Europe’s clean energy future - EurekAlert!",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CU01rOGFxVFFneE1aQkJKSGV1SnJMQ25fTlZYWmFRdllUZmxfY053WHE0TjJFWTItQmo5bE9zUUwtb0NEek04Z3VPMEF2U1Z3czd3aUxHQ05NeDVm?oc=5",
+    "summary": "Researchers examine how decentralized domestic energy systems can support Europe's electrical grid while highlighting edge privacy challenges. Centralizing granular household consumption data introduces major consumer privacy risks that decentralized computing can avoid.",
+    "angle": "THERCOM-BRIDGE champions edge-first intelligence and data sovereignty, ensuring private living habits stay securely inside the home while supporting the grid.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "UK Residential Battery Storage Growth in 2026: Installations, Tariffs and New Entrants - News and Statistics - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWljQldqOE1zcGZCT2Q2a2JBSVNibHZmMUhzd1NsbkxhRTB1NlRNcE1WSS13ZzJhWFN2YmtVMGdUZXZ2QUxLSlRyUVp1bFh3enJyekhoNzZIbklzMmdjQUE5T25tWklQV0NzdWFYb0FyaHYxSDl1V0ZNU2RlQmZUcmVMLUpLUDNBUEdkbTBHcklGSy03TDE3RzdqeHU?oc=5",
+    "summary": "Residential battery storage installations in the UK are accelerating rapidly, driven by dynamic time-of-use tariffs and grid flexibility opportunities. Household batteries are transforming passive consumers into active, flexible energy market participants.",
+    "angle": "Co-optimizing residential battery storage with heat pump thermal dynamics is key to THERCOM-BRIDGE delivering deep bill savings and grid resilience.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "Octopus confirms 4 hour boost for smart meter households in December - Daily Express",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTdvdW40WXZRdEdCaVJNckIzLVFmbWxxaWFQQ0prQzBZS3Q0NDhPdXJsdWtaTW80aVN0a3RMUjFFNUFlM1dNeUttWlJhR3BkUVZKRWpDMFB0N0R2VERGdnRPUlFsV2hnOHA4YmUwVl9BR0djb3RVaUlLLTQ2eXBvUEZ3MlNoemM0R000OVdhZVrSAZYBQVVfeXFMUEJ5cVlQNzlMWk0xVzVsSEtReGVjVlRTSTVzaTdnRzRKYl9MWEdFLVNtVm42c0hEOWtRcGNzWWV4X0Q0MFF6cWZkaUNNNUZuUFpDaUl4YXlFUWFnRE9mSDhxdlViVTVicVhtU1EyOFhMR1pEaUZSNzJrYlpJN0Y2blhrY1BacjQ4Y2dlaGphU3JHSEY1VHZn?oc=5",
+    "summary": "Octopus Energy has scheduled four-hour free electricity windows for smart meter households during periods of excess renewable generation in December. These campaigns actively reward consumers for shifting high-load domestic appliances to match green grid supply.",
+    "angle": "THERCOM-BRIDGE automates dynamic tariff response so householders maximize green windows for heat pumps and batteries without manually tracking utility alerts.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "comfort",
+    "title": "Renault Group and Tohmo launch Europe's first bidirectional charging (V2G) offer for apartment buildings - Renault Group",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
+    "summary": "Renault and Tohmo have introduced Europe's first commercial vehicle-to-grid offering dedicated to multi-apartment housing blocks. This pilot allows urban residents without private driveways to monetize electric vehicle flexibility and lower building energy expenses.",
+    "angle": "Expanding flexibility to multi-dwelling residential buildings reflects the core mission of THERCOM-BRIDGE: empowering diverse consumer archetypes with automated thermal and EV optimization.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "interop",
+    "title": "Tuya Smart, Conow, and Survoltage Partner to Connect Residential Energy Storage with Energy Flexibility Services in France - BeBeez International",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnBEdThkS0pObG8wMkhmakRTWEFSUHoyLWNDTGs0bnh4MFctX095UkRFYVdqZmN1MER3cXBBalRkVXFKN3FwOVViWklWbHJmbC10YmlPM3htcU11T0tPUldMdUt5YUlhNGZxd0ZCcTRkdld4c1c3RkplWG04RzRNVjhmV1dOS2V0dXZzUmYxYnpNWU9CN2EwUXhKWVBwbF9LYzRibEVXTFF4LXppeVlWaTRJbklPUVZRMV9sQlh3YlEtYWgtTTBtYzdhTnF3djVES1Y3NDd2Mk92SVBIRW4wRjZ5d3U?oc=5",
+    "summary": "Tuya Smart, Conow, and Survoltage are integrating domestic storage batteries directly into French flexibility and demand-response services. The collaboration demonstrates how cross-vendor IoT protocols bridge consumer hardware and electrical grid operators.",
+    "angle": "Interoperable communication across smart home devices and aggregators is the cornerstone of THERCOM-BRIDGE's approach to domestic energy flexibility.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "interop",
+    "title": "Home Assistant energy study identifies three user archetypes and persistent setup friction - forkast.news",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1A4VkNIZ3h2UGRGWWREQV9vQ2RtWm5JWlVIYkN2Qk03Q21zLWtMNktoaFctUHc0a1laVWNvVm1zZUVCaXRGbDk1d3dadTFhNFR5T2ZIT1JMVjFpZ05JRXAyNmFwRTZabDQ3eHhaM3Z4UV9TdFdWdFZmZkdfallWUDB4YUhWVDA2eTY4QzV5OUxlX2JMOUJ4blRIaHY3anNYeW92ZTFWRlNwWXoyd1lEbHRR?oc=5",
+    "summary": "A new user study of Home Assistant identifies persistent setup friction as a core barrier preventing consumers from managing home energy effectively. Simplifying onboarding is essential for enabling mass adoption of domestic energy automation.",
+    "angle": "THERCOM-BRIDGE directly tackles setup friction by deploying standardized semantic interoperability that makes home heat pump and energy optimization truly plug-and-play.",
+    "date": "2026-12-14"
+  },
+  {
+    "pillar": "innovation",
     "title": "Turning community solar into grid-ready assets in PVSmile",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0s4X3VjS2tzN2MzTVNkY0JMWkQwSkN2YlNYSERmMkx6NFdDQVM3d21IU28yVnhvelIyOGtFODFhUDZGYUxoQlJLR1RvaXo4TDk3Q1loZkQ5bVB3MkN1Sy14Rm80UXpqb2dzQzhQdGt3RDRGUTRKbVo4RXFOSFZNZkx1dWdqM3lKLU1KOGpPV1RxY3M?oc=5",
     "summary": "The EU-supported PVSmile project is successfully converting localized community solar installations into flexible, grid-ready balancing assets through advanced digital controls. This pilot illustrates how European collaborative research turns distributed clean energy generation into active support for distribution system operators.",

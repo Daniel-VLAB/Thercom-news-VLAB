@@ -15,8 +15,18 @@ from google.genai import types
 KEYWORDS: list[str] = [
     "SAREF OR SAREF4ENER",
     '"smart home" interoperability energy',
-    '"heat pump" flexibility OR demand response',
-    "EU energy data space OR interoperability",
+    '"heat pump" UK OR Europe',
+    '"smart meter" UK OR Europe',
+    '"dynamic tariff" OR "time-of-use" energy',
+    "vehicle-to-grid OR V2G Europe OR UK",
+    '"demand response" OR "grid flexibility" Europe OR UK',
+    '"smart home" privacy OR cybersecurity GDPR',
+    '"federated learning" energy OR grid',
+    '"Horizon Europe" energy OR "smart buildings"',
+    '"open source" "smart energy" OR "home assistant"',
+    "site:euractiv.com energy OR grid OR heat pump",
+    "site:smart-energy.com flexibility OR grid OR meter",
+    "site:current-news.co.uk flexibility OR grid OR heat pump",
 ]
 
 PILLARS: list[str] = [

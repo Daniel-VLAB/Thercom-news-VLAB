@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -47,15 +48,15 @@ SCOPE_LABELS: dict[str, str] = {
 }
 
 MODELS_TO_TRY: list[str] = [
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
-    "gemini-2.0-flash",
-    "gemini-flash-latest",
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
 ]
 
 MAX_ARTICLES_PER_KEYWORD = 8
 MAX_AGE_DAYS = 14
 ARCHIVE_DAYS = 30
+MAX_RETRY_ROUNDS = 12
+MAX_RETRY_SECONDS = 240
 
 ARTICLE_SCHEMA: dict[str, Any] = {
     "type": "ARRAY",
@@ -234,31 +235,6 @@ def sort_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def _fallback_from_candidates(
-    candidates: list[dict[str, str]],
-    edition_date: str,
-) -> list[dict[str, Any]]:
-    _log(f"[CURATE] Using fallback for {len(candidates[:20])} candidates")
-    fallback_items: list[dict[str, Any]] = []
-    for item in candidates[:20]:
-        fallback_items.append(
-            {
-                "pillar": PILLARS[0],
-                "scope": "national",
-                "relevance_score": 3,
-                "title": item["title"],
-                "url": item["url"],
-                "norm_url": item["norm_url"],
-                "source": item["source"],
-                "date": edition_date,
-                "published_date": item["published_date"],
-                "summary": f"Matched query '{item['keyword']}' from {item['source']}.",
-                "angle": "Review source details for smart-energy and interoperability relevance.",
-            }
-        )
-    return sort_articles(fallback_items)
-
-
 def _extract_json_array(raw_text: str) -> list[Any]:
     cleaned = raw_text.strip()
     if cleaned.startswith("```"):
@@ -278,8 +254,7 @@ def curate_articles(
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not api_key:
-        _log("[CURATE] Missing GEMINI_API_KEY / GOOGLE_API_KEY")
-        return _fallback_from_candidates(candidates, edition_date)
+        raise RuntimeError("Missing GEMINI_API_KEY / GOOGLE_API_KEY")
 
     compact_input = [
         {
@@ -310,75 +285,101 @@ def curate_articles(
     )
 
     client = genai.Client(api_key=api_key)
+    deadline = time.monotonic() + MAX_RETRY_SECONDS
+    last_error: Exception | None = None
+
     try:
-        for model_name in MODELS_TO_TRY:
-            for use_schema in (True, False):
-                try:
-                    cfg_kwargs: dict[str, Any] = {
-                        "response_mime_type": "application/json",
-                        "temperature": 0.2,
-                    }
-                    if use_schema:
-                        cfg_kwargs["response_schema"] = ARTICLE_SCHEMA
+        for round_num in range(1, MAX_RETRY_ROUNDS + 1):
+            for model_name in MODELS_TO_TRY:
+                for use_schema in (True, False):
+                    if time.monotonic() > deadline:
+                        raise RuntimeError(
+                            f"Gemini curation timed out after {MAX_RETRY_SECONDS}s"
+                        ) from last_error
 
-                    response = client.models.generate_content(
-                        model=model_name,
-                        contents=prompt,
-                        config=types.GenerateContentConfig(**cfg_kwargs),
-                    )
-                    parsed = _extract_json_array(response.text or "")
-                    if not parsed:
-                        _log(f"[CURATE] {model_name} (schema={use_schema}) returned empty list")
-                        continue
+                    try:
+                        cfg_kwargs: dict[str, Any] = {
+                            "response_mime_type": "application/json",
+                            "temperature": 0.2,
+                        }
+                        if use_schema:
+                            cfg_kwargs["response_schema"] = ARTICLE_SCHEMA
 
-                    curated: list[dict[str, Any]] = []
-                    seen_ids: set[str] = set()
-                    for row in parsed:
-                        if not isinstance(row, dict):
+                        response = client.models.generate_content(
+                            model=model_name,
+                            contents=prompt,
+                            config=types.GenerateContentConfig(**cfg_kwargs),
+                        )
+                        parsed = _extract_json_array(response.text or "")
+                        if not parsed:
+                            _log(
+                                f"[CURATE] round {round_num} {model_name} (schema={use_schema}) returned empty list"
+                            )
                             continue
-                        url = str(row.get("url") or "").strip()
-                        title = str(row.get("title") or "").strip()
-                        if not url or not title:
-                            continue
-                        norm_u = normalize_url(url)
-                        norm_t = normalize_title(title)
-                        dedup_key = norm_u or norm_t
-                        if not dedup_key or dedup_key in seen_ids:
-                            continue
-                        seen_ids.add(dedup_key)
 
-                        pillar = row.get("pillar")
-                        if pillar not in PILLARS:
-                            pillar = PILLARS[0]
+                        curated: list[dict[str, Any]] = []
+                        seen_ids: set[str] = set()
+                        for row in parsed:
+                            if not isinstance(row, dict):
+                                continue
+                            url = str(row.get("url") or "").strip()
+                            title = str(row.get("title") or "").strip()
+                            if not url or not title:
+                                continue
+                            norm_u = normalize_url(url)
+                            norm_t = normalize_title(title)
+                            dedup_key = norm_u or norm_t
+                            if not dedup_key or dedup_key in seen_ids:
+                                continue
+                            seen_ids.add(dedup_key)
 
-                        pub_date = (
-                            date_by_norm_url.get(norm_u)
-                            or str(row.get("published_date") or "").strip()
-                            or edition_date
+                            pillar = row.get("pillar")
+                            if pillar not in PILLARS:
+                                pillar = PILLARS[0]
+
+                            pub_date = (
+                                date_by_norm_url.get(norm_u)
+                                or str(row.get("published_date") or "").strip()
+                                or edition_date
+                            )
+
+                            curated.append(
+                                {
+                                    "pillar": pillar,
+                                    "scope": _coerce_scope(row.get("scope")),
+                                    "relevance_score": _coerce_score(
+                                        row.get("relevance_score")
+                                    ),
+                                    "title": title,
+                                    "url": url,
+                                    "norm_url": norm_u,
+                                    "source": str(
+                                        row.get("source") or "News Feed"
+                                    ).strip(),
+                                    "date": edition_date,
+                                    "published_date": pub_date,
+                                    "summary": str(row.get("summary") or "").strip(),
+                                    "angle": str(row.get("angle") or "").strip(),
+                                }
+                            )
+
+                        if curated:
+                            _log(
+                                f"[CURATE] Success on round {round_num} with {model_name} (schema={use_schema}): {len(curated)} items"
+                            )
+                            return sort_articles(curated)
+                    except Exception as exc:
+                        last_error = exc
+                        _log(
+                            f"[CURATE] round {round_num} {model_name} (schema={use_schema}) error: {exc}"
                         )
 
-                        curated.append(
-                            {
-                                "pillar": pillar,
-                                "scope": _coerce_scope(row.get("scope")),
-                                "relevance_score": _coerce_score(row.get("relevance_score")),
-                                "title": title,
-                                "url": url,
-                                "norm_url": norm_u,
-                                "source": str(row.get("source") or "News Feed").strip(),
-                                "date": edition_date,
-                                "published_date": pub_date,
-                                "summary": str(row.get("summary") or "").strip(),
-                                "angle": str(row.get("angle") or "").strip(),
-                            }
-                        )
-
-                    if curated:
-                        _log(f"[CURATE] {model_name} (schema={use_schema}) returned {len(curated)} items")
-                        return sort_articles(curated)
-                except Exception as exc:
-                    _log(f"[CURATE] {model_name} (schema={use_schema}) error: {exc}")
+            wait_s = min(30.0, (2 ** min(round_num, 4)) + random.uniform(0.5, 2.0))
+            _log(f"[CURATE] Round {round_num} failed, retrying in {wait_s:.1f}s...")
+            time.sleep(wait_s)
     finally:
         client.close()
 
-    return _fallback_from_candidates(candidates, edition_date)
+    raise RuntimeError(
+        f"Gemini curation failed after {MAX_RETRY_ROUNDS} rounds"
+    ) from last_error

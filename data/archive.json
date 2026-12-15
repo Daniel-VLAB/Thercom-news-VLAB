@@ -1,6 +1,6 @@
 [
   {
-    "pillar": "Grid Flexibility",
+    "pillar": "Market & Pilots",
     "scope": "eu_regional",
     "relevance_score": 5,
     "title": "Renault Group and Tohmo launch Europe's first bidirectional charging (V2G) offer for apartment buildings",
@@ -9,8 +9,8 @@
     "source": "Renault Group",
     "date": "2026-12-15",
     "published_date": "2026-12-14",
-    "summary": "Renault and Tohmo have introduced Europe's first V2G solution specifically designed for apartment complexes. This pilot addresses the challenge of scaling bidirectional charging in multi-unit residential settings.",
-    "angle": "Scaling V2G to multi-unit housing is essential for mass-market adoption of grid-interactive EVs."
+    "summary": "Renault and Tohmo are deploying Europe's first V2G bidirectional charging solutions specifically tailored for multi-family apartment complexes.",
+    "angle": "Extends V2G deployment beyond single-family homes into dense urban residential archetypes."
   },
   {
     "pillar": "Grid Flexibility",
@@ -22,8 +22,34 @@
     "source": "shattered.io",
     "date": "2026-12-15",
     "published_date": "2026-12-10",
-    "summary": "The UK grid could potentially leverage 16 GW of flexible power from electric vehicles by 2030, highlighting the massive role of V2G technology. This capacity is critical for balancing intermittent renewable energy sources.",
-    "angle": "Vehicle-to-grid integration is a cornerstone for future grid stability and flexibility."
+    "summary": "Electric vehicles present a massive opportunity for power system flexibility, projected to deliver up to 16 GW of flexible capacity in the UK by the end of the decade.",
+    "angle": "Highlights the massive untapped potential of vehicle-grid integration for national grid balancing."
+  },
+  {
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 5,
+    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
+    "source": "Transport & Environment",
+    "date": "2026-12-15",
+    "published_date": "2026-12-04",
+    "summary": "Transport & Environment warns that any dilution of European vehicle CO₂ standards directly threatens the ecosystem needed for vehicle-to-grid commercialization.",
+    "angle": "Connects vehicle manufacturing mandates directly to downstream grid flexibility resources."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "UK Scraps Plan for Hydrogen Boilers in Favor of Heat Pumps",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c",
+    "source": "Bloomberg.com",
+    "date": "2026-12-15",
+    "published_date": "2026-12-15",
+    "summary": "The UK government has officially abandoned hydrogen heating mandates, consolidating national strategy squarely behind electrification and heat pumps.",
+    "angle": "Signals a clear regulatory preference for heat electrification over gas alternatives."
   },
   {
     "pillar": "Grid Flexibility",
@@ -35,8 +61,8 @@
     "source": "The EV Report",
     "date": "2026-12-15",
     "published_date": "2026-12-14",
-    "summary": "Osprey Charging argues that current UK grid planning models may be overestimating the peak demand from EVs and heat pumps. This suggests a need for more nuanced, data-driven grid capacity forecasting.",
-    "angle": "Accurate demand forecasting is vital to avoid over-investment in grid infrastructure."
+    "summary": "Industry analysis suggests that official UK grid planning models may be overestimating the raw peak load demand from incoming EVs and heat pumps.",
+    "angle": "Reassesses infrastructure planning assumptions as decentralised flexibility options scale."
   },
   {
     "pillar": "Market & Pilots",
@@ -55,27 +81,14 @@
     "pillar": "EU Policy",
     "scope": "eu_regional",
     "relevance_score": 4,
-    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
-    "source": "Transport & Environment",
+    "title": "Horizon Europe opens €9 million Africa energy call as climate co-fund remains open",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE",
+    "source": "CASRAI",
     "date": "2026-12-15",
     "published_date": "2026-12-04",
-    "summary": "Transport & Environment warns that relaxing CO2 standards for vehicles could reduce the number of EVs on the road, thereby limiting the aggregate capacity available for V2G services. This highlights the link between climate policy and grid flexibility.",
-    "angle": "EU climate policy directly impacts the technical feasibility of future grid-balancing services."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "UK Scraps Plan for Hydrogen Boilers in Favor of Heat Pumps",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c",
-    "source": "Bloomberg.com",
-    "date": "2026-12-15",
-    "published_date": "2026-12-15",
-    "summary": "Matched query '\"heat pump\" UK OR Europe' from Bloomberg.com.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
+    "summary": "The Horizon Europe framework is rolling out targeted funding calls focusing on clean energy transition and international climate cooperation.",
+    "angle": "Demonstrates ongoing EU-backed research funding streams for energy innovation."
   },
   {
     "pillar": "Interoperability",
@@ -130,7 +143,7 @@
     "angle": "Review source details for smart-energy and interoperability relevance."
   },
   {
-    "pillar": "Interoperability",
+    "pillar": "Market & Pilots",
     "scope": "national",
     "relevance_score": 3,
     "title": "UK heat pump installations show signs of recovery in third quarter",
@@ -139,11 +152,11 @@
     "source": "pv magazine Global",
     "date": "2026-12-15",
     "published_date": "2026-12-11",
-    "summary": "Matched query '\"heat pump\" UK OR Europe' from pv magazine Global.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
+    "summary": "Quarterly metrics indicate an uptick in heat pump deployment across the UK, signaling steady consumer adoption despite market hurdles.",
+    "angle": "Tracks the ground-level velocity of building electrification."
   },
   {
-    "pillar": "Interoperability",
+    "pillar": "Market & Pilots",
     "scope": "national",
     "relevance_score": 3,
     "title": "Heat pump grant scheme in England and Wales may run out of money, industry warns",
@@ -152,8 +165,8 @@
     "source": "The Guardian",
     "date": "2026-12-15",
     "published_date": "2026-12-11",
-    "summary": "Matched query '\"heat pump\" UK OR Europe' from The Guardian.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
+    "summary": "Industry stakeholders warn that government subsidies for domestic heat pumps risk premature depletion due to high demand.",
+    "angle": "Emphasizes the critical dependency of residential decarbonization on stable public financing."
   },
   {
     "pillar": "Interoperability",
@@ -196,6 +209,19 @@
   },
   {
     "pillar": "Interoperability",
+    "scope": "global",
+    "relevance_score": 3,
+    "title": "BalanceFaaS Framework Cuts Simulated Serverless Edge Latency and Energy Use",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2ZHWjhrTWZkTEhCdFVQVjhoWjhQQXAwaWZvT0pYaHVJTUJXQndhVWozXzdHWTkyQjNvM1VrSC1iZHFSN29DNjlMQzYxQnAzVUsxX2NqT1YwZHYtNmNnWWRPRE9UZlQ5TGFFMkNKM0k1WU04eEdfTDBLaDNzZ3dual84Y2pJSXFHaXdQU2ZwNkdFX0ZFRThPQW9iN3RMYjBBYWc?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2ZHWjhrTWZkTEhCdFVQVjhoWjhQQXAwaWZvT0pYaHVJTUJXQndhVWozXzdHWTkyQjNvM1VrSC1iZHFSN29DNjlMQzYxQnAzVUsxX2NqT1YwZHYtNmNnWWRPRE9UZlQ5TGFFMkNKM0k1WU04eEdfTDBLaDNzZ3dual84Y2pJSXFHaXdQU2ZwNkdFX0ZFRThPQW9iN3RMYjBBYWc",
+    "source": "Bioengineer.org",
+    "date": "2026-12-15",
+    "published_date": "2026-12-10",
+    "summary": "New edge computing optimization frameworks demonstrate substantial energy reductions for distributed software architectures.",
+    "angle": "Showcases efficiency gains relevant to decentralized smart grid data processing nodes."
+  },
+  {
+    "pillar": "Interoperability",
     "scope": "national",
     "relevance_score": 3,
     "title": "How EVs could help power the UK’s energy grid",
@@ -221,19 +247,6 @@
     "angle": "Open-source standards are essential for achieving true interoperability in the smart home and energy ecosystem."
   },
   {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "Horizon Europe opens €9 million Africa energy call as climate co-fund remains open",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE",
-    "source": "CASRAI",
-    "date": "2026-12-15",
-    "published_date": "2026-12-04",
-    "summary": "Matched query '\"Horizon Europe\" energy OR \"smart buildings\"' from CASRAI.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
     "pillar": "EU Policy",
     "scope": "eu_regional",
     "relevance_score": 3,
@@ -243,7 +256,7 @@
     "source": "research-and-innovation.ec.europa.eu",
     "date": "2026-12-15",
     "published_date": "2026-12-02",
-    "summary": "The EU continues to prioritize long-term energy research, including fusion, as part of its broader innovation strategy. This underscores the EU's commitment to diverse, sustainable energy sources.",
-    "angle": "Long-term R&D funding remains a pillar of the EU's energy sovereignty strategy."
+    "summary": "The European Commission outlines ongoing frameworks and long-term targets for advanced fusion energy R&D initiatives.",
+    "angle": "Highlights long-horizon European energy R&D priorities."
   }
 ]

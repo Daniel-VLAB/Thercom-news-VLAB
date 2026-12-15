@@ -206,5 +206,44 @@
     "published_date": "2026-12-09",
     "summary": "Matched query '\"open source\" \"smart energy\" OR \"home assistant\"' from Open Source For You.",
     "angle": "Review source details for smart-energy and interoperability relevance."
+  },
+  {
+    "pillar": "Interoperability",
+    "scope": "national",
+    "relevance_score": 3,
+    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
+    "source": "Transport & Environment",
+    "date": "2026-12-15",
+    "published_date": "2026-12-04",
+    "summary": "Matched query 'vehicle-to-grid OR V2G Europe OR UK' from Transport & Environment.",
+    "angle": "Review source details for smart-energy and interoperability relevance."
+  },
+  {
+    "pillar": "Interoperability",
+    "scope": "national",
+    "relevance_score": 3,
+    "title": "Horizon Europe opens €9 million Africa energy call as climate co-fund remains open",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm5ZZmdOVDJLWmhDY2ptN1RvMmNoX3lGWmRHcFV1eUVkUVY5NmUzNi1RUXIzU1JuSVhMVE9CQS1zb1JuODNBU0hFM0FMX1QxX20xNVJfU1ZmOWFjejdEeDlLNDBpTW1NaXFxbGpDUFd3dTY2SWFmdVB2RFZUVDVDaVJOZVlpSEE",
+    "source": "CASRAI",
+    "date": "2026-12-15",
+    "published_date": "2026-12-04",
+    "summary": "Matched query '\"Horizon Europe\" energy OR \"smart buildings\"' from CASRAI.",
+    "angle": "Review source details for smart-energy and interoperability relevance."
+  },
+  {
+    "pillar": "Interoperability",
+    "scope": "national",
+    "relevance_score": 3,
+    "title": "EU research and innovation for fusion energy",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc",
+    "source": "research-and-innovation.ec.europa.eu",
+    "date": "2026-12-15",
+    "published_date": "2026-12-02",
+    "summary": "Matched query '\"Horizon Europe\" energy OR \"smart buildings\"' from research-and-innovation.ec.europa.eu.",
+    "angle": "Review source details for smart-energy and interoperability relevance."
   }
 ]

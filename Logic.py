@@ -1,0 +1,356 @@
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+import urllib.parse
+from datetime import datetime, timedelta, timezone
+from typing import Any
+
+import feedparser
+from google import genai
+from google.genai import types
+
+KEYWORDS: list[str] = [
+    "SAREF OR SAREF4ENER",
+    '"smart home" interoperability energy',
+    '"heat pump" flexibility OR demand response',
+    "EU energy data space OR interoperability",
+]
+
+PILLARS: list[str] = [
+    "Interoperability",
+    "Grid Flexibility",
+    "EU Policy",
+    "Market & Pilots",
+]
+
+SCOPES: list[str] = ["global", "eu_regional", "national", "local"]
+
+SCOPE_LABELS: dict[str, str] = {
+    "global": "Global",
+    "eu_regional": "EU / Regional",
+    "national": "National",
+    "local": "Local",
+}
+
+MODELS_TO_TRY: list[str] = [
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+]
+
+MAX_ARTICLES_PER_KEYWORD = 8
+MAX_AGE_DAYS = 7
+ARCHIVE_DAYS = 30
+
+ARTICLE_SCHEMA: dict[str, Any] = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {
+            "pillar": {"type": "STRING", "enum": PILLARS},
+            "scope": {"type": "STRING", "enum": SCOPES},
+            "relevance_score": {"type": "INTEGER"},
+            "title": {"type": "STRING"},
+            "url": {"type": "STRING"},
+            "source": {"type": "STRING"},
+            "published_date": {"type": "STRING"},
+            "summary": {"type": "STRING"},
+            "angle": {"type": "STRING"},
+        },
+        "required": [
+            "pillar",
+            "scope",
+            "relevance_score",
+            "title",
+            "url",
+            "source",
+            "published_date",
+            "summary",
+            "angle",
+        ],
+    },
+}
+
+
+def normalize_title(title: str) -> str:
+    cleaned = re.sub(r"\s+-\s+[^-]+$", "", (title or "").strip())
+    cleaned = re.sub(r"[^a-z0-9]+", " ", cleaned.lower()).strip()
+    return cleaned
+
+
+def normalize_url(url: str) -> str:
+    if not url:
+        return ""
+    parsed = urllib.parse.urlparse(url.strip())
+    qs = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+    filtered_qs = [
+        (k, v)
+        for k, v in qs
+        if not k.lower().startswith(("utm_", "fbclid", "gclid", "oc"))
+    ]
+    clean_query = urllib.parse.urlencode(filtered_qs)
+    clean_path = parsed.path.rstrip("/")
+    return urllib.parse.urlunparse(
+        (parsed.scheme.lower(), parsed.netloc.lower(), clean_path, "", clean_query, "")
+    )
+
+
+def _split_google_news_title(raw_title: str) -> tuple[str, str]:
+    parts = raw_title.rsplit(" - ", 1)
+    if len(parts) == 2 and len(parts[1].strip()) <= 60:
+        return parts[0].strip(), parts[1].strip()
+    return raw_title.strip(), "News Feed"
+
+
+def _entry_to_utc_dt(entry: Any) -> datetime | None:
+    parsed_time = getattr(entry, "published_parsed", None) or getattr(
+        entry, "updated_parsed", None
+    )
+    if not parsed_time:
+        return None
+    try:
+        ts = time.mktime(parsed_time)
+        return datetime.fromtimestamp(ts, tz=timezone.utc)
+    except (OverflowError, ValueError, TypeError):
+        return None
+
+
+def fetch_news(
+    keywords: list[str] | None = None,
+    max_age_days: int = MAX_AGE_DAYS,
+) -> tuple[list[dict[str, str]], dict[str, str]]:
+    """Fetch RSS candidates and return (candidates, url_to_published_date_map)."""
+    queries = keywords if keywords else KEYWORDS
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+    candidates: list[dict[str, str]] = []
+    date_by_norm_url: dict[str, str] = {}
+
+    for kw in queries:
+        encoded = urllib.parse.quote_plus(kw)
+        feed_url = (
+            f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
+        )
+        parsed = feedparser.parse(feed_url)
+        count_for_kw = 0
+
+        for entry in parsed.entries:
+            if count_for_kw >= MAX_ARTICLES_PER_KEYWORD:
+                break
+
+            pub_dt = _entry_to_utc_dt(entry)
+            if pub_dt and pub_dt < cutoff:
+                continue
+
+            raw_title = (getattr(entry, "title", "") or "").strip()
+            raw_link = (getattr(entry, "link", "") or "").strip()
+            if not raw_title or not raw_link:
+                continue
+
+            norm_url = normalize_url(raw_link)
+            norm_title = normalize_title(raw_title)
+            if not norm_url or not norm_title:
+                continue
+            if norm_url in seen_urls or norm_title in seen_titles:
+                continue
+
+            title, source = _split_google_news_title(raw_title)
+            pub_date_str = (
+                pub_dt.strftime("%Y-%m-%d")
+                if pub_dt
+                else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            )
+
+            seen_urls.add(norm_url)
+            seen_titles.add(norm_title)
+            date_by_norm_url[norm_url] = pub_date_str
+            count_for_kw += 1
+
+            candidates.append(
+                {
+                    "keyword": kw,
+                    "title": title,
+                    "source": source,
+                    "url": raw_link,
+                    "norm_url": norm_url,
+                    "published_date": pub_date_str,
+                }
+            )
+
+    return candidates, date_by_norm_url
+
+
+def _coerce_scope(val: Any) -> str:
+    s = str(val or "").strip().lower()
+    if s in SCOPES:
+        return s
+    if "eu" in s or "regional" in s or "europe" in s:
+        return "eu_regional"
+    if "global" in s or "international" in s:
+        return "global"
+    if "local" in s or "city" in s or "municipal" in s:
+        return "local"
+    return "national"
+
+
+def _coerce_score(val: Any) -> int:
+    try:
+        n = int(val)
+        return max(1, min(5, n))
+    except (TypeError, ValueError):
+        return 3
+
+
+def sort_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return sorted(
+        articles,
+        key=lambda a: (
+            _coerce_score(a.get("relevance_score", 3)),
+            str(a.get("published_date", "")),
+        ),
+        reverse=True,
+    )
+
+
+def _fallback_from_candidates(
+    candidates: list[dict[str, str]],
+    edition_date: str,
+) -> list[dict[str, Any]]:
+    fallback_items: list[dict[str, Any]] = []
+    for item in candidates[:15]:
+        fallback_items.append(
+            {
+                "pillar": PILLARS[0],
+                "scope": "national",
+                "relevance_score": 3,
+                "title": item["title"],
+                "url": item["url"],
+                "norm_url": item["norm_url"],
+                "source": item["source"],
+                "date": edition_date,
+                "published_date": item["published_date"],
+                "summary": f"Matched query '{item['keyword']}' from {item['source']}.",
+                "angle": "Review source details for smart-energy and interoperability relevance.",
+            }
+        )
+    return sort_articles(fallback_items)
+
+
+def curate_articles(
+    candidates: list[dict[str, str]],
+    date_by_norm_url: dict[str, str],
+    edition_date: str,
+) -> list[dict[str, Any]]:
+    if not candidates:
+        return []
+
+    api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    if not api_key:
+        return _fallback_from_candidates(candidates, edition_date)
+
+    compact_input = [
+        {
+            "title": c["title"],
+            "source": c["source"],
+            "url": c["url"],
+            "published_date": c["published_date"],
+            "keyword": c["keyword"],
+        }
+        for c in candidates[:40]
+    ]
+
+    prompt = (
+        "You are an editorial analyst for THERCOM-BRIDGE / ODEON (smart energy, "
+        "grid flexibility, interoperability standards, and EU energy policy).\n"
+        "Select and curate the most relevant articles from the input list.\n"
+        "For each selected item, set:\n"
+        "- pillar: one of Interoperability, Grid Flexibility, EU Policy, Market & Pilots\n"
+        "- scope: objective publisher reach, one of:\n"
+        "    * global: worldwide news wires or global institutions (e.g., Reuters, Bloomberg, IEA)\n"
+        "    * eu_regional: EU or multi-country regional outlets (e.g., Euractiv, Politico Europe)\n"
+        "    * national: country-level outlets (regardless of reader country)\n"
+        "    * local: municipal, city, or local project coverage\n"
+        "- relevance_score: integer 1..5 (5 = directly actionable smart-energy/interoperability/EU policy)\n"
+        "- published_date: keep the exact YYYY-MM-DD published_date from input\n"
+        "- summary: concise 1-2 sentence summary\n"
+        "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
+        f"Input articles:\n{json.dumps(compact_input, ensure_ascii=False)}"
+    )
+
+    client = genai.Client(api_key=api_key)
+    try:
+        for model_name in MODELS_TO_TRY:
+            for attempt in range(2):
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema=ARTICLE_SCHEMA,
+                            temperature=0.2,
+                        ),
+                    )
+                    raw_text = (response.text or "").strip()
+                    parsed = json.loads(raw_text)
+                    if not isinstance(parsed, list) or not parsed:
+                        continue
+
+                    curated: list[dict[str, Any]] = []
+                    seen_ids: set[str] = set()
+                    for row in parsed:
+                        if not isinstance(row, dict):
+                            continue
+                        url = str(row.get("url") or "").strip()
+                        title = str(row.get("title") or "").strip()
+                        if not url or not title:
+                            continue
+                        norm_u = normalize_url(url)
+                        norm_t = normalize_title(title)
+                        dedup_key = norm_u or norm_t
+                        if not dedup_key or dedup_key in seen_ids:
+                            continue
+                        seen_ids.add(dedup_key)
+
+                        pillar = row.get("pillar")
+                        if pillar not in PILLARS:
+                            pillar = PILLARS[0]
+
+                        pub_date = (
+                            date_by_norm_url.get(norm_u)
+                            or str(row.get("published_date") or "").strip()
+                            or edition_date
+                        )
+
+                        curated.append(
+                            {
+                                "pillar": pillar,
+                                "scope": _coerce_scope(row.get("scope")),
+                                "relevance_score": _coerce_score(row.get("relevance_score")),
+                                "title": title,
+                                "url": url,
+                                "norm_url": norm_u,
+                                "source": str(row.get("source") or "News Feed").strip(),
+                                "date": edition_date,
+                                "published_date": pub_date,
+                                "summary": str(row.get("summary") or "").strip(),
+                                "angle": str(row.get("angle") or "").strip(),
+                            }
+                        )
+
+                    if curated:
+                        return sort_articles(curated)
+                except Exception as exc:
+                    msg = str(exc)
+                    if ("503" in msg or "429" in msg or "UNAVAILABLE" in msg) and attempt == 0:
+                        time.sleep(2.0)
+                        continue
+                    break
+    finally:
+        client.close()
+
+    return _fallback_from_candidates(candidates, edition_date)

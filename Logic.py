@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -48,10 +49,12 @@ SCOPE_LABELS: dict[str, str] = {
 MODELS_TO_TRY: list[str] = [
     "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
+    "gemini-2.0-flash",
+    "gemini-flash-latest",
 ]
 
 MAX_ARTICLES_PER_KEYWORD = 8
-MAX_AGE_DAYS = 7
+MAX_AGE_DAYS = 14
 ARCHIVE_DAYS = 30
 
 ARTICLE_SCHEMA: dict[str, Any] = {
@@ -82,6 +85,10 @@ ARTICLE_SCHEMA: dict[str, Any] = {
         ],
     },
 }
+
+
+def _log(msg: str) -> None:
+    print(msg, file=sys.stderr, flush=True)
 
 
 def normalize_title(title: str) -> str:
@@ -191,6 +198,7 @@ def fetch_news(
                 }
             )
 
+    _log(f"[RSS] Total unique candidates fetched: {len(candidates)}")
     return candidates, date_by_norm_url
 
 
@@ -230,8 +238,9 @@ def _fallback_from_candidates(
     candidates: list[dict[str, str]],
     edition_date: str,
 ) -> list[dict[str, Any]]:
+    _log(f"[CURATE] Using fallback for {len(candidates[:20])} candidates")
     fallback_items: list[dict[str, Any]] = []
-    for item in candidates[:15]:
+    for item in candidates[:20]:
         fallback_items.append(
             {
                 "pillar": PILLARS[0],
@@ -250,6 +259,15 @@ def _fallback_from_candidates(
     return sort_articles(fallback_items)
 
 
+def _extract_json_array(raw_text: str) -> list[Any]:
+    cleaned = raw_text.strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    parsed = json.loads(cleaned)
+    return parsed if isinstance(parsed, list) else []
+
+
 def curate_articles(
     candidates: list[dict[str, str]],
     date_by_norm_url: dict[str, str],
@@ -260,6 +278,7 @@ def curate_articles(
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not api_key:
+        _log("[CURATE] Missing GEMINI_API_KEY / GOOGLE_API_KEY")
         return _fallback_from_candidates(candidates, edition_date)
 
     compact_input = [
@@ -270,22 +289,21 @@ def curate_articles(
             "published_date": c["published_date"],
             "keyword": c["keyword"],
         }
-        for c in candidates[:40]
+        for c in candidates[:60]
     ]
 
     prompt = (
         "You are an editorial analyst for THERCOM-BRIDGE / ODEON (smart energy, "
         "grid flexibility, interoperability standards, and EU energy policy).\n"
-        "Select and curate the most relevant articles from the input list.\n"
-        "For each selected item, set:\n"
-        "- pillar: one of Interoperability, Grid Flexibility, EU Policy, Market & Pilots\n"
-        "- scope: objective publisher reach, one of:\n"
-        "    * global: worldwide news wires or global institutions (e.g., Reuters, Bloomberg, IEA)\n"
-        "    * eu_regional: EU or multi-country regional outlets (e.g., Euractiv, Politico Europe)\n"
-        "    * national: country-level outlets (regardless of reader country)\n"
-        "    * local: municipal, city, or local project coverage\n"
+        "Select up to 20 of the most relevant articles from the input list and return ONLY a JSON array.\n"
+        "For each selected item, include these exact keys:\n"
+        "- pillar: one of 'Interoperability', 'Grid Flexibility', 'EU Policy', 'Market & Pilots'\n"
+        "- scope: objective publisher reach, one of 'global', 'eu_regional', 'national', 'local'\n"
         "- relevance_score: integer 1..5 (5 = directly actionable smart-energy/interoperability/EU policy)\n"
-        "- published_date: keep the exact YYYY-MM-DD published_date from input\n"
+        "- title: article title\n"
+        "- url: exact url from input\n"
+        "- source: exact source from input\n"
+        "- published_date: exact YYYY-MM-DD published_date from input\n"
         "- summary: concise 1-2 sentence summary\n"
         "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
         f"Input articles:\n{json.dumps(compact_input, ensure_ascii=False)}"
@@ -294,20 +312,23 @@ def curate_articles(
     client = genai.Client(api_key=api_key)
     try:
         for model_name in MODELS_TO_TRY:
-            for attempt in range(2):
+            for use_schema in (True, False):
                 try:
+                    cfg_kwargs: dict[str, Any] = {
+                        "response_mime_type": "application/json",
+                        "temperature": 0.2,
+                    }
+                    if use_schema:
+                        cfg_kwargs["response_schema"] = ARTICLE_SCHEMA
+
                     response = client.models.generate_content(
                         model=model_name,
                         contents=prompt,
-                        config=types.GenerateContentConfig(
-                            response_mime_type="application/json",
-                            response_schema=ARTICLE_SCHEMA,
-                            temperature=0.2,
-                        ),
+                        config=types.GenerateContentConfig(**cfg_kwargs),
                     )
-                    raw_text = (response.text or "").strip()
-                    parsed = json.loads(raw_text)
-                    if not isinstance(parsed, list) or not parsed:
+                    parsed = _extract_json_array(response.text or "")
+                    if not parsed:
+                        _log(f"[CURATE] {model_name} (schema={use_schema}) returned empty list")
                         continue
 
                     curated: list[dict[str, Any]] = []
@@ -353,13 +374,10 @@ def curate_articles(
                         )
 
                     if curated:
+                        _log(f"[CURATE] {model_name} (schema={use_schema}) returned {len(curated)} items")
                         return sort_articles(curated)
                 except Exception as exc:
-                    msg = str(exc)
-                    if ("503" in msg or "429" in msg or "UNAVAILABLE" in msg) and attempt == 0:
-                        time.sleep(2.0)
-                        continue
-                    break
+                    _log(f"[CURATE] {model_name} (schema={use_schema}) error: {exc}")
     finally:
         client.close()
 

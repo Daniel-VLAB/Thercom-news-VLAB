@@ -1,5 +1,70 @@
 [
   {
+    "pillar": "Grid Flexibility",
+    "scope": "eu_regional",
+    "relevance_score": 5,
+    "title": "Renault Group and Tohmo launch Europe's first bidirectional charging (V2G) offer for apartment buildings",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ",
+    "source": "Renault Group",
+    "date": "2026-12-15",
+    "published_date": "2026-12-14",
+    "summary": "Renault and Tohmo have introduced Europe's first V2G solution specifically designed for apartment complexes. This pilot addresses the challenge of scaling bidirectional charging in multi-unit residential settings.",
+    "angle": "Scaling V2G to multi-unit housing is essential for mass-market adoption of grid-interactive EVs."
+  },
+  {
+    "pillar": "Grid Flexibility",
+    "scope": "national",
+    "relevance_score": 5,
+    "title": "EVs Could Give UK Grid 16 GW of Flexible Power by 2030",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB",
+    "source": "shattered.io",
+    "date": "2026-12-15",
+    "published_date": "2026-12-10",
+    "summary": "The UK grid could potentially leverage 16 GW of flexible power from electric vehicles by 2030, highlighting the massive role of V2G technology. This capacity is critical for balancing intermittent renewable energy sources.",
+    "angle": "Vehicle-to-grid integration is a cornerstone for future grid stability and flexibility."
+  },
+  {
+    "pillar": "Grid Flexibility",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "Osprey Charging Says UK Grid Plans Overstate EV, Heat Pump Demand",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEFDNW1nbWo4SUl0dVdPOEk5azFvakJLazhXLWxjOURPZ2k3TlVMMVVBUjNuUWV6aFBtY1VXSEZmYk96YTBPTi10YXdvNXJkS2h4RlRERThtc2tpVXNiTjNCUV9XRW5zYVJjZDM2WEw0VjB0bGpUQ2hRTkVxMVQ1STZn?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEFDNW1nbWo4SUl0dVdPOEk5azFvakJLazhXLWxjOURPZ2k3TlVMMVVBUjNuUWV6aFBtY1VXSEZmYk96YTBPTi10YXdvNXJkS2h4RlRERThtc2tpVXNiTjNCUV9XRW5zYVJjZDM2WEw0VjB0bGpUQ2hRTkVxMVQ1STZn",
+    "source": "The EV Report",
+    "date": "2026-12-15",
+    "published_date": "2026-12-14",
+    "summary": "Osprey Charging argues that current UK grid planning models may be overestimating the peak demand from EVs and heat pumps. This suggests a need for more nuanced, data-driven grid capacity forecasting.",
+    "angle": "Accurate demand forecasting is vital to avoid over-investment in grid infrastructure."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "Beebop Raises $20 Million Series A To Expand Grid Flexibility Platform Across Europe And The U.S.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXNxVDZBMnBaeXBzbWdEQ1NFUmtrVExoMmFWVktmUU45cGRVZDRSeHZsbnpJR0dURmdvLURTZVlycTExRlV5RklVUkdMZGxoMVA3eHJ2Wk0tUGRMWkVUNm5FYVlWY2xicmotMUJPRmVzVDNVYVFvcUZfTFVyajBYQ2NJVWhLMWNwaXprMWt1dEEwQ0xleW5xX1ZoUkxnVUpCOWZXS1IwbVh3dVBsWU5GbzJxZzVuUQ?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXNxVDZBMnBaeXBzbWdEQ1NFUmtrVExoMmFWVktmUU45cGRVZDRSeHZsbnpJR0dURmdvLURTZVlycTExRlV5RklVUkdMZGxoMVA3eHJ2Wk0tUGRMWkVUNm5FYVlWY2xicmotMUJPRmVzVDNVYVFvcUZfTFVyajBYQ2NJVWhLMWNwaXprMWt1dEEwQ0xleW5xX1ZoUkxnVUpCOWZXS1IwbVh3dVBsWU5GbzJxZzVuUQ",
+    "source": "Pulse 2.0",
+    "date": "2026-12-15",
+    "published_date": "2026-12-10",
+    "summary": "Beebop has secured $20 million in funding to scale its grid flexibility platform, which optimizes demand response across European and US markets. The platform aims to bridge the gap between distributed energy resources and grid operators.",
+    "angle": "Investment in software-defined flexibility platforms is accelerating the transition to decentralized energy management."
+  },
+  {
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
+    "source": "Transport & Environment",
+    "date": "2026-12-15",
+    "published_date": "2026-12-04",
+    "summary": "Transport & Environment warns that relaxing CO2 standards for vehicles could reduce the number of EVs on the road, thereby limiting the aggregate capacity available for V2G services. This highlights the link between climate policy and grid flexibility.",
+    "angle": "EU climate policy directly impacts the technical feasibility of future grid-balancing services."
+  },
+  {
     "pillar": "Interoperability",
     "scope": "national",
     "relevance_score": 3,
@@ -42,19 +107,6 @@
     "pillar": "Interoperability",
     "scope": "national",
     "relevance_score": 3,
-    "title": "Osprey Charging Says UK Grid Plans Overstate EV, Heat Pump Demand",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEFDNW1nbWo4SUl0dVdPOEk5azFvakJLazhXLWxjOURPZ2k3TlVMMVVBUjNuUWV6aFBtY1VXSEZmYk96YTBPTi10YXdvNXJkS2h4RlRERThtc2tpVXNiTjNCUV9XRW5zYVJjZDM2WEw0VjB0bGpUQ2hRTkVxMVQ1STZn?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEFDNW1nbWo4SUl0dVdPOEk5azFvakJLazhXLWxjOURPZ2k3TlVMMVVBUjNuUWV6aFBtY1VXSEZmYk96YTBPTi10YXdvNXJkS2h4RlRERThtc2tpVXNiTjNCUV9XRW5zYVJjZDM2WEw0VjB0bGpUQ2hRTkVxMVQ1STZn",
-    "source": "The EV Report",
-    "date": "2026-12-15",
-    "published_date": "2026-12-14",
-    "summary": "Matched query '\"heat pump\" UK OR Europe' from The EV Report.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
     "title": "Can Subsidence Micropiles Also Heat Older UK Homes?",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ltUjZwZkdqS3BndjNGUGo2bUVMM2tIYVAxM0tjUjlwV0hQa3dCSGlEQm9fS01POHVMcU0tS3UwbEJGRTByWVFyMjl4M2NSQnZOY2VpNDZycG9YYm5JdTFvMHJqemtYdDBXdDB6UzZpeldUczdfUHR3TUlzeEJpaVVNMV96Q0d6dGVTY2dfcmlUMUJTdGhYaw?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ltUjZwZkdqS3BndjNGUGo2bUVMM2tIYVAxM0tjUjlwV0hQa3dCSGlEQm9fS01POHVMcU0tS3UwbEJGRTByWVFyMjl4M2NSQnZOY2VpNDZycG9YYm5JdTFvMHJqemtYdDBXdDB6UzZpeldUczdfUHR3TUlzeEJpaVVNMV96Q0d6dGVTY2dfcmlUMUJTdGhYaw",
@@ -62,19 +114,6 @@
     "date": "2026-12-15",
     "published_date": "2026-12-14",
     "summary": "Matched query '\"heat pump\" UK OR Europe' from Blue and Green Tomorrow.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "Renault Group and Tohmo launch Europe's first bidirectional charging (V2G) offer for apartment buildings",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ",
-    "source": "Renault Group",
-    "date": "2026-12-15",
-    "published_date": "2026-12-14",
-    "summary": "Matched query 'vehicle-to-grid OR V2G Europe OR UK' from Renault Group.",
     "angle": "Review source details for smart-energy and interoperability relevance."
   },
   {
@@ -159,32 +198,6 @@
     "pillar": "Interoperability",
     "scope": "national",
     "relevance_score": 3,
-    "title": "EVs Could Give UK Grid 16 GW of Flexible Power by 2030",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB",
-    "source": "shattered.io",
-    "date": "2026-12-15",
-    "published_date": "2026-12-10",
-    "summary": "Matched query 'vehicle-to-grid OR V2G Europe OR UK' from shattered.io.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "Beebop Raises $20 Million Series A To Expand Grid Flexibility Platform Across Europe And The U.S.",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXNxVDZBMnBaeXBzbWdEQ1NFUmtrVExoMmFWVktmUU45cGRVZDRSeHZsbnpJR0dURmdvLURTZVlycTExRlV5RklVUkdMZGxoMVA3eHJ2Wk0tUGRMWkVUNm5FYVlWY2xicmotMUJPRmVzVDNVYVFvcUZfTFVyajBYQ2NJVWhLMWNwaXprMWt1dEEwQ0xleW5xX1ZoUkxnVUpCOWZXS1IwbVh3dVBsWU5GbzJxZzVuUQ?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXNxVDZBMnBaeXBzbWdEQ1NFUmtrVExoMmFWVktmUU45cGRVZDRSeHZsbnpJR0dURmdvLURTZVlycTExRlV5RklVUkdMZGxoMVA3eHJ2Wk0tUGRMWkVUNm5FYVlWY2xicmotMUJPRmVzVDNVYVFvcUZfTFVyajBYQ2NJVWhLMWNwaXprMWt1dEEwQ0xleW5xX1ZoUkxnVUpCOWZXS1IwbVh3dVBsWU5GbzJxZzVuUQ",
-    "source": "Pulse 2.0",
-    "date": "2026-12-15",
-    "published_date": "2026-12-10",
-    "summary": "Matched query '\"demand response\" OR \"grid flexibility\" Europe OR UK' from Pulse 2.0.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
     "title": "How EVs could help power the UK’s energy grid",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw",
@@ -196,7 +209,7 @@
   },
   {
     "pillar": "Interoperability",
-    "scope": "national",
+    "scope": "global",
     "relevance_score": 3,
     "title": "Open-Source Firmware Brings Local Control To Picooc Smart Scales",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0JoR1lRbXpEbTdtUDBjTU90SkJhLUZiWi1WTG1qV2NydUhSMmFYbnVkT0l0cG80U2NUcFVrajU0bEo3SUtZeTJmUUw3V1d2clJ6d2NJT0I0Skl5SFBmWDNvU1JPTXJqamNKQzRtM1llUW84OTUyVG9aY3pTR2w4eF8zTE91MjRidFNOSWtaemFfNzNyZDdERzVfN1I1RkwtbkZHeWJScw?oc=5",
@@ -204,21 +217,8 @@
     "source": "Open Source For You",
     "date": "2026-12-15",
     "published_date": "2026-12-09",
-    "summary": "Matched query '\"open source\" \"smart energy\" OR \"home assistant\"' from Open Source For You.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
-    "source": "Transport & Environment",
-    "date": "2026-12-15",
-    "published_date": "2026-12-04",
-    "summary": "Matched query 'vehicle-to-grid OR V2G Europe OR UK' from Transport & Environment.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
+    "summary": "The development of open-source firmware for consumer smart devices demonstrates a growing trend toward local control and interoperability. This movement reduces reliance on proprietary cloud ecosystems.",
+    "angle": "Open-source standards are essential for achieving true interoperability in the smart home and energy ecosystem."
   },
   {
     "pillar": "Interoperability",
@@ -234,8 +234,8 @@
     "angle": "Review source details for smart-energy and interoperability relevance."
   },
   {
-    "pillar": "Interoperability",
-    "scope": "national",
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
     "relevance_score": 3,
     "title": "EU research and innovation for fusion energy",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc?oc=5",
@@ -243,7 +243,7 @@
     "source": "research-and-innovation.ec.europa.eu",
     "date": "2026-12-15",
     "published_date": "2026-12-02",
-    "summary": "Matched query '\"Horizon Europe\" energy OR \"smart buildings\"' from research-and-innovation.ec.europa.eu.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
+    "summary": "The EU continues to prioritize long-term energy research, including fusion, as part of its broader innovation strategy. This underscores the EU's commitment to diverse, sustainable energy sources.",
+    "angle": "Long-term R&D funding remains a pillar of the EU's energy sovereignty strategy."
   }
 ]

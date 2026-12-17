@@ -7,10 +7,10 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ",
     "source": "Renault Group",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "published_date": "2026-12-14",
-    "summary": "Renault and Tohmo have introduced a V2G solution specifically for apartment buildings, marking a significant step in scaling bidirectional charging in urban environments. This pilot addresses the challenge of deploying flexibility in multi-dwelling units.",
-    "angle": "Scaling V2G to multi-family housing is a key milestone for mass-market grid flexibility adoption."
+    "summary": "Renault and Tohmo have introduced a pioneering V2G service tailored specifically for multi-dwelling apartment blocks in Europe.",
+    "angle": "Overcomes one of the toughest adoption hurdles for vehicle-to-grid integration by targeting shared residential parking."
   },
   {
     "pillar": "Grid Flexibility",
@@ -20,10 +20,62 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB",
     "source": "shattered.io",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "published_date": "2026-12-10",
-    "summary": "Analysis suggests that electric vehicles could provide 16 GW of flexible power to the UK grid by 2030, highlighting the potential of V2G technology. This capacity is critical for balancing intermittent renewable energy sources.",
-    "angle": "Strategic integration of EVs as distributed energy resources is essential for future grid stability."
+    "summary": "New projections indicate that electric vehicles can unlock up to 16 GW of active grid flexibility in the UK by the end of the decade.",
+    "angle": "Highlights the massive scale of flexibility capacity that smart charging and V2G can inject into national grids."
+  },
+  {
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 5,
+    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
+    "source": "Transport & Environment",
+    "date": "2026-12-17",
+    "published_date": "2026-12-04",
+    "summary": "Transport & Environment warns that watering down vehicle CO₂ emission regulations will stall the necessary rollout of bidirectional charging capabilities.",
+    "angle": "Connects overarching EU regulatory ambition directly to the viability of decentralized grid flexibility assets."
+  },
+  {
+    "pillar": "Grid Flexibility",
+    "scope": "global",
+    "relevance_score": 4,
+    "title": "Countries Seek More Grid Flexibility",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWtabUYtYlkwaWNzamY4Q3F4Tnp4STFsb3JsUGpjaTk0X3RVUzBzMDM5aFVOS0ExNGVnRmU3Vlo2QWRJVTY5NG9fakVNSzVHQUFkaWF5WTZYelBPcDI5b3N5bmpEdEdKRktQN3VaaTFHMDN6b2VWaHJDNVo0Rm9sTHYxU0l3bF9YT1gtYjJ0S1NzS0k?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWtabUYtYlkwaWNzamY4Q3F4Tnp4STFsb3JsUGpjaTk0X3RVUzBzMDM5aFVOS0ExNGVnRmU3Vlo2QWRJVTY5NG9fakVNSzVHQUFkaWF5WTZYelBPcDI5b3N5bmpEdEdKRktQN3VaaTFHMDN6b2VWaHJDNVo0Rm9sTHYxU0l3bF9YT1gtYjJ0S1NzS0k",
+    "source": "CBRE",
+    "date": "2026-12-17",
+    "published_date": "2026-12-17",
+    "summary": "Commercial real estate and energy markets are increasingly prioritizing grid flexibility mechanisms to cope with shifting supply dynamics.",
+    "angle": "Demonstrates the growing cross-sector demand for decentralized energy management and demand response solutions."
+  },
+  {
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "India-EU announce six key outcomes, including landmark FTA, Horizon Europe Association and maritime security cooperation",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np",
+    "source": "Revoi.in",
+    "date": "2026-12-17",
+    "published_date": "2026-12-17",
+    "summary": "The EU and India finalized major cooperation agreements, including an association with the Horizon Europe research framework.",
+    "angle": "Expands international collaborative opportunities within EU-funded energy research and innovation frameworks."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "Smart meter households urged to claim free electricity by Monday",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA",
+    "source": "Daily Express",
+    "date": "2026-12-17",
+    "published_date": "2026-12-17",
+    "summary": "UK energy suppliers are leveraging smart meter infrastructure to offer targeted free electricity incentives during off-peak periods.",
+    "angle": "Demonstrates practical utility engagement strategies utilizing smart meter data to drive consumer demand flexibility."
   },
   {
     "pillar": "Market & Pilots",
@@ -39,6 +91,19 @@
     "angle": "Signals a clear regulatory preference for heat electrification over gas alternatives."
   },
   {
+    "pillar": "EU Policy",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "UK Scraps Plan for Hydrogen Boilers in Favor of Heat Pumps",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTWBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTWBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c",
+    "source": "Bloomberg.com",
+    "date": "2026-12-17",
+    "published_date": "2026-12-15",
+    "summary": "The UK government has officially dropped support for hydrogen boilers in residential areas, fully shifting policy focus toward heat pump deployment.",
+    "angle": "Represents a major national policy pivot that heavily impacts European heating decarbonization trajectories."
+  },
+  {
     "pillar": "Interoperability",
     "scope": "global",
     "relevance_score": 4,
@@ -46,10 +111,10 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc",
     "source": "Bioengineer.org",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "published_date": "2026-12-12",
-    "summary": "Researchers have demonstrated that federated learning can effectively analyze home-energy data while maintaining privacy, achieving low error rates in minimal rounds. This approach is highly relevant for secure, decentralized energy data management.",
-    "angle": "Federated learning offers a privacy-preserving path for interoperable energy data analytics."
+    "summary": "Recent tests show that federated machine learning models can accurately analyze home-energy data across decentralized nodes without compromising privacy.",
+    "angle": "Offers a scalable, privacy-preserving technical architecture for managing smart meter and distributed energy resource data."
   },
   {
     "pillar": "Grid Flexibility",
@@ -63,19 +128,6 @@
     "published_date": "2026-12-10",
     "summary": "Beebop has secured $20 million in funding to scale its grid flexibility platform, which optimizes energy demand response across European and US markets. The platform aims to enhance grid resilience through advanced software solutions.",
     "angle": "Increased investment in software-defined grid flexibility platforms signals a maturing market for demand-side management."
-  },
-  {
-    "pillar": "EU Policy",
-    "scope": "eu_regional",
-    "relevance_score": 4,
-    "title": "Weakening CO₂ standards undermines the Vehicle-to-Grid potential of EVs",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDJOajJYaC1mNWM4bm9PWmdhOEh6cUU0b2F1UnE1ZGFNZkcteXk5YWpHTjl4cmVMNkNyazNZbjYyRThVVjlISV90NlQxXy1UV2Z2RDkxYWliRVFVVGdmekc2Yl85YlNxX09EcmxjT01nbmtzaTlQOXplbEtETEwyaDhINVV6cEo1RjBFenRBbkpfX3pfbGtWNHl2WEhUa0RXOS1teEloNnRyVUhNVzF5Q2hvaEI1cXBl",
-    "source": "Transport & Environment",
-    "date": "2026-12-16",
-    "published_date": "2026-12-04",
-    "summary": "Transport & Environment warns that diluting CO2 standards for vehicles could reduce the number of EVs on the road, thereby limiting the aggregate capacity available for V2G grid services. This highlights the link between climate policy and grid flexibility infrastructure.",
-    "angle": "Ambitious vehicle emission standards are a prerequisite for unlocking the full grid-balancing potential of the EV fleet."
   },
   {
     "pillar": "Interoperability",

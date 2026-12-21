@@ -1,29 +1,16 @@
 [
   {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 5,
-    "title": "Millions of smart meters may need replacing to combat AI threat",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy",
-    "source": "The Telegraph",
-    "date": "2026-12-20",
-    "published_date": "2026-12-19",
-    "summary": "Emerging cybersecurity threats driven by AI capabilities raise concerns that millions of deployed smart meters may require hardware or firmware upgrades.",
-    "angle": "Grid cybersecurity standards and device interoperability protocols must continuously adapt to advanced AI threat vectors."
-  },
-  {
     "pillar": "EU Policy",
     "scope": "eu_regional",
     "relevance_score": 5,
-    "title": "India-EU announce six key outcomes, including landmark FTA, Horizon Europe Association and maritime security cooperation",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np",
-    "source": "Revoi.in",
-    "date": "2026-12-20",
-    "published_date": "2026-12-17",
-    "summary": "The EU and India have formalized major agreements, including association with Horizon Europe, opening collaborative research pathways.",
-    "angle": "New Horizon Europe association pacts create funding and research frameworks relevant to future smart energy grids."
+    "title": "What the Electrification Action Plan means for transport",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0pHdmkzalNuREhpMDA1NEs1Z3ZwRkZ6ZUZFeG5sVmcxd3hOVG9jNThNQWQzajBfc0NxWG1EZ3FTZy0yNjROajh1MDUxNHNEaU12MEVvOHJFaHYtVTF4TlRzTU81Rkw4OEFPQzhzY3ZtQ2hucVE2SmhQbXNDakJEeURTaXJLZXhNd2pOUjFkRWlVaG9CRnVqSUxHMmxBTTlsOXNpeQ?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0pHdmkzalNuREhpMDA1NEs1Z3ZwRkZ6ZUZFeG5sVmcxd3hOVG9jNThNQWQzajBfc0NxWG1EZ3FTZy0yNjROajh1MDUxNHNEaU12MEVvOHJFaHYtVTF4TlRzTU81Rkw4OEFPQzhzY3ZtQ2hucVE2SmhQbXNDakJEeURTaXJLZXhNd2pOUjFkRWlVaG9CRnVqSUxHMmxBTTlsOXNpeQ",
+    "source": "Transport & Environment",
+    "date": "2026-12-21",
+    "published_date": "2026-12-15",
+    "summary": "An analysis into the European Union's Electrification Action Plan details strategic priorities for transport sector decarbonization. It underscores regulatory drivers for grid integration.",
+    "angle": "EU-level transport electrification policies directly mandate synchronized smart charging infrastructure."
   },
   {
     "pillar": "Grid Flexibility",
@@ -33,10 +20,10 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMURGSFBJcU54NzYySnZlRlNaekcwQUp0OFF4RnVWYlRfY3ItWmFjY3l3Q3JaQTNLcEdwMW5DNmNBU2NGN0plWDBNdjBBUnBXeG9WZ29EZDh2NDJJSTlaNlFyZ1RMTFFXZExJdTVSaVA5ZlZrUlVCcTh2UXVCblk1QnRLT1ZjMHpmYUxQRW5uOFhVVU9qb3V3Q01UdFJkRC1YZm9VME1yeGhib1kxdURMdjlpS1VKNlQ2YUw3elZPbTJISEhFaDNyYzJVV3p3cFBLcUhFam1qbmhsQQ",
     "source": "Renault Group",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-14",
-    "summary": "Renault and Tohmo have introduced Europe's first commercial bidirectional charging offer tailored specifically for multi-family apartment buildings.",
-    "angle": "Expanding V2G applications into residential multi-dwelling units unlocks new localized flexibility pools."
+    "summary": "Renault and Tohmo are deploying the first multi-dwelling V2G bidirectional charging system in Europe. This targets urban residential flexibility challenges.",
+    "angle": "Overcoming multifamily apartment constraints is the next critical frontier for V2G market deployment."
   },
   {
     "pillar": "Grid Flexibility",
@@ -46,10 +33,10 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB",
     "source": "shattered.io",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-10",
-    "summary": "Electric vehicles are projected to provide up to 16 GW of flexible grid power in the UK by 2030, highlighting the massive potential of V2G integration.",
-    "angle": "Vehicle-to-grid integration is scaling up as a crucial pillar for national grid flexibility."
+    "summary": "Electric vehicles offer massive potential to support the UK energy grid through vehicle-to-grid flexibility by the end of the decade. This highlights major opportunities for smart energy management and aggregation.",
+    "angle": "V2G scaling is shifting from pilot concepts to multi-gigawatt grid planning realities."
   },
   {
     "pillar": "Grid Flexibility",
@@ -76,6 +63,32 @@
     "published_date": "2026-12-04",
     "summary": "Transport & Environment warns that watering down vehicle CO₂ emission regulations will stall the necessary rollout of bidirectional charging capabilities.",
     "angle": "Connects overarching EU regulatory ambition directly to the viability of decentralized grid flexibility assets."
+  },
+  {
+    "pillar": "Interoperability",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "Using onboard monitoring to assess real-world heat pump performance and installation quality",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZHS01vQjBBcEFjU0J4QnRMZmRRTUFPVWFnbGpPWjR6SHdxRmJiQTVxSEdKbkg3WllNOHFQcWVPY1c5OHJUdzRDU0UxbTkzUWtwRVV0Tjl1d0hVRHFGSHZFOUlnOEo5eGwtS2RBQzJ1SWF5R2s4OWZUTk9vR21Sb2pnV3YzTzluY0NjZUxmZ3BWOGN3NThGYWswTC1BTUpoekhzdUpmVGVPbXh5UUxQWWF5SWV4UWtUZkZsM2p1VWxhMl83?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZHS01vQjBBcEFjU0J4QnRMZmRRTUFPVWFnbGpPWjR6SHdxRmJiQTVxSEdKbkg3WllNOHFQcWVPY1c5OHJUdzRDU0UxbTkzUWtwRVV0Tjl1d0hVRHFGSHZFOUlnOEo5eGwtS2RBQzJ1SWF5R2s4OWZUTk9vR21Sb2pnV3YzTzluY0NjZUxmZ3BWOGN3NThGYWswTC1BTUpoekhzdUpmVGVPbXh5UUxQWWF5SWV4UWtUZkZsM2p1VWxhMl83",
+    "source": "Nesta | UK innovation agency for social good",
+    "date": "2026-12-21",
+    "published_date": "2026-12-21",
+    "summary": "Nesta highlights the role of onboard monitoring to evaluate operational efficiency and installation quality in deployed heat pumps. Standardized telemetry is essential for performance assurance.",
+    "angle": "Real-world data validation drives better hardware standards and software integration."
+  },
+  {
+    "pillar": "Grid Flexibility",
+    "scope": "national",
+    "relevance_score": 4,
+    "title": "Millions of smart meters may need replacing to combat AI threat",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy",
+    "source": "The Telegraph",
+    "date": "2026-12-21",
+    "published_date": "2026-12-19",
+    "summary": "Cybersecurity vulnerabilities driven by emerging AI threats suggest potential widespread replacement cycles for legacy smart meters. This presents hardware-software upgrade challenges for grid operators.",
+    "angle": "Grid cybersecurity and smart meter resilience are emerging as critical infrastructure bottlenecks."
   },
   {
     "pillar": "Market & Pilots",
@@ -117,6 +130,19 @@
     "angle": "Large-scale thermal infrastructure projects demonstrate how multi-source thermal networks can interact with regional electrical grids."
   },
   {
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "India-EU announce six key outcomes, including landmark FTA, Horizon Europe Association and maritime security cooperation",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np",
+    "source": "Revoi.in",
+    "date": "2026-12-21",
+    "published_date": "2026-12-17",
+    "summary": "The European Union and India have finalized a broad association including Horizon Europe partnerships. This fosters international joint research in critical clean tech and digital innovation.",
+    "angle": "Expanding Horizon Europe associations broadens collaborative research in clean energy tech."
+  },
+  {
     "pillar": "Grid Flexibility",
     "scope": "global",
     "relevance_score": 4,
@@ -143,17 +169,17 @@
     "angle": "Advanced smart meter rollouts remain the fundamental hardware layer enabling dynamic pricing and consumer-facing grid flexibility."
   },
   {
-    "pillar": "Grid Flexibility",
+    "pillar": "Market & Pilots",
     "scope": "national",
     "relevance_score": 4,
     "title": "Smart meter households urged to claim free electricity by Monday",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA",
     "source": "Daily Express",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-17",
-    "summary": "UK energy suppliers leverage smart meter infrastructure to offer demand-response incentives, rewarding households with free electricity during surplus periods.",
-    "angle": "Consumer-facing demand response programs demonstrate the practical value of smart metering data layers."
+    "summary": "A domestic demand-response campaign offers free electricity windows to smart meter users to balance peak grid loads. Such dynamic pricing initiatives are expanding consumer engagement.",
+    "angle": "Consumer-facing demand flexibility schemes prove effective for active grid balancing."
   },
   {
     "pillar": "Grid Flexibility",
@@ -163,10 +189,10 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNRSjZqdjJGaUxpUFRRcjh6bFhWdEF6WE5fSC1PMzUzcmV4WFFNY2t4TGRNcWk3MGJaYUhRYVBYYm9Za2V5OWtWTXBNWEluRi1OWmVIRjV6M0R5T0NWNW5oTGtteWktUGFqZm40TXp6S0FGdWw5ZVRmb2I4Y2w4ZzdoRHRCaVJmMFdBMkV6Q0F3THVHNkg5dVVzaUp6R0JieDZzYkhMRVVyRWtDb3c",
     "source": "Bloomberg.com",
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "published_date": "2026-12-15",
-    "summary": "The UK government has officially dropped plans to mandate hydrogen boilers in residential properties, fully pivoting support toward heat pumps. The policy shift provides long-awaited regulatory clarity for heating electrification pathways.",
-    "angle": "A decisive national policy pivot that cements heat pumps as the core technology for domestic thermal decarbonization."
+    "summary": "The UK government has formally pivoted away from hydrogen heating in favor of accelerating heat pump adoption. This creates massive new demand for residential thermal flexibility.",
+    "angle": "Definitive policy shifts toward heat pumps escalate the urgency for smart thermal load shifting."
   },
   {
     "pillar": "EU Policy",
@@ -198,19 +224,6 @@
     "pillar": "Interoperability",
     "scope": "global",
     "relevance_score": 4,
-    "title": "Federated Trees Reached Comparable Error in 17 Rounds on Home-Energy Data",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc",
-    "source": "Bioengineer.org",
-    "date": "2026-12-20",
-    "published_date": "2026-12-12",
-    "summary": "New trials demonstrate that federated learning models can accurately train on distributed home-energy datasets without compromising privacy.",
-    "angle": "Federated learning enables collaborative AI analytics across smart homes while safeguarding consumer data."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "global",
-    "relevance_score": 4,
     "title": "BalanceFaaS Framework Cuts Simulated Serverless Edge Latency and Energy Use",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2ZHWjhrTWZkTEhCdFVQVjhoWjhQQXAwaWZvT0pYaHVJTUJXQndhVWozXzdHWTkyQjNvM1VrSC1iZHFSN29DNjlMQzYxQnAzVUsxX2NqT1YwZHYtNmNnWWRPRE9UZlQ5TGFFMkNKM0k1WU04eEdfTDBLaDNzZ3dual84Y2pJSXFHaXdQU2ZwNkdFX0ZFRThPQW9iN3RMYjBBYWc?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2ZHWjhrTWZkTEhCdFVQVjhoWjhQQXAwaWZvT0pYaHVJTUJXQndhVWozXzdHWTkyQjNvM1VrSC1iZHFSN29DNjlMQzYxQnAzVUsxX2NqT1YwZHYtNmNnWWRPRE9UZlQ5TGFFMkNKM0k1WU04eEdfTDBLaDNzZ3dual84Y2pJSXFHaXdQU2ZwNkdFX0ZFRThPQW9iN3RMYjBBYWc",
@@ -221,6 +234,19 @@
     "angle": "Edge computing optimization techniques are vital for processing decentralized smart grid telemetry efficiently."
   },
   {
+    "pillar": "Grid Flexibility",
+    "scope": "national",
+    "relevance_score": 3,
+    "title": "UK Heat pump group argues for enhanced incentive funding",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDU3MEtZUFN6akFTZjVGZ082YWo3NEZ0Y0ZpM01sTERpQzFINlY3aERiZXB3ZXpXbE41NFpBX2t6Q0hsMlpuM0t3OG5GMlE3WTU0bnNJX0dBMmFPOW50UElqamFvZGdsQ1JMcktRNGNxdm5BcUFvY0gyVU5TUXFGZ0dQWmtZWkF2ZmhLVklUYkk0MjZqVzdQVVg2endqUkVJVUVwWnZPWVV2RVBsWFFMREd3?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDU3MEtZUFN6akFTZjVGZ082YWo3NEZ0Y0ZpM01sTERpQzFINlY3aERiZXB3ZXpXbE41NFpBX2t6Q0hsMlpuM0t3OG5GMlE3WTU0bnNJX0dBMmFPOW50UElqamFvZGdsQ1JMcktRNGNxdm5BcUFvY0gyVU5TUXFGZ0dQWmtZWkF2ZmhLVklUYkk0MjZqVzdQVVg2endqUkVJVUVwWnZPWVV2RVBsWFFMREd3",
+    "source": "https://www.facilitiesmanagement-now.com/",
+    "date": "2026-12-21",
+    "published_date": "2026-12-21",
+    "summary": "Industry advocates in the UK are lobbying for strengthened financial incentives to spur sluggish heat pump retrofits. Government subsidies remain vital for heating electrification uptake.",
+    "angle": "Financial stimulus policies dictate the speed of domestic decarbonization transitions."
+  },
+  {
     "pillar": "Interoperability",
     "scope": "global",
     "relevance_score": 3,
@@ -228,36 +254,36 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGJWaFc5clh3dVJFc1I3T3d6TURDLVJJbi1iODJtWHZfVm1kOXJRM2E5SkNpTHNJNnJJakdGeHJLcVRWaE4xLW5Ta1JOSFd4SGVfMVlEc3g4WnB5U0dySlNYOTA4UFZuY1V1Z0V3Ry1QZ1dEZldZazNnaU5TMW4tTkptbjBENm92QWRBemp1OA?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGJWaFc5clh3dVJFc1I3T3d6TURDLVJJbi1iODJtWHZfVm1kOXJRM2E5SkNpTHNJNnJJakdGeHJLcVRWaE4xLW5Ta1JOSFd4SGVfMVlEc3g4WnB5U0dySlNYOTA4UFZuY1V1Z0V3Ry1QZ1dEZldZazNnaU5TMW4tTkptbjBENm92QWRBemp1OA",
     "source": "How-To Geek",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-20",
-    "summary": "An overview of alternative open-source home automation platforms highlights growing diversity in local control software ecosystems.",
-    "angle": "Alternative open-source platforms contribute to broader consumer-side interoperability and local energy management testing."
+    "summary": "An evaluation of alternative open-source smart home automation hubs underscores the growing importance of local, platform-agnostic IoT control. Interoperability remains a key driver for open ecosystems.",
+    "angle": "Open-source automation platforms challenge proprietary ecosystems by prioritizing local device integration."
   },
   {
-    "pillar": "Market & Pilots",
-    "scope": "global",
+    "pillar": "Grid Flexibility",
+    "scope": "eu_regional",
     "relevance_score": 3,
     "title": "Accelerating Europe’s energy transition with ABB drives in high-efficiency heat pump systems",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw",
     "source": "ABB",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-17",
-    "summary": "ABB highlights the role of variable-speed drives in optimizing industrial and commercial heat pump efficiency across Europe.",
-    "angle": "High-efficiency motor drives form an essential hardware foundation for flexible thermal load management."
+    "summary": "ABB highlights variable-speed drives as a key hardware component for optimizing commercial and industrial heat pump efficiency. Advanced motor control improves overall system performance.",
+    "angle": "Component-level efficiency upgrades complement system-wide smart grid control."
   },
   {
-    "pillar": "Market & Pilots",
+    "pillar": "Grid Flexibility",
     "scope": "national",
     "relevance_score": 3,
     "title": "Wales accounts for nearly half of UK's heat pump retrofit decline as installations fall 56%",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLTdpcHVZblotM0hIOG1UaHc0Wmk1VGdIbmF1OG9vdnF5RGhkNmpJZGJjMlFEVEZhSS1BS01nMGFRa2VmWDVYa1pXZW1LOU8zVmQ5ZVEzR21CUzJ2YTdyWWNDOV9uSnAyTEprRjlNNWpVWmtBdURtaTFCRXNzMmNhSEF2RGZmRjBhd2tJRzJscG8?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLTdpcHVZblotM0hIOG1UaHc0Wmk1VGdIbmF1OG9vdnF5RGhkNmpJZGJjMlFEVEZhSS1BS01nMGFRa2VmWDVYa1pXZW1LOU8zVmQ5ZVEzR21CUzJ2YTdyWWNDOV9uSnAyTEprRjlNNWpVWmtBdURtaTFCRXNzMmNhSEF2RGZmRjBhd2tJRzJscG8",
     "source": "Yahoo",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "published_date": "2026-12-17",
-    "summary": "Regional disparities emerge in the UK as Welsh retrofit installations experience a steep 56% drop.",
-    "angle": "Regional adoption bottlenecks emphasize the challenge of uniform clean-heating transitions across decentralized markets."
+    "summary": "Regional data shows a sharp drop in Welsh heat pump installations, highlighting uneven geographic progress in UK clean heating deployment. Targeted regional interventions may be required.",
+    "angle": "Regional disparities in retrofit adoption expose vulnerabilities in national decarbonization targets."
   },
   {
     "pillar": "Market & Pilots",
@@ -323,6 +349,19 @@
     "published_date": "2026-12-13",
     "summary": "Matched query '\"heat pump\" UK OR Europe' from Yahoo.",
     "angle": "Review source details for smart-energy and interoperability relevance."
+  },
+  {
+    "pillar": "Interoperability",
+    "scope": "global",
+    "relevance_score": 3,
+    "title": "Federated Trees Reached Comparable Error in 17 Rounds on Home-Energy Data",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHJGU3VXdGxSUHF5dFdyZ0lPNjBmZFZob0xBTXlKaTRzRURVU0dDRzc2QUx1ejZjZ216dzJDQTNyWjZ3c25KazhNaHRhTVlyVkE4OWoxYmJHWmk1eVcxS2xvMlBGa2JDWng1Rzl1aTlCNUg3ZHlXNU15WGlodHpWSVBpcUZoOEZabWthTllieTB0S2hsQU9id3M4WTk0aHc",
+    "source": "Bioengineer.org",
+    "date": "2026-12-21",
+    "published_date": "2026-12-12",
+    "summary": "Recent research demonstrates efficient federated learning algorithms running on distributed home-energy data datasets without compromising data privacy. This supports decentralized smart grid intelligence.",
+    "angle": "Privacy-preserving machine learning frameworks are essential for decentralized home energy management."
   },
   {
     "pillar": "Market & Pilots",

@@ -7,10 +7,10 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0pHdmkzalNuREhpMDA1NEs1Z3ZwRkZ6ZUZFeG5sVmcxd3hOVG9jNThNQWQzajBfc0NxWG1EZ3FTZy0yNjROajh1MDUxNHNEaU12MEVvOHJFaHYtVTF4TlRzTU81Rkw4OEFPQzhzY3ZtQ2hucVE2SmhQbXNDakJEeURTaXJLZXhNd2pOUjFkRWlVaG9CRnVqSUxHMmxBTTlsOXNpeQ?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0pHdmkzalNuREhpMDA1NEs1Z3ZwRkZ6ZUZFeG5sVmcxd3hOVG9jNThNQWQzajBfc0NxWG1EZ3FTZy0yNjROajh1MDUxNHNEaU12MEVvOHJFaHYtVTF4TlRzTU81Rkw4OEFPQzhzY3ZtQ2hucVE2SmhQbXNDakJEeURTaXJLZXhNd2pOUjFkRWlVaG9CRnVqSUxHMmxBTTlsOXNpeQ",
     "source": "Transport & Environment",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-15",
-    "summary": "An analysis into the European Union's Electrification Action Plan details strategic priorities for transport sector decarbonization. It underscores regulatory drivers for grid integration.",
-    "angle": "EU-level transport electrification policies directly mandate synchronized smart charging infrastructure."
+    "summary": "An analysis of the EU's Electrification Action Plan explores its direct consequences for transport decarbonization and smart charging infrastructure.",
+    "angle": "Connects EU policy directly to transport electrification milestones."
   },
   {
     "pillar": "Grid Flexibility",
@@ -33,10 +33,10 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWlrUVFWam5SbG9qWU0xc3pRaWRpY2dfYXE3UklJVlFjVDNFS3Zra0dETU9PUUxuOUtSNWNUR2lzWXp2X1hqMkRVYmRJSVdZT1lxa0pUbVZWVEpOVkx0MHExaWtReVhXdjF2SkZPcGNGQjZZd3VSeGdJaU9aYVZHVTdCSU5vS0MwUGFDY0VmVmFwQldnd0pRSEVB",
     "source": "shattered.io",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-10",
-    "summary": "Electric vehicles offer massive potential to support the UK energy grid through vehicle-to-grid flexibility by the end of the decade. This highlights major opportunities for smart energy management and aggregation.",
-    "angle": "V2G scaling is shifting from pilot concepts to multi-gigawatt grid planning realities."
+    "summary": "Projections indicate that electric vehicles could provide the UK grid with 16 GW of flexible power capacity by the end of the decade. This underscores the massive scaling potential of V2G integration.",
+    "angle": "Highlights the massive grid-balancing capacity locked in passenger EV fleets."
   },
   {
     "pillar": "Grid Flexibility",
@@ -65,30 +65,69 @@
     "angle": "Connects overarching EU regulatory ambition directly to the viability of decentralized grid flexibility assets."
   },
   {
-    "pillar": "Interoperability",
+    "pillar": "Market & Pilots",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "Renault V2G Bidirectional EV Charging Solutions for Apartments",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVDJGNTVlVExPbHEwTnk5MnYwdXdiaXBnMGVxdXRiOW1XYkxadklnbEtCQWZocVZXV3dFTTVIbHc4b2ttbDNXdFdQb2pnZnhObTE3SHktWlVBWmNEaklRTWRFNWZVd1dGU0c5UnRrMEkxdXBjVm8yUU1ZbnlxcWhpcE9DdnpQcG1UVzR2bWUxTE5WYVY3dW1lSlZCV3NxMjRNRFFNcDBCbFFXVDZEX2dPQy1Xb25jczVYWlZHVldiV2lGLU92eFluU1pMY0w3T29KSGlfcTVaQ1JlLU93Wm1Mbkhn?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVDJGNTVlVExPbHEwTnk5MnYwdXdiaXBnMGVxdXRiOW1XYkxadklnbEtCQWZocVZXV3dFTTVIbHc4b2ttbDNXdFdQb2pnZnhObTE3SHktWlVBWmNEaklRTWRFNWZVd1dGU0c5UnRrMEkxdXBjVm8yUU1ZbnlxcWhpcE9DdnpQcG1UVzR2bWUxTE5WYVY3dW1lSlZCV3NxMjRNRFFNcDBCbFFXVDZEX2dPQy1Xb25jczVYWlZHVldiV2lGLU92eFluU1pMY0w3T29KSGlfcTVaQ1JlLU93Wm1Mbkhn",
+    "source": "Fuel Cells Works",
+    "date": "2026-12-22",
+    "published_date": "2026-12-22",
+    "summary": "Renault is expanding bidirectional charging offerings to multi-family apartment buildings, tackling a key deployment barrier for V2G adoption.",
+    "angle": "Multi-apartment V2G deployment models are critical for scaling urban flexibility."
+  },
+  {
+    "pillar": "Grid Flexibility",
     "scope": "national",
     "relevance_score": 4,
     "title": "Using onboard monitoring to assess real-world heat pump performance and installation quality",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZHS01vQjBBcEFjU0J4QnRMZmRRTUFPVWFnbGpPWjR6SHdxRmJiQTVxSEdKbkg3WllNOHFQcWVPY1c5OHJUdzRDU0UxbTkzUWtwRVV0Tjl1d0hVRHFGSHZFOUlnOEo5eGwtS2RBQzJ1SWF5R2s4OWZUTk9vR21Sb2pnV3YzTzluY0NjZUxmZ3BWOGN3NThGYWswTC1BTUpoekhzdUpmVGVPbXh5UUxQWWF5SWV4UWtUZkZsM2p1VWxhMl83?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZHS01vQjBBcEFjU0J4QnRMZmRRTUFPVWFnbGpPWjR6SHdxRmJiQTVxSEdKbkg3WllNOHFQcWVPY1c5OHJUdzRDU0UxbTkzUWtwRVV0Tjl1d0hVRHFGSHZFOUlnOEo5eGwtS2RBQzJ1SWF5R2s4OWZUTk9vR21Sb2pnV3YzTzluY0NjZUxmZ3BWOGN3NThGYWswTC1BTUpoekhzdUpmVGVPbXh5UUxQWWF5SWV4UWtUZkZsM2p1VWxhMl83",
     "source": "Nesta | UK innovation agency for social good",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-21",
-    "summary": "Nesta highlights the role of onboard monitoring to evaluate operational efficiency and installation quality in deployed heat pumps. Standardized telemetry is essential for performance assurance.",
-    "angle": "Real-world data validation drives better hardware standards and software integration."
+    "summary": "Nesta study explores onboard monitoring metrics to ensure heat pumps deliver optimal real-world efficiency and installation standards.",
+    "angle": "Data-driven performance tracking is essential for reliable heat pump demand response."
   },
   {
-    "pillar": "Grid Flexibility",
+    "pillar": "EU Policy",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "Europe Cuts Refrigerant Supply in Half on January 1",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2xKX1NkbFBpaGZiZmRjNFp2aTZ1NEVBcDBFSDVaMU9UNkd4SXRaZWxSaXBPZFJhT3dlLVloTWZtVVlRQmFZb0tuVTRFcVQ2WDlHX1A3WDJITzljQnpTV2JKSWNfVkRNbVpYWHFKQjh1MGlIdTlvbXUzUTdoTDZwZWZMOFNEX1hZNkJxaUpTMHNXRzhtQ21j?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2xKX1NkbFBpaGZiZmRjNFp2aTZ1NEVBcDBFSDVaMU9UNkd4SXRaZWxSaXBPZFJhT3dlLVloTWZtVVlRQmFZb0tuVTRFcVQ2WDlHX1A3WDJITzljQnpTV2JKSWNfVkRNbVpYWHFKQjh1MGlIdTlvbXUzUTdoTDZwZWZMOFNEX1hZNkJxaUpTMHNXRzhtQ21j",
+    "source": "Environment+Energy Leader",
+    "date": "2026-12-22",
+    "published_date": "2026-12-21",
+    "summary": "The EU's aggressive phasedown of F-gases halves available refrigerant supply, forcing manufacturers to adapt HVAC designs rapidly.",
+    "angle": "Regulatory pressure on thermal equipment design accelerates green transition timelines."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "eu_regional",
+    "relevance_score": 4,
+    "title": "EHPA reports 11% rise in heat pump sales across 12 European countries",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW1TSG44TnR0WWhNWnhQVGhrYTVyX3RtdE9iUUNsbWpBNXQ1Vm9YOWVDLWFaX01WS0EtYkIyQU5VVXo4SlU5NUw2Mk5teXFmanJDTEp3TzlTVngtUmVhTndNRXcwREhCbnVYZGhyWW1CWS1JNzltcnZjMFc3dWhIVlJ6ZnZIaGFjWUNnZllTRWJGVFQ3c0I5aTZyWHh4OWs?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW1TSG44TnR0WWhNWnhQVGhrYTVyX3RtdE9iUUNsbWpBNXQ1Vm9YOWVDLWFaX01WS0EtYkIyQU5VVXo4SlU5NUw2Mk5teXFmanJDTEp3TzlTVngtUmVhTndNRXcwREhCbnVYZGhyWW1CWS1JNzltcnZjMFc3dWhIVlJ6ZnZIaGFjWUNnZllTRWJGVFQ3c0I5aTZyWHh4OWs",
+    "source": "Refindustry",
+    "date": "2026-12-22",
+    "published_date": "2026-12-20",
+    "summary": "European heat pump sales show an 11% recovery across monitored countries, signaling renewed momentum for building electrification.",
+    "angle": "Tracking thermal flexibility assets as they penetrate the European residential market."
+  },
+  {
+    "pillar": "Interoperability",
     "scope": "national",
     "relevance_score": 4,
     "title": "Millions of smart meters may need replacing to combat AI threat",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejVTdHRDcmgzRFRFU0lCS3Jmb1ZycXA0Vm1aSzlzMEh0REFTdWU5TU9LUFdBQzhSendiVndoN3hpRXU1M3B4Q0NJOXo1ekNlaExVQWk2UE9leVBVWnR1SlR0aWlXeTQtUHZicHhNY0lBSEJHUzFsWmVJRVFJYUdjUE9UU1M4b1FOTVB0OHlIMmo5b0ZGYkZicDY3RDZEVXpKcUt6eUZyVkJMNzMy",
     "source": "The Telegraph",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-19",
-    "summary": "Cybersecurity vulnerabilities driven by emerging AI threats suggest potential widespread replacement cycles for legacy smart meters. This presents hardware-software upgrade challenges for grid operators.",
-    "angle": "Grid cybersecurity and smart meter resilience are emerging as critical infrastructure bottlenecks."
+    "summary": "Emerging cybersecurity threats driven by AI could necessitate widespread hardware replacements across the UK smart meter fleet.",
+    "angle": "Cybersecurity resilience is a foundational requirement for smart meter interoperability."
   },
   {
     "pillar": "Market & Pilots",
@@ -137,10 +176,10 @@
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk41MXVsWm5GSHBuWC1XN0F0VThjWGUxQ2d3YllhM3VtQm9HU0l6UThjTFpMTDhLSWk0a3FWV3E3OERCMllSOEJXLXI5S2d2YUVkQnlZNlQ2QWZHOGFZVF9jZ3VpUlNnZXhsbDdNQ1JvZUZsZ2RjMDBNeExsSmRpejV2Y2FoR1FnNThYYTFlTlpZTFZ2S2E2THlYRXFNb1RuR3ZJMC00X01MazVyUmVHcEI2Tk1vWUtnc2pJRWl2NnE4WExLdWlaa05yNmc5VkZTWTh5VGZTdnlUQ0Np",
     "source": "Revoi.in",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-17",
-    "summary": "The European Union and India have finalized a broad association including Horizon Europe partnerships. This fosters international joint research in critical clean tech and digital innovation.",
-    "angle": "Expanding Horizon Europe associations broadens collaborative research in clean energy tech."
+    "summary": "The EU and India finalized a major agreement including Horizon Europe association, fostering joint R&D partnerships.",
+    "angle": "Expands transnational clean energy research networks under Horizon Europe frameworks."
   },
   {
     "pillar": "Grid Flexibility",
@@ -169,17 +208,17 @@
     "angle": "Advanced smart meter rollouts remain the fundamental hardware layer enabling dynamic pricing and consumer-facing grid flexibility."
   },
   {
-    "pillar": "Market & Pilots",
-    "scope": "national",
+    "pillar": "Grid Flexibility",
+    "scope": "eu_regional",
     "relevance_score": 4,
-    "title": "Smart meter households urged to claim free electricity by Monday",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA",
-    "source": "Daily Express",
-    "date": "2026-12-21",
+    "title": "Accelerating Europe’s energy transition with ABB drives in high-efficiency heat pump systems",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw",
+    "source": "ABB",
+    "date": "2026-12-22",
     "published_date": "2026-12-17",
-    "summary": "A domestic demand-response campaign offers free electricity windows to smart meter users to balance peak grid loads. Such dynamic pricing initiatives are expanding consumer engagement.",
-    "angle": "Consumer-facing demand flexibility schemes prove effective for active grid balancing."
+    "summary": "Industrial drives implementation details demonstrate how advanced motor control optimizes high-efficiency heat pump performance across Europe.",
+    "angle": "Industrial efficiency components enhance the reliability of large-scale thermal loads."
   },
   {
     "pillar": "Grid Flexibility",
@@ -236,15 +275,28 @@
   {
     "pillar": "Grid Flexibility",
     "scope": "national",
+    "relevance_score": 4,
+    "title": "How EVs could help power the UK’s energy grid",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw",
+    "source": "EV Infrastructure News",
+    "date": "2026-12-22",
+    "published_date": "2026-12-09",
+    "summary": "An overview of how flexible EV charging infrastructure and smart tariffs can alleviate peak load pressures on the UK power network.",
+    "angle": "Reinforces the narrative around EV-to-grid flexibility mechanisms."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "national",
     "relevance_score": 3,
     "title": "UK Heat pump group argues for enhanced incentive funding",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDU3MEtZUFN6akFTZjVGZ082YWo3NEZ0Y0ZpM01sTERpQzFINlY3aERiZXB3ZXpXbE41NFpBX2t6Q0hsMlpuM0t3OG5GMlE3WTU0bnNJX0dBMmFPOW50UElqamFvZGdsQ1JMcktRNGNxdm5BcUFvY0gyVU5TUXFGZ0dQWmtZWkF2ZmhLVklUYkk0MjZqVzdQVVg2endqUkVJVUVwWnZPWVV2RVBsWFFMREd3?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDU3MEtZUFN6akFTZjVGZ082YWo3NEZ0Y0ZpM01sTERpQzFINlY3aERiZXB3ZXpXbE41NFpBX2t6Q0hsMlpuM0t3OG5GMlE3WTU0bnNJX0dBMmFPOW50UElqamFvZGdsQ1JMcktRNGNxdm5BcUFvY0gyVU5TUXFGZ0dQWmtZWkF2ZmhLVklUYkk0MjZqVzdQVVg2endqUkVJVUVwWnZPWVV2RVBsWFFMREd3",
     "source": "https://www.facilitiesmanagement-now.com/",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-21",
-    "summary": "Industry advocates in the UK are lobbying for strengthened financial incentives to spur sluggish heat pump retrofits. Government subsidies remain vital for heating electrification uptake.",
-    "angle": "Financial stimulus policies dictate the speed of domestic decarbonization transitions."
+    "summary": "Industry representatives in the UK are lobbying for stronger government subsidies to accelerate stalled heat pump deployment targets.",
+    "angle": "Highlights market dependence on policy-driven financial incentives."
   },
   {
     "pillar": "Interoperability",
@@ -254,23 +306,23 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGJWaFc5clh3dVJFc1I3T3d6TURDLVJJbi1iODJtWHZfVm1kOXJRM2E5SkNpTHNJNnJJakdGeHJLcVRWaE4xLW5Ta1JOSFd4SGVfMVlEc3g4WnB5U0dySlNYOTA4UFZuY1V1Z0V3Ry1QZ1dEZldZazNnaU5TMW4tTkptbjBENm92QWRBemp1OA?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGJWaFc5clh3dVJFc1I3T3d6TURDLVJJbi1iODJtWHZfVm1kOXJRM2E5SkNpTHNJNnJJakdGeHJLcVRWaE4xLW5Ta1JOSFd4SGVfMVlEc3g4WnB5U0dySlNYOTA4UFZuY1V1Z0V3Ry1QZ1dEZldZazNnaU5TMW4tTkptbjBENm92QWRBemp1OA",
     "source": "How-To Geek",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "published_date": "2026-12-20",
-    "summary": "An evaluation of alternative open-source smart home automation hubs underscores the growing importance of local, platform-agnostic IoT control. Interoperability remains a key driver for open ecosystems.",
-    "angle": "Open-source automation platforms challenge proprietary ecosystems by prioritizing local device integration."
+    "summary": "Review of alternative open-source ecosystems for device management and local smart home interoperability.",
+    "angle": "Reflects growing consumer demand for open, interoperable device control platforms."
   },
   {
     "pillar": "Grid Flexibility",
-    "scope": "eu_regional",
+    "scope": "national",
     "relevance_score": 3,
-    "title": "Accelerating Europe’s energy transition with ABB drives in high-efficiency heat pump systems",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWdUVnhWcFE5UFpFRHMwLWp2MWE4cDVsbzlITWQ2eWVCREZaOFNqVjVKMy0wWUZSUmhLWDVNRGVrZm5hcGMyQXo5dFN5SklZbkRDZmhhQldZX2RhX0FPQ19zV3RLQVFKMEtIN0RjeU5QSHd0Q19BMXpDODZUUTJwOXNCcklhZjhBSVJUOXVKQU1fQmxOemszc1NidmJsU1pfSll4ZnBMSnNKSXpwZjh4T1hkYjlBQjZLOGt4TjR6UXNSd25ON05Db3c2bk1oZw",
-    "source": "ABB",
-    "date": "2026-12-21",
+    "title": "Smart meter households urged to claim free electricity by Monday",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3dNVVNQU2NZcExrRU1PRk1jNEczc0ZpNkRGbDQ3cEVvWk95NWVpUnRoU0RiRjNuc2tRRFUtNGVIRnpRNWg4RDR2QjJHM013d0cxQTVRNlhPc3RIcWVraU5QU1NyVnBPRkFseThwbENJemM4UXhhNG5XckZZeC1YblkxSHp4VHZqbF9tOVh3dVgtSzV6SXfSAZsBQVVfeXFMUFE3cVFaZ3lyYmgzWHY5X1VfRUtKRTlBNEdEcTJsSWJhcTNacWZQUzNmYVpaWDhKcmtKLTZDODIxVFllM3pEVFdjTzgwYnNpWGdnNmxmQ2RHWC1EWnJWZk1aTkduVTE5cUNqVjZHZVJ1MElDZ0dra0NLQUhMRXNoUUhmZENNYWd0TzhzVktLd0pIYjdzWUNhOUFORTA",
+    "source": "Daily Express",
+    "date": "2026-12-22",
     "published_date": "2026-12-17",
-    "summary": "ABB highlights variable-speed drives as a key hardware component for optimizing commercial and industrial heat pump efficiency. Advanced motor control improves overall system performance.",
-    "angle": "Component-level efficiency upgrades complement system-wide smart grid control."
+    "summary": "UK energy suppliers leverage smart meter infrastructure to offer targeted demand-shifting incentives during grid constraint periods.",
+    "angle": "Consumer-facing demand response trials validate smart meter utility."
   },
   {
     "pillar": "Grid Flexibility",
@@ -284,6 +336,19 @@
     "published_date": "2026-12-17",
     "summary": "Regional data shows a sharp drop in Welsh heat pump installations, highlighting uneven geographic progress in UK clean heating deployment. Targeted regional interventions may be required.",
     "angle": "Regional disparities in retrofit adoption expose vulnerabilities in national decarbonization targets."
+  },
+  {
+    "pillar": "Market & Pilots",
+    "scope": "national",
+    "relevance_score": 3,
+    "title": "Wales accounts for nearly half of UK's heat pump retrofit decline as installations fall 56%",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakdieXF4ODl4VzdkVnFndGQ0MWlCaFpLcFh5d3ByMUQ4X04zLURLam44MDA0OEZ5ajFUc3hZSkxVRzgtRzVrUjJ0dXRuT1Q1dThWUHdwbWxockdpdm8yVDRFakFkUndKdjBWR2E1dmxGQmVaMjJOMmlJQlJKVGMwVUstOTdta3BtUnlFak9oaw?oc=5",
+    "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakdieXF4ODl4VzdkVnFndGQ0MWlCaFpLcFh5d3ByMUQ4X04zLURLam44MDA0OEZ5ajFUc3hZSkxVRzgtRzVrUjJ0dXRuT1Q1dThWUHdwbWxockdpdm8yVDRFakFkUndKdjBWR2E1dmxGQmVaMjJOMmlJQlJKVGMwVUstOTdta3BtUnlFak9oaw",
+    "source": "The Cool Down",
+    "date": "2026-12-22",
+    "published_date": "2026-12-17",
+    "summary": "Geographic analysis shows sharp drops in regional UK heat pump retrofits, emphasizing the uneven rollout of clean tech.",
+    "angle": "Identifies regional hurdles facing residential decarbonization goals."
   },
   {
     "pillar": "Market & Pilots",
@@ -371,10 +436,10 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUNtZldEX3ZBQTVTREkxZVRWdWpXREk0eVNPQmR1RFBFamFwc0JiMFV1UVFOUjJvWU1XdGluTlZxZ0VHZm5KY0J1N3BTeV9hYXN2OEFrQ3JNbWMwWEV2YnJMVGQwUmFlTGJyV3JtTE1IRmRtY3Zsek5Yc25HcTF3QUg2a1lBZm5ncGsxNkNDNVRIbjNWLW82N01QSHRiVlZUUElQTWdHY1hpZw?oc=5",
     "norm_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUNtZldEX3ZBQTVTREkxZVRWdWpXREk0eVNPQmR1RFBFamFwc0JiMFV1UVFOUjJvWU1XdGluTlZxZ0VHZm5KY0J1N3BTeV9hYXN2OEFrQ3JNbWMwWEV2YnJMVGQwUmFlTGJyV3JtTE1IRmRtY3Zsek5Yc25HcTF3QUg2a1lBZm5ncGsxNkNDNVRIbjNWLW82N01QSHRiVlZUUElQTWdHY1hpZw",
     "source": "pv magazine Global",
-    "date": "2026-12-20",
+    "date": "2026-12-22",
     "published_date": "2026-12-11",
-    "summary": "Recent market data indicates a rebound in UK residential heat pump deployments following earlier quarterly slumps.",
-    "angle": "Market recovery trends in domestic electrification underline the need for standardized smart-tariff integration."
+    "summary": "Q3 data indicates a tentative rebound in British heat pump deployment following earlier market dips.",
+    "angle": "Market recovery signals steady growth for residential electrification portfolios."
   },
   {
     "pillar": "Market & Pilots",
@@ -426,19 +491,6 @@
     "date": "2026-12-15",
     "published_date": "2026-12-10",
     "summary": "Matched query '\"smart meter\" UK OR Europe' from LBC.",
-    "angle": "Review source details for smart-energy and interoperability relevance."
-  },
-  {
-    "pillar": "Interoperability",
-    "scope": "national",
-    "relevance_score": 3,
-    "title": "How EVs could help power the UK’s energy grid",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw?oc=5",
-    "norm_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajJFVjdfSy1NV2tQRzFHWnhhX0pZOUcweFZjM1dYMjdWRl9VTDV4RmRXaDFFSWtLNldYWHU3WFlORFcyLVpLXzAxemc0Y242WlYwYk9NLWRFMlZCZ3pzbUtnMlJESUw4bzNNTGhHT2JJRGY2am93cThkYjZOSVhJcld6azN1ajFicUU3OVo0bw",
-    "source": "EV Infrastructure News",
-    "date": "2026-12-15",
-    "published_date": "2026-12-09",
-    "summary": "Matched query 'vehicle-to-grid OR V2G Europe OR UK' from EV Infrastructure News.",
     "angle": "Review source details for smart-energy and interoperability relevance."
   },
   {

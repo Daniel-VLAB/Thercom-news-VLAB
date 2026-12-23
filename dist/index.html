@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THERCOM-BRIDGE / ODEON — V-LAB Radar</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root {
+      --bg: #0e131b; --surface: #151d29; --surface-2: #1c2636;
+      --border: #28354a; --text: #e9eff7; --muted: #95a5bd;
+      --accent: #3b82f6; --accent-soft: rgba(59, 130, 246, 0.16);
+      --fav: #fbbf24; --danger: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; line-height: 1.45; padding: 1rem; }
+    .wrap { max-width: 1160px; margin: 0 auto; }
+    .hidden { display: none !important; }
+
+    /* Auth Box */
+    .auth-box { max-width: 380px; margin: 4rem auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
+    .auth-box input { width: 100%; padding: 0.55rem 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 0.9rem; }
+    .btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 0.55rem 0.9rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .msg { font-size: 0.8rem; color: var(--muted); min-height: 1.1rem; }
+
+    /* Topbar & Tabs */
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.9rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; }
+    .vlab-badge { width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, #1d4ed8, #0284c7); color: #fff; font-weight: 800; font-size: 0.82rem; display: grid; place-items: center; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+    .tab { background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0.38rem 0.85rem; font-size: 0.8rem; cursor: pointer; }
+    .tab.active { background: var(--accent-soft); color: #dbeafe; border-color: var(--accent); font-weight: 600; }
+
+    /* Grid & Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.95rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+    .meta-top { display: flex; justify-content: space-between; font-size: 0.74rem; color: var(--muted); gap: 0.4rem; }
+    .badge { border-radius: 999px; padding: 0.14rem 0.5rem; font-size: 0.7rem; font-weight: 600; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); }
+    .card-title { font-size: 0.96rem; font-weight: 650; }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .summary { font-size: 0.84rem; color: #cbd5e1; }
+    .angle { background: var(--surface-2); border-left: 3px solid var(--accent); padding: 0.45rem 0.65rem; border-radius: 6px; font-size: 0.79rem; color: var(--muted); }
+    .card-foot { margin-top: auto; padding-top: 0.35rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--muted); }
+    .fav-btn { background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.5rem; font-size: 0.9rem; cursor: pointer; color: var(--muted); }
+    .fav-btn.is-fav { color: var(--fav); border-color: rgba(251, 191, 36, 0.55); background: rgba(251, 191, 36, 0.12); }
+
+    /* Settings */
+    .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 680px; display: flex; flex-direction: column; gap: 0.85rem; }
+    .settings-box textarea { width: 100%; min-height: 220px; padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-family: monospace; font-size: 0.85rem; }
+    .empty-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- LOGIN VIEW -->
+    <div id="auth-view" class="auth-box">
+      <div class="brand">
+        <div class="vlab-badge">V-LAB</div>
+        <div><strong>News Radar Login</strong></div>
+      </div>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Password" />
+      <div style="display:flex; gap:0.5rem;">
+        <button class="btn" style="flex:1" onclick="signIn()">Sign In</button>
+        <button class="btn btn-ghost" style="flex:1" onclick="signUp()">Sign Up</button>
+      </div>
+      <div id="auth-msg" class="msg"></div>
+    </div>
+
+    <!-- APP VIEW -->
+    <div id="app-view" class="hidden">
+      <header class="topbar">
+        <div class="brand">
+          <div class="vlab-badge">V-LAB</div>
+          <div>
+            <div style="font-weight:700;">THERCOM-BRIDGE / ODEON Radar</div>
+            <div id="user-email" style="font-size:0.78rem; color:var(--muted);"></div>
+          </div>
+        </div>
+        <div class="tabs">
+          <button class="tab active" data-view="latest" onclick="switchView('latest')">Latest</button>
+          <button class="tab" data-view="archive" onclick="switchView('archive')">Archive · 30d</button>
+          <button class="tab" data-view="favourites" onclick="switchView('favourites')">★ Favourites (<span id="fav-count">0</span>)</button>
+          <button class="tab" data-view="settings" onclick="switchView('settings')">⚙ Keywords</button>
+          <button class="tab" onclick="signOut()">Sign Out</button>
+        </div>
+      </header>
+
+      <section id="view-latest"></section>
+      <section id="view-archive" class="hidden"></section>
+      <section id="view-favourites" class="hidden"></section>
+      <section id="view-settings" class="hidden">
+        <div class="settings-box">
+          <h3>Your Custom Keywords</h3>
+          <p style="font-size:0.82rem; color:var(--muted);">One Google News query per line. The next scheduled or manual workflow run will use this list for your account.</p>
+          <textarea id="keywords-input" placeholder='SAREF OR SAREF4ENER&#10;"heat pump" UK OR Europe'></textarea>
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <button class="btn" onclick="saveKeywords()">Save Keywords</button>
+            <span id="settings-msg" class="msg"></span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const SUPABASE_URL = "https://xsycodqdtepghvmikgyt.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_923R1wSX4LNjCPEYIQZt2A_01nx1Wc3";
+    const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    let currentUser = null;
+    let allArticles = [];
+    let favSet = new Set();
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+
+    async function signIn() {
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+      const { error } = await sb.auth.signInWithPassword({ email, password });
+      document.getElementById("auth-msg").textContent = error ? error.message : "";
+    }
+
+    async function signUp() {
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+      const { error } = await sb.auth.signUp({ email, password });
+      document.getElementById("auth-msg").textContent = error ? error.message : "Account created! You can sign in now.";
+    }
+
+    async function signOut() {
+      await sb.auth.signOut();
+    }
+
+    function switchView(name) {
+      document.querySelectorAll(".tab[data-view]").forEach(t => t.classList.toggle("active", t.dataset.view === name));
+      ["latest", "archive", "favourites", "settings"].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle("hidden", v !== name);
+      });
+    }
+
+    function renderCard(a) {
+      const isFav = favSet.has(a.id);
+      return `
+        <article class="card">
+          <div class="meta-top">
+            <div><span class="badge">${esc(a.pillar)}</span> <span class="badge">${esc(a.scope)} · ${esc(a.relevance_score)}/5</span></div>
+            <span>Pub: ${esc(a.published_date)}</span>
+          </div>
+          <h2 class="card-title"><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2>
+          <p class="summary">${esc(a.summary)}</p>
+          <div class="angle"><strong>Angle:</strong> ${esc(a.angle)}</div>
+          <div class="card-foot">
+            <span>${esc(a.source)}</span>
+            <button class="fav-btn ${isFav ? "is-fav" : ""}" onclick="toggleFav(${a.id})">${isFav ? "★" : "☆"}</button>
+          </div>
+        </article>`;
+    }
+
+    function renderAllViews() {
+      const today = new Date().toISOString().slice(0, 10);
+      const latest = allArticles.filter(a => a.published_date === today);
+      const archive = allArticles.filter(a => a.published_date !== today);
+      const favs = allArticles.filter(a => favSet.has(a.id));
+
+      document.getElementById("fav-count").textContent = favs.length;
+      document.getElementById("view-latest").innerHTML = latest.length
+        ? `<div class="grid">${latest.map(renderCard).join("")}</div>`
+        : `<div class="empty-box">No articles for today (${today}) yet. Add keywords under <strong>⚙ Keywords</strong> and run the workflow.</div>`;
+
+      document.getElementById("view-archive").innerHTML = archive.length
+        ? `<div class="grid">${archive.map(renderCard).join("")}</div>`
+        : `<div class="empty-box">No archived articles yet.</div>`;
+
+      document.getElementById("view-favourites").innerHTML = favs.length
+        ? `<div class="grid">${favs.map(renderCard).join("")}</div>`
+        : `<div class="empty-box">No favourites saved yet. Click ☆ on any article.</div>`;
+    }
+
+    async function toggleFav(articleId) {
+      if (favSet.has(articleId)) {
+        await sb.from("favourites").delete().eq("user_id", currentUser.id).eq("article_id", articleId);
+        favSet.delete(articleId);
+      } else {
+        await sb.from("favourites").insert({ user_id: currentUser.id, article_id: articleId });
+        favSet.add(articleId);
+      }
+      renderAllViews();
+    }
+
+    async function saveKeywords() {
+      const lines = document.getElementById("keywords-input").value
+        .split("\n").map(s => s.trim()).filter(Boolean);
+      const { error } = await sb.from("user_configs").upsert({
+        user_id: currentUser.id,
+        keywords: lines,
+        updated_at: new Date().toISOString()
+      });
+      document.getElementById("settings-msg").textContent = error ? error.message : "Saved!";
+    }
+
+    async function loadUserData() {
+      const [artRes, favRes, cfgRes] = await Promise.all([
+        sb.from("articles").select("*").order("published_date", { ascending: false }).order("relevance_score", { ascending: false }),
+        sb.from("favourites").select("article_id"),
+        sb.from("user_configs").select("keywords").eq("user_id", currentUser.id).maybeSingle()
+      ]);
+
+      allArticles = artRes.data || [];
+      favSet = new Set((favRes.data || []).map(r => r.article_id));
+      document.getElementById("keywords-input").value = (cfgRes.data?.keywords || []).join("\n");
+      renderAllViews();
+    }
+
+    sb.auth.onAuthStateChange((_event, session) => {
+      currentUser = session?.user || null;
+      document.getElementById("auth-view").classList.toggle("hidden", !!currentUser);
+      document.getElementById("app-view").classList.toggle("hidden", !currentUser);
+      if (currentUser) {
+        document.getElementById("user-email").textContent = currentUser.email;
+        loadUserData();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import json
 from collections import defaultdict
 from typing import Any
 
@@ -12,22 +13,51 @@ def _esc(val: Any) -> str:
 
 
 def render_card(article: dict[str, Any]) -> str:
-    pillar = _esc(article.get("pillar") or PILLARS[0])
+    pillar_raw = str(article.get("pillar") or PILLARS[0])
+    pillar = _esc(pillar_raw)
     scope_key = str(article.get("scope") or "national").lower()
     if scope_key not in SCOPES:
         scope_key = "national"
-    scope_label = _esc(SCOPE_LABELS.get(scope_key, "National"))
+    scope_label_raw = SCOPE_LABELS.get(scope_key, "National")
+    scope_label = _esc(scope_label_raw)
     rank = int(article.get("relevance_score") or 3)
-    pub_date = _esc(article.get("published_date") or article.get("date") or "")
-    title = _esc(article.get("title") or "Untitled")
-    url = _esc(article.get("url") or "#")
-    source = _esc(article.get("source") or "Source")
-    summary = _esc(article.get("summary") or "")
-    angle = _esc(article.get("angle") or "")
-    copy_payload = _esc(f"{article.get('title', '')} — {article.get('url', '')}")
+    pub_date_raw = str(article.get("published_date") or article.get("date") or "")
+    pub_date = _esc(pub_date_raw)
+    title_raw = str(article.get("title") or "Untitled")
+    title = _esc(title_raw)
+    url_raw = str(article.get("url") or "#")
+    url = _esc(url_raw)
+    source_raw = str(article.get("source") or "Source")
+    source = _esc(source_raw)
+    summary_raw = str(article.get("summary") or "")
+    summary = _esc(summary_raw)
+    angle_raw = str(article.get("angle") or "")
+    angle = _esc(angle_raw)
+    copy_payload = _esc(f"{title_raw} — {url_raw}")
+
+    fav_id_raw = str(article.get("norm_url") or url_raw)
+    fav_id = _esc(fav_id_raw)
+    article_payload = _esc(
+        json.dumps(
+            {
+                "id": fav_id_raw,
+                "pillar": pillar_raw,
+                "scope": scope_key,
+                "scope_label": scope_label_raw,
+                "relevance_score": rank,
+                "published_date": pub_date_raw,
+                "title": title_raw,
+                "url": url_raw,
+                "source": source_raw,
+                "summary": summary_raw,
+                "angle": angle_raw,
+            },
+            ensure_ascii=False,
+        )
+    )
 
     return f"""
-      <article class="card" data-pillar="{pillar}" data-scope="{scope_key}">
+      <article class="card" data-pillar="{pillar}" data-scope="{scope_key}" data-fav-id="{fav_id}" data-article="{article_payload}">
         <div class="meta-top">
           <div class="badges">
             <span class="badge pillar-badge">{pillar}</span>
@@ -40,7 +70,10 @@ def render_card(article: dict[str, Any]) -> str:
         <div class="angle"><strong>Angle:</strong> {angle}</div>
         <div class="card-foot">
           <span class="source-name">{source}</span>
-          <button type="button" class="copy-btn" data-copy="{copy_payload}">Copy</button>
+          <div class="card-actions">
+            <button type="button" class="fav-btn" data-fav-id="{fav_id}" title="Save to Favourites" aria-label="Save to Favourites">☆</button>
+            <button type="button" class="copy-btn" data-copy="{copy_payload}">Copy</button>
+          </div>
         </div>
       </article>
     """.strip()
@@ -79,7 +112,7 @@ def render_archive_section(archive_articles: list[dict[str, Any]]) -> str:
 
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for item in archive_articles:
-        day_key = str(item.get("date") or item.get("published_date") or "Undated")
+        day_key = str(item.get("published_date") or item.get("date") or "Undated")
         grouped[day_key].append(item)
 
     sections: list[str] = []
@@ -144,6 +177,7 @@ def render_page(
       --scope-eu: #818cf8;
       --scope-nat: #34d399;
       --scope-loc: #fbbf24;
+      --fav: #fbbf24;
     }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{
@@ -180,7 +214,7 @@ def render_page(
     }}
     .brand-title {{ font-size: 1.08rem; font-weight: 700; }}
     .brand-sub {{ font-size: 0.78rem; color: var(--muted); }}
-    .tabs {{ display: flex; gap: 0.45rem; }}
+    .tabs {{ display: flex; flex-wrap: wrap; gap: 0.45rem; }}
     .tab {{
       background: var(--surface);
       color: var(--muted);
@@ -189,12 +223,23 @@ def render_page(
       padding: 0.38rem 0.85rem;
       font-size: 0.8rem;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
     }}
     .tab.active {{
       background: var(--accent-soft);
       color: #dbeafe;
       border-color: var(--accent);
       font-weight: 600;
+    }}
+    .fav-count {{
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.05rem 0.42rem;
+      font-size: 0.7rem;
+      color: var(--fav);
     }}
     .filters {{
       display: flex;
@@ -302,7 +347,12 @@ def render_page(
       font-size: 0.75rem;
       color: var(--muted);
     }}
-    .copy-btn {{
+    .card-actions {{
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }}
+    .fav-btn, .copy-btn {{
       background: var(--surface-2);
       color: var(--text);
       border: 1px solid var(--border);
@@ -310,6 +360,17 @@ def render_page(
       padding: 0.24rem 0.55rem;
       font-size: 0.74rem;
       cursor: pointer;
+    }}
+    .fav-btn {{
+      font-size: 0.88rem;
+      line-height: 1;
+      padding: 0.2rem 0.48rem;
+      color: var(--muted);
+    }}
+    .fav-btn.is-favourite {{
+      color: var(--fav);
+      border-color: rgba(251, 191, 36, 0.55);
+      background: rgba(251, 191, 36, 0.12);
     }}
     .empty-box {{
       background: var(--surface);
@@ -345,6 +406,7 @@ def render_page(
       <div class="tabs">
         <button type="button" class="tab active" data-view="latest">Latest</button>
         <button type="button" class="tab" data-view="archive">Archive · 30d</button>
+        <button type="button" class="tab" data-view="favourites">★ Favourites <span id="fav-count" class="fav-count">0</span></button>
       </div>
     </header>
 
@@ -360,6 +422,13 @@ def render_page(
     {latest_section}
     {archive_section}
 
+    <section id="view-favourites" class="view-panel">
+      <div id="favourites-empty" class="empty-box">
+        No favourites saved yet. Click the <strong>☆</strong> star on any article to save it here.
+      </div>
+      <div id="favourites-grid" class="grid"></div>
+    </section>
+
     <footer class="footer">
       <span>THERCOM-BRIDGE / ODEON · V-LAB</span>
       <span>Scope: Global · EU / Regional · National · Local</span>
@@ -367,8 +436,31 @@ def render_page(
   </div>
 
   <script>
+    const FAV_STORAGE_KEY = "thercom_news_radar_favourites_v1";
     let activePillar = "all";
     let activeScope = "all";
+
+    function escapeHtml(str) {{
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }}
+
+    function getFavourites() {{
+      try {{
+        return JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "{{}}");
+      }} catch (_) {{
+        return {{}};
+      }}
+    }}
+
+    function saveFavourites(favs) {{
+      localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify(favs));
+      syncFavouriteUI();
+    }}
 
     function applyCardFilters() {{
       document.querySelectorAll(".card").forEach((card) => {{
@@ -378,6 +470,77 @@ def render_page(
       }});
     }}
 
+    function renderFavouritesTab(favs) {{
+      const grid = document.getElementById("favourites-grid");
+      const emptyBox = document.getElementById("favourites-empty");
+      const items = Object.values(favs).sort((a, b) =>
+        String(b.published_date || "").localeCompare(String(a.published_date || ""))
+      );
+
+      if (!items.length) {{
+        grid.innerHTML = "";
+        emptyBox.style.display = "block";
+        return;
+      }}
+
+      emptyBox.style.display = "none";
+      grid.innerHTML = items.map((art) => {{
+        const id = escapeHtml(art.id);
+        const pillar = escapeHtml(art.pillar);
+        const scope = escapeHtml(art.scope || "national");
+        const scopeLabel = escapeHtml(art.scope_label || "National");
+        const rank = escapeHtml(art.relevance_score || 3);
+        const pubDate = escapeHtml(art.published_date || "");
+        const title = escapeHtml(art.title || "Untitled");
+        const url = escapeHtml(art.url || "#");
+        const source = escapeHtml(art.source || "Source");
+        const summary = escapeHtml(art.summary || "");
+        const angle = escapeHtml(art.angle || "");
+        const copyPayload = escapeHtml(`${{art.title || ""}} — ${{art.url || ""}}`);
+        const payload = escapeHtml(JSON.stringify(art));
+
+        return `
+          <article class="card" data-pillar="${{pillar}}" data-scope="${{scope}}" data-fav-id="${{id}}" data-article="${{payload}}">
+            <div class="meta-top">
+              <div class="badges">
+                <span class="badge pillar-badge">${{pillar}}</span>
+                <span class="badge scope-badge scope-${{scope}}">${{scopeLabel}} · ${{rank}}/5</span>
+              </div>
+              <span class="pub-date">Pub: ${{pubDate}}</span>
+            </div>
+            <h2 class="card-title"><a href="${{url}}" target="_blank" rel="noopener noreferrer">${{title}}</a></h2>
+            <p class="summary">${{summary}}</p>
+            <div class="angle"><strong>Angle:</strong> ${{angle}}</div>
+            <div class="card-foot">
+              <span class="source-name">${{source}}</span>
+              <div class="card-actions">
+                <button type="button" class="fav-btn is-favourite" data-fav-id="${{id}}" title="Remove from Favourites" aria-label="Remove from Favourites">★</button>
+                <button type="button" class="copy-btn" data-copy="${{copyPayload}}">Copy</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }}).join("");
+
+      applyCardFilters();
+    }}
+
+    function syncFavouriteUI() {{
+      const favs = getFavourites();
+      const count = Object.keys(favs).length;
+      const badge = document.getElementById("fav-count");
+      if (badge) badge.textContent = count;
+
+      document.querySelectorAll(".fav-btn").forEach((btn) => {{
+        const isFav = Boolean(favs[btn.dataset.favId]);
+        btn.textContent = isFav ? "★" : "☆";
+        btn.classList.toggle("is-favourite", isFav);
+        btn.title = isFav ? "Remove from Favourites" : "Save to Favourites";
+      }});
+
+      renderFavouritesTab(favs);
+    }}
+
     document.querySelectorAll(".tab").forEach((tab) => {{
       tab.addEventListener("click", () => {{
         document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
@@ -385,6 +548,7 @@ def render_page(
         const target = tab.dataset.view;
         document.getElementById("view-latest").classList.toggle("active", target === "latest");
         document.getElementById("view-archive").classList.toggle("active", target === "archive");
+        document.getElementById("view-favourites").classList.toggle("active", target === "favourites");
       }});
     }});
 
@@ -406,17 +570,36 @@ def render_page(
       }});
     }});
 
-    document.querySelectorAll(".copy-btn").forEach((btn) => {{
-      btn.addEventListener("click", async () => {{
-        const text = btn.dataset.copy || "";
+    document.addEventListener("click", async (e) => {{
+      const favBtn = e.target.closest(".fav-btn");
+      if (favBtn) {{
+        const id = favBtn.dataset.favId;
+        const card = favBtn.closest(".card");
+        const favs = getFavourites();
+        if (favs[id]) {{
+          delete favs[id];
+        }} else if (card && card.dataset.article) {{
+          try {{
+            favs[id] = JSON.parse(card.dataset.article);
+          }} catch (_) {{}}
+        }}
+        saveFavourites(favs);
+        return;
+      }}
+
+      const copyBtn = e.target.closest(".copy-btn");
+      if (copyBtn) {{
+        const text = copyBtn.dataset.copy || "";
         try {{
           await navigator.clipboard.writeText(text);
         }} catch (_) {{}}
-        const prev = btn.textContent;
-        btn.textContent = "Copied!";
-        setTimeout(() => {{ btn.textContent = prev; }}, 1200);
-      }});
+        const prev = copyBtn.textContent;
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => {{ copyBtn.textContent = prev; }}, 1200);
+      }}
     }});
+
+    syncFavouriteUI();
   </script>
 </body>
 </html>

@@ -353,26 +353,45 @@
       }
     }
 
-    async function runSearch() {
-      const btn = document.getElementById("run-btn");
-      const status = document.getElementById("run-status");
-      btn.disabled = true;
-      status.textContent = "Triggering search workflow...";
-
-      const { data, error } = await sb.functions.invoke("trigger-search");
-      if (error || data?.error) {
-        status.textContent = `Error: ${error?.message || data?.error}`;
-        btn.disabled = false;
-        return;
-      }
-
-      status.textContent = "Search started! GitHub Actions is fetching and curating articles (~1–2 min). Refreshing feed automatically in 90s...";
-      setTimeout(async () => {
-        await loadUserData();
-        status.textContent = "Feed refreshed.";
-        btn.disabled = false;
-      }, 90000);
+  async function runSearch() {
+    const btn = document.getElementById("run-btn");
+    const status = document.getElementById("run-status");
+    btn.disabled = true;
+    status.textContent = "Triggering search workflow...";
+  
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session?.access_token) {
+      status.textContent = "Session expired. Please sign out and sign back in.";
+      btn.disabled = false;
+      return;
     }
+  
+    const { data, error } = await sb.functions.invoke("trigger-search", {
+      headers: {
+        Authorization: `Bearer ${session.access_token}`,
+      },
+    });
+  
+    if (error || data?.error) {
+      let msg = data?.error || error?.message;
+      if (error?.context) {
+        try {
+          const body = await error.context.json();
+          if (body?.error) msg = body.error;
+        } catch {}
+      }
+      status.textContent = `Error: ${msg}`;
+      btn.disabled = false;
+      return;
+    }
+  
+    status.textContent = "Search started! GitHub Actions is fetching and curating articles (~1–2 min). Refreshing feed automatically in 90s...";
+    setTimeout(async () => {
+      await loadUserData();
+      status.textContent = "Feed refreshed.";
+      btn.disabled = false;
+    }, 90000);
+  }
 
     async function loadUserData() {
       const [artRes, favRes, cfgRes] = await Promise.all([

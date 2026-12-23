@@ -96,9 +96,9 @@ SCOPE_WEIGHTS: dict[str, int] = {
 
 MODELS_TO_TRY: list[str] = [
     "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
     "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
     "gemini-4-hydrogen",
 ]
 
@@ -394,7 +394,10 @@ def curate_articles(
     ]
     prompt = _render_prompt(active_template, active_pillars, compact_input)
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=45_000),
+    )
     deadline = time.monotonic() + MAX_RETRY_SECONDS
     last_error: Exception | None = None
 
@@ -411,6 +414,7 @@ def curate_articles(
                         cfg_kwargs: dict[str, Any] = {
                             "response_mime_type": "application/json",
                             "temperature": 0.2,
+                            "thinking_config": types.ThinkingConfig(thinking_level="low"),
                         }
                         if use_schema:
                             cfg_kwargs["response_schema"] = schema
@@ -485,6 +489,8 @@ def curate_articles(
                         _log(
                             f"[CURATE] round {round_num} {model_name} (schema={use_schema}) error: {exc}"
                         )
+                        if "503" in str(exc) or "UNAVAILABLE" in str(exc):
+                            break
 
             wait_s = min(30.0, (2 ** min(round_num, 4)) + random.uniform(0.5, 2.0))
             _log(f"[CURATE] Round {round_num} failed, retrying in {wait_s:.1f}s...")

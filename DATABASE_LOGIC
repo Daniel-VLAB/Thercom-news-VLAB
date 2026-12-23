@@ -1,0 +1,60 @@
+-- 1. User Configs (keywords, pillars, optional prompt override)
+create table public.user_configs (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  keywords text[] not null default '{}',
+  pillars text[] not null default '{Interoperability,"Grid Flexibility","EU Policy","Market & Pilots"}',
+  prompt_template text,
+  updated_at timestamptz not null default now()
+);
+
+-- 2. Curated Articles (replaces data/archive.json)
+create table public.articles (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  norm_url text not null,
+  url text not null,
+  title text not null,
+  source text not null default 'News Feed',
+  pillar text not null,
+  scope text not null default 'national',
+  relevance_score int not null default 3,
+  published_date date not null,
+  summary text,
+  angle text,
+  created_at timestamptz not null default now(),
+  unique (user_id, norm_url)
+);
+
+-- 3. Favourites (replaces localStorage)
+create table public.favourites (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  article_id bigint not null references public.articles(id) on delete cascade,
+  created_at timestamptz not null default now(),
+  primary key (user_id, article_id)
+);
+
+-- Enable Row Level Security on all tables
+alter table public.user_configs enable row level security;
+alter table public.articles enable row level security;
+alter table public.favourites enable row level security;
+
+-- Lock down default grants
+revoke all on public.user_configs, public.articles, public.favourites from anon, authenticated;
+grant select, insert, update, delete on public.user_configs to authenticated;
+grant select on public.articles to authenticated;
+grant select, insert, delete on public.favourites to authenticated;
+
+-- RLS Policies: users only access their own rows
+create policy "Users manage own config"
+  on public.user_configs for all to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+create policy "Users read own articles"
+  on public.articles for select to authenticated
+  using ((select auth.uid()) = user_id);
+
+create policy "Users manage own favourites"
+  on public.favourites for all to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);

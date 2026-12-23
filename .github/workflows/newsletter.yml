@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "47 20 * * *"
   workflow_dispatch:
+    inputs:
+      user_id:
+        description: "Optional Supabase user_id to run for a single user"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -34,15 +40,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          TARGET_USER_ID: ${{ github.event.inputs.user_id }}
         run: python newsletter.py
-
-      - name: Save archive to repository
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/archive.json
-          git diff --staged --quiet || git commit -m "Update news archive [skip ci]"
-          git push
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

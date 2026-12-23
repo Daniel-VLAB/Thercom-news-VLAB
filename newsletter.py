@@ -18,13 +18,18 @@ from Logic import (
 def main() -> None:
     supabase_url = os.environ["SUPABASE_URL"]
     supabase_key = os.environ["SUPABASE_SERVICE_KEY"]
+    target_user_id = (os.environ.get("TARGET_USER_ID") or "").strip()
     sb = create_client(supabase_url, supabase_key)
 
     now_utc = datetime.now(timezone.utc)
     today_str = now_utc.strftime("%Y-%m-%d")
     cutoff_str = (now_utc - timedelta(days=ARCHIVE_DAYS)).strftime("%Y-%m-%d")
 
-    configs_resp = sb.table("user_configs").select("*").execute()
+    query = sb.table("user_configs").select("*")
+    if target_user_id:
+        query = query.eq("user_id", target_user_id)
+
+    configs_resp = query.execute()
     configs: list[dict[str, Any]] = configs_resp.data or []
     _log(f"[SUPABASE] Found {len(configs)} user config(s) to process")
 
@@ -34,13 +39,22 @@ def main() -> None:
         if not keywords:
             keywords = DEFAULT_KEYWORDS
 
+        pillars = [p.strip() for p in (cfg.get("pillars") or []) if p and p.strip()]
+        prompt_template = (cfg.get("prompt_template") or "").strip()
+
         _log(f"[USER {user_id}] Fetching news for {len(keywords)} keywords...")
-        candidates, date_by_norm_url = fetch_news(keywords=keywords, max_age_days=1)
+        candidates, date_by_norm_url = fetch_news(keywords=keywords, max_age_days=7)
         if not candidates:
             _log(f"[USER {user_id}] No candidates found for {today_str}")
             continue
 
-        curated = curate_articles(candidates, date_by_norm_url, edition_date=today_str)
+        curated = curate_articles(
+            candidates,
+            date_by_norm_url,
+            edition_date=today_str,
+            pillars=pillars or None,
+            prompt_template=prompt_template or None,
+        )
         if not curated:
             continue
 

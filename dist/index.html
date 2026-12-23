@@ -49,6 +49,10 @@
     .fav-btn { background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.5rem; font-size: 0.9rem; cursor: pointer; color: var(--muted); }
     .fav-btn.is-fav { color: var(--fav); border-color: rgba(251, 191, 36, 0.55); background: rgba(251, 191, 36, 0.12); }
 
+    /* Archive Issues */
+    .issue-box { margin-bottom: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.75rem 1rem; }
+    .issue-summary { cursor: pointer; font-weight: 700; font-size: 0.95rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+
     /* Settings */
     .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 720px; display: flex; flex-direction: column; gap: 1rem; }
     .field { display: flex; flex-direction: column; gap: 0.35rem; }
@@ -188,9 +192,25 @@
         ? `<div class="grid">${latest.map(renderCard).join("")}</div>`
         : `<div class="empty-box">No articles for today (${today}) yet. Configure your search under <strong>⚙ Settings</strong> and click <strong>▶ Run Search</strong>.</div>`;
 
-      document.getElementById("view-archive").innerHTML = archive.length
-        ? `<div class="grid">${archive.map(renderCard).join("")}</div>`
-        : `<div class="empty-box">No archived articles yet.</div>`;
+      if (!archive.length) {
+        document.getElementById("view-archive").innerHTML = `<div class="empty-box">No archived articles yet.</div>`;
+      } else {
+        const byDate = archive.reduce((acc, a) => {
+          const d = a.published_date || "Unknown Date";
+          (acc[d] ||= []).push(a);
+          return acc;
+        }, {});
+        const dates = Object.keys(byDate).sort((a, b) => b.localeCompare(a));
+        document.getElementById("view-archive").innerHTML = dates.map((d, idx) => `
+          <details class="issue-box" ${idx === 0 ? "open" : ""}>
+            <summary class="issue-summary">
+              <span>Issue · ${esc(d)}</span>
+              <span class="badge">${byDate[d].length} articles</span>
+            </summary>
+            <div class="grid" style="margin-top:0.9rem;">${byDate[d].map(renderCard).join("")}</div>
+          </details>
+        `).join("");
+      }
 
       document.getElementById("view-favourites").innerHTML = favs.length
         ? `<div class="grid">${favs.map(renderCard).join("")}</div>`

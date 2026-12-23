@@ -60,6 +60,24 @@ DEFAULT_PROMPT_TEMPLATE: str = (
     "Input articles:\n{input_articles_json}"
 )
 
+GENERIC_PROMPT_WRAPPER: str = (
+    "You are an editorial news analyst. Focus on the following brief:\n"
+    "{user_brief}\n\n"
+    "Select up to 20 of the most relevant articles from the input list and return ONLY a JSON array.\n"
+    "Only keep articles with relevance_score >= 3 (drop anything scored 1 or 2).\n"
+    "For each selected item, include these exact keys:\n"
+    "- pillar: one of {pillars_list}\n"
+    "- scope: objective publisher reach, one of 'global', 'eu_regional', 'national', 'local'\n"
+    "- relevance_score: integer 3..5 (5 = directly matches the brief)\n"
+    "- title: article title\n"
+    "- url: exact url from input\n"
+    "- source: exact source from input\n"
+    "- published_date: exact YYYY-MM-DD published_date from input\n"
+    "- summary: concise 1-2 sentence summary\n"
+    "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
+    "Input articles:\n{input_articles_json}"
+)
+
 SCOPES: list[str] = ["global", "eu_regional", "national", "local"]
 
 SCOPE_LABELS: dict[str, str] = {
@@ -340,6 +358,8 @@ def curate_articles(
     candidates: list[dict[str, str]],
     date_by_norm_url: dict[str, str],
     edition_date: str,
+    pillars: list[str] | None = None,
+    prompt_template: str | None = None,
 ) -> list[dict[str, Any]]:
     if not candidates:
         return []
@@ -348,9 +368,19 @@ def curate_articles(
     if not api_key:
         raise RuntimeError("Missing GEMINI_API_KEY / GOOGLE_API_KEY")
 
-    pillars = load_pillars(PILLARS_FILE)
-    schema = build_article_schema(pillars)
-    prompt_template = load_prompt_template(PROMPT_FILE)
+    active_pillars = [p.strip() for p in (pillars or []) if p and p.strip()]
+    if not active_pillars:
+        active_pillars = load_pillars(PILLARS_FILE)
+    schema = build_article_schema(active_pillars)
+
+    custom_prompt = (prompt_template or "").strip()
+    if custom_prompt:
+        if "{pillars_list}" in custom_prompt or "{input_articles_json}" in custom_prompt:
+            active_template = custom_prompt
+        else:
+            active_template = GENERIC_PROMPT_WRAPPER.replace("{user_brief}", custom_prompt)
+    else:
+        active_template = load_prompt_template(PROMPT_FILE)
 
     compact_input = [
         {
@@ -362,7 +392,7 @@ def curate_articles(
         }
         for c in candidates[:60]
     ]
-    prompt = _render_prompt(prompt_template, pillars, compact_input)
+    prompt = _render_prompt(active_template, active_pillars, compact_input)
 
     client = genai.Client(api_key=api_key)
     deadline = time.monotonic() + MAX_RETRY_SECONDS
@@ -418,8 +448,8 @@ def curate_articles(
                             seen_ids.add(dedup_key)
 
                             pillar = row.get("pillar")
-                            if pillar not in pillars:
-                                pillar = pillars[0]
+                            if pillar not in active_pillars:
+                                pillar = active_pillars[0]
 
                             pub_date = (
                                 date_by_norm_url.get(norm_u)

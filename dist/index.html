@@ -19,7 +19,7 @@
 
     /* Auth Box */
     .auth-box { max-width: 380px; margin: 4rem auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
-    .auth-box input { width: 100%; padding: 0.55rem 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 0.9rem; }
+    .auth-box input, .settings-box input { width: 100%; padding: 0.55rem 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 0.9rem; }
     .btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 0.5rem 0.9rem; font-size: 0.84rem; font-weight: 600; cursor: pointer; }
     .btn:disabled { opacity: 0.55; cursor: not-allowed; }
     .btn-run { background: #16a34a; }
@@ -54,7 +54,7 @@
     .issue-summary { cursor: pointer; font-weight: 700; font-size: 0.95rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
 
     /* Settings */
-    .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 720px; display: flex; flex-direction: column; gap: 1rem; }
+    .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 720px; display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1rem; }
     .field { display: flex; flex-direction: column; gap: 0.35rem; }
     .field label { font-size: 0.85rem; font-weight: 600; }
     .field small { font-size: 0.76rem; color: var(--muted); }
@@ -126,6 +126,22 @@
           <div style="display:flex; align-items:center; gap:0.75rem;">
             <button class="btn" onclick="saveSettings()">Save Settings</button>
             <span id="settings-msg" class="msg"></span>
+          </div>
+        </div>
+
+        <div class="settings-box">
+          <h3>Change Password</h3>
+          <div class="field">
+            <label for="new-password">New Password</label>
+            <input id="new-password" type="password" placeholder="At least 6 characters" />
+          </div>
+          <div class="field">
+            <label for="confirm-password">Confirm New Password</label>
+            <input id="confirm-password" type="password" placeholder="Repeat new password" />
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <button class="btn" onclick="changePassword()">Update Password</button>
+            <span id="pw-msg" class="msg"></span>
           </div>
         </div>
       </section>
@@ -243,6 +259,30 @@
         updated_at: new Date().toISOString()
       });
       document.getElementById("settings-msg").textContent = error ? error.message : "Saved!";
+    }
+
+    async function changePassword() {
+      const pw = document.getElementById("new-password").value;
+      const confirm = document.getElementById("confirm-password").value;
+      const msg = document.getElementById("pw-msg");
+
+      if (pw.length < 6) {
+        msg.textContent = "Password must be at least 6 characters.";
+        return;
+      }
+      if (pw !== confirm) {
+        msg.textContent = "Passwords do not match.";
+        return;
+      }
+
+      const { error } = await sb.auth.updateUser({ password: pw });
+      if (error) {
+        msg.textContent = error.message;
+      } else {
+        msg.textContent = "Password updated!";
+        document.getElementById("new-password").value = "";
+        document.getElementById("confirm-password").value = "";
+      }
     }
 
     async function runSearch() {

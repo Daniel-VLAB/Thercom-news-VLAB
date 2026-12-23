@@ -55,9 +55,8 @@ MODELS_TO_TRY: list[str] = [
     "gemini-4-hydrogen",
 ]
 
-
 MAX_ARTICLES_PER_KEYWORD = 8
-MAX_AGE_DAYS = 14
+MAX_AGE_DAYS = 1
 ARCHIVE_DAYS = 30
 MAX_RETRY_ROUNDS = 12
 MAX_RETRY_SECONDS = 240
@@ -142,10 +141,13 @@ def _entry_to_utc_dt(entry: Any) -> datetime | None:
 def fetch_news(
     keywords: list[str] | None = None,
     max_age_days: int = MAX_AGE_DAYS,
+    only_today: bool = True,
 ) -> tuple[list[dict[str, str]], dict[str, str]]:
-    """Fetch RSS candidates and return (candidates, url_to_published_date_map)."""
+    """Fetch RSS candidates for the current day only and return (candidates, url_to_published_date_map)."""
     queries = keywords if keywords else KEYWORDS
-    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    now_utc = datetime.now(timezone.utc)
+    today_str = now_utc.strftime("%Y-%m-%d")
+    cutoff = now_utc - timedelta(days=max_age_days)
 
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
@@ -153,7 +155,8 @@ def fetch_news(
     date_by_norm_url: dict[str, str] = {}
 
     for kw in queries:
-        encoded = urllib.parse.quote_plus(kw)
+        query_with_window = f"{kw} when:1d" if only_today else kw
+        encoded = urllib.parse.quote_plus(query_with_window)
         feed_url = (
             f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
         )
@@ -165,7 +168,11 @@ def fetch_news(
                 break
 
             pub_dt = _entry_to_utc_dt(entry)
-            if pub_dt and pub_dt < cutoff:
+            if not pub_dt:
+                continue
+            if only_today and pub_dt.strftime("%Y-%m-%d") != today_str:
+                continue
+            if not only_today and pub_dt < cutoff:
                 continue
 
             raw_title = (getattr(entry, "title", "") or "").strip()
@@ -181,11 +188,7 @@ def fetch_news(
                 continue
 
             title, source = _split_google_news_title(raw_title)
-            pub_date_str = (
-                pub_dt.strftime("%Y-%m-%d")
-                if pub_dt
-                else datetime.now(timezone.utc).strftime("%Y-%m-%d")
-            )
+            pub_date_str = pub_dt.strftime("%Y-%m-%d")
 
             seen_urls.add(norm_url)
             seen_titles.add(norm_title)
@@ -203,7 +206,7 @@ def fetch_news(
                 }
             )
 
-    _log(f"[RSS] Total unique candidates fetched: {len(candidates)}")
+    _log(f"[RSS] Total unique candidates fetched for {today_str}: {len(candidates)}")
     return candidates, date_by_norm_url
 
 
@@ -360,7 +363,7 @@ def curate_articles(
                                     "source": str(
                                         row.get("source") or "News Feed"
                                     ).strip(),
-                                    "date": edition_date,
+                                    "date": pub_date,
                                     "published_date": pub_date,
                                     "summary": str(row.get("summary") or "").strip(),
                                     "angle": str(row.get("angle") or "").strip(),
@@ -387,3 +390,81 @@ def curate_articles(
     raise RuntimeError(
         f"Gemini curation failed after {MAX_RETRY_ROUNDS} rounds"
     ) from last_error
+
+
+def reorganize_archive_by_day(
+    archive_path: str = "data/archive.json",
+    new_articles: list[dict[str, Any]] | None = None,
+    keep_days: int = ARCHIVE_DAYS,
+) -> dict[str, list[dict[str, Any]]]:
+    """
+    Retroactively reorganize archive.json so every article is grouped under its
+    actual published_date (YYYY-MM-DD), deduplicated, and sorted newest-day-first.
+    """
+    all_articles: list[dict[str, Any]] = []
+
+    if os.path.exists(archive_path):
+        try:
+            with open(archive_path, "r", encoding="utf-8") as f:
+                raw = json.load(f)
+
+            if isinstance(raw, list):
+                all_articles.extend(x for x in raw if isinstance(x, dict))
+            elif isinstance(raw, dict):
+                if isinstance(raw.get("editions"), list):
+                    for ed in raw["editions"]:
+                        if isinstance(ed, dict) and isinstance(ed.get("articles"), list):
+                            all_articles.extend(
+                                x for x in ed["articles"] if isinstance(x, dict)
+                            )
+                else:
+                    for val in raw.values():
+                        if isinstance(val, list):
+                            all_articles.extend(x for x in val if isinstance(x, dict))
+        except Exception as exc:
+            _log(f"[ARCHIVE] Could not read {archive_path} ({exc}), starting fresh")
+
+    if new_articles:
+        all_articles.extend(new_articles)
+
+    cutoff_str = (datetime.now(timezone.utc) - timedelta(days=keep_days)).strftime(
+        "%Y-%m-%d"
+    )
+
+    by_day: dict[str, list[dict[str, Any]]] = {}
+    seen_global: set[str] = set()
+
+    for art in all_articles:
+        day = str(art.get("published_date") or art.get("date") or "").strip()[:10]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", day):
+            continue
+        if day < cutoff_str:
+            continue
+
+        norm_u = art.get("norm_url") or normalize_url(str(art.get("url") or ""))
+        norm_t = normalize_title(str(art.get("title") or ""))
+        dedup_key = norm_u or norm_t
+        if not dedup_key or dedup_key in seen_global:
+            continue
+        seen_global.add(dedup_key)
+
+        art_copy = dict(art)
+        art_copy["date"] = day
+        art_copy["published_date"] = day
+        art_copy["norm_url"] = norm_u
+        by_day.setdefault(day, []).append(art_copy)
+
+    # Sort editions newest day first, and articles inside each day by score/date
+    sorted_archive: dict[str, list[dict[str, Any]]] = {
+        day: sort_articles(items)
+        for day, items in sorted(by_day.items(), key=lambda kv: kv[0], reverse=True)
+    }
+
+    os.makedirs(os.path.dirname(archive_path) or ".", exist_ok=True)
+    with open(archive_path, "w", encoding="utf-8") as f:
+        json.dump(sorted_archive, f, ensure_ascii=False, indent=2)
+
+    _log(
+        f"[ARCHIVE] Reorganized {len(seen_global)} articles across {len(sorted_archive)} days in {archive_path}"
+    )
+    return sorted_archive

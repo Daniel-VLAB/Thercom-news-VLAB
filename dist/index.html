@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THERCOM-BRIDGE / ODEON — V-LAB Radar</title>
+  <title>V-LAB News Radar</title>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <style>
     :root {
       --bg: #0e131b; --surface: #151d29; --surface-2: #1c2636;
       --border: #28354a; --text: #e9eff7; --muted: #95a5bd;
       --accent: #3b82f6; --accent-soft: rgba(59, 130, 246, 0.16);
-      --fav: #fbbf24; --danger: #ef4444;
+      --fav: #fbbf24; --ok: #22c55e; --danger: #ef4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; line-height: 1.45; padding: 1rem; }
@@ -20,8 +20,9 @@
     /* Auth Box */
     .auth-box { max-width: 380px; margin: 4rem auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
     .auth-box input { width: 100%; padding: 0.55rem 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 0.9rem; }
-    .btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 0.55rem 0.9rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
-    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 0.5rem 0.9rem; font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-run { background: #16a34a; }
     .msg { font-size: 0.8rem; color: var(--muted); min-height: 1.1rem; }
 
     /* Topbar & Tabs */
@@ -31,6 +32,8 @@
     .tabs { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
     .tab { background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0.38rem 0.85rem; font-size: 0.8rem; cursor: pointer; }
     .tab.active { background: var(--accent-soft); color: #dbeafe; border-color: var(--accent); font-weight: 600; }
+
+    .status-bar { margin-bottom: 0.9rem; font-size: 0.82rem; color: var(--muted); min-height: 1.2rem; }
 
     /* Grid & Cards */
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.95rem; }
@@ -47,8 +50,11 @@
     .fav-btn.is-fav { color: var(--fav); border-color: rgba(251, 191, 36, 0.55); background: rgba(251, 191, 36, 0.12); }
 
     /* Settings */
-    .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 680px; display: flex; flex-direction: column; gap: 0.85rem; }
-    .settings-box textarea { width: 100%; min-height: 220px; padding: 0.75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-family: monospace; font-size: 0.85rem; }
+    .settings-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; max-width: 720px; display: flex; flex-direction: column; gap: 1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-size: 0.85rem; font-weight: 600; }
+    .field small { font-size: 0.76rem; color: var(--muted); }
+    .settings-box textarea { width: 100%; padding: 0.7rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-family: monospace; font-size: 0.84rem; }
     .empty-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; color: var(--muted); font-size: 0.88rem; }
   </style>
 </head>
@@ -62,10 +68,7 @@
       </div>
       <input id="email" type="email" placeholder="Email" />
       <input id="password" type="password" placeholder="Password" />
-      <div style="display:flex; gap:0.5rem;">
-        <button class="btn" style="flex:1" onclick="signIn()">Sign In</button>
-        <button class="btn btn-ghost" style="flex:1" onclick="signUp()">Sign Up</button>
-      </div>
+      <button class="btn" onclick="signIn()">Sign In</button>
       <div id="auth-msg" class="msg"></div>
     </div>
 
@@ -75,7 +78,7 @@
         <div class="brand">
           <div class="vlab-badge">V-LAB</div>
           <div>
-            <div style="font-weight:700;">THERCOM-BRIDGE / ODEON Radar</div>
+            <div style="font-weight:700;">V-LAB News Radar</div>
             <div id="user-email" style="font-size:0.78rem; color:var(--muted);"></div>
           </div>
         </div>
@@ -83,21 +86,41 @@
           <button class="tab active" data-view="latest" onclick="switchView('latest')">Latest</button>
           <button class="tab" data-view="archive" onclick="switchView('archive')">Archive · 30d</button>
           <button class="tab" data-view="favourites" onclick="switchView('favourites')">★ Favourites (<span id="fav-count">0</span>)</button>
-          <button class="tab" data-view="settings" onclick="switchView('settings')">⚙ Keywords</button>
+          <button class="tab" data-view="settings" onclick="switchView('settings')">⚙ Settings</button>
+          <button id="run-btn" class="btn btn-run" onclick="runSearch()">▶ Run Search</button>
           <button class="tab" onclick="signOut()">Sign Out</button>
         </div>
       </header>
+
+      <div id="run-status" class="status-bar"></div>
 
       <section id="view-latest"></section>
       <section id="view-archive" class="hidden"></section>
       <section id="view-favourites" class="hidden"></section>
       <section id="view-settings" class="hidden">
         <div class="settings-box">
-          <h3>Your Custom Keywords</h3>
-          <p style="font-size:0.82rem; color:var(--muted);">One Google News query per line. The next scheduled or manual workflow run will use this list for your account.</p>
-          <textarea id="keywords-input" placeholder='SAREF OR SAREF4ENER&#10;"heat pump" UK OR Europe'></textarea>
+          <h3>Search Configuration</h3>
+
+          <div class="field">
+            <label for="keywords-input">Keywords</label>
+            <small>One Google News query per line (supports OR, quotes, and site: filters).</small>
+            <textarea id="keywords-input" rows="8" placeholder='"maritime decarbonization" Europe&#10;"electric ferry" OR "shore power"'></textarea>
+          </div>
+
+          <div class="field">
+            <label for="pillars-input">Categories / Pillars</label>
+            <small>One category per line. Leave blank to use default pillars.</small>
+            <textarea id="pillars-input" rows="4" placeholder="Technology&#10;Policy & Regulation&#10;Market & Funding&#10;Industry News"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="prompt-input">Search Brief / Focus</label>
+            <small>Describe what you want the AI to prioritize (1–3 sentences), or paste a full custom prompt template. Leave blank for the default prompt.</small>
+            <textarea id="prompt-input" rows="4" placeholder="Track commercial deployments, EU funding calls, and regulatory updates relevant to our sector."></textarea>
+          </div>
+
           <div style="display:flex; align-items:center; gap:0.75rem;">
-            <button class="btn" onclick="saveKeywords()">Save Keywords</button>
+            <button class="btn" onclick="saveSettings()">Save Settings</button>
             <span id="settings-msg" class="msg"></span>
           </div>
         </div>
@@ -123,13 +146,6 @@
       const password = document.getElementById("password").value;
       const { error } = await sb.auth.signInWithPassword({ email, password });
       document.getElementById("auth-msg").textContent = error ? error.message : "";
-    }
-
-    async function signUp() {
-      const email = document.getElementById("email").value.trim();
-      const password = document.getElementById("password").value;
-      const { error } = await sb.auth.signUp({ email, password });
-      document.getElementById("auth-msg").textContent = error ? error.message : "Account created! You can sign in now.";
     }
 
     async function signOut() {
@@ -170,7 +186,7 @@
       document.getElementById("fav-count").textContent = favs.length;
       document.getElementById("view-latest").innerHTML = latest.length
         ? `<div class="grid">${latest.map(renderCard).join("")}</div>`
-        : `<div class="empty-box">No articles for today (${today}) yet. Add keywords under <strong>⚙ Keywords</strong> and run the workflow.</div>`;
+        : `<div class="empty-box">No articles for today (${today}) yet. Configure your search under <strong>⚙ Settings</strong> and click <strong>▶ Run Search</strong>.</div>`;
 
       document.getElementById("view-archive").innerHTML = archive.length
         ? `<div class="grid">${archive.map(renderCard).join("")}</div>`
@@ -192,27 +208,56 @@
       renderAllViews();
     }
 
-    async function saveKeywords() {
-      const lines = document.getElementById("keywords-input").value
+    async function saveSettings() {
+      const keywords = document.getElementById("keywords-input").value
         .split("\n").map(s => s.trim()).filter(Boolean);
+      const pillars = document.getElementById("pillars-input").value
+        .split("\n").map(s => s.trim()).filter(Boolean);
+      const prompt_template = document.getElementById("prompt-input").value.trim();
+
       const { error } = await sb.from("user_configs").upsert({
         user_id: currentUser.id,
-        keywords: lines,
+        keywords,
+        pillars,
+        prompt_template,
         updated_at: new Date().toISOString()
       });
       document.getElementById("settings-msg").textContent = error ? error.message : "Saved!";
+    }
+
+    async function runSearch() {
+      const btn = document.getElementById("run-btn");
+      const status = document.getElementById("run-status");
+      btn.disabled = true;
+      status.textContent = "Triggering search workflow...";
+
+      const { data, error } = await sb.functions.invoke("trigger-search");
+      if (error || data?.error) {
+        status.textContent = `Error: ${error?.message || data?.error}`;
+        btn.disabled = false;
+        return;
+      }
+
+      status.textContent = "Search started! GitHub Actions is fetching and curating articles (~1–2 min). Refreshing feed automatically in 90s...";
+      setTimeout(async () => {
+        await loadUserData();
+        status.textContent = "Feed refreshed.";
+        btn.disabled = false;
+      }, 90000);
     }
 
     async function loadUserData() {
       const [artRes, favRes, cfgRes] = await Promise.all([
         sb.from("articles").select("*").order("published_date", { ascending: false }).order("relevance_score", { ascending: false }),
         sb.from("favourites").select("article_id"),
-        sb.from("user_configs").select("keywords").eq("user_id", currentUser.id).maybeSingle()
+        sb.from("user_configs").select("keywords, pillars, prompt_template").eq("user_id", currentUser.id).maybeSingle()
       ]);
 
       allArticles = artRes.data || [];
       favSet = new Set((favRes.data || []).map(r => r.article_id));
       document.getElementById("keywords-input").value = (cfgRes.data?.keywords || []).join("\n");
+      document.getElementById("pillars-input").value = (cfgRes.data?.pillars || []).join("\n");
+      document.getElementById("prompt-input").value = cfgRes.data?.prompt_template || "";
       renderAllViews();
     }
 

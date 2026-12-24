@@ -27,6 +27,19 @@
       "angle": "Highlights the universal challenge of grid modernization and flexibility requirements for high-renewables integration."
     },
     {
+      "pillar": "Grid Flexibility",
+      "scope": "eu_regional",
+      "relevance_score": 5,
+      "title": "Renault Brings Bidirectional EV Charging to Apartment Buildings With New V2G Offer",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkEyWE03SFVMYkdVeDBSdmNnT2JsWVNvY0ZXRGUzN3FOZm9kRkVZVUJ0RFRDSjVwTEw0YlJ2VkoyeFVGbnBFUDZaSUROc0FURHdHQW84MWx6LVMtUDhuWU4xQ29JQVZJd2lDTmNwRWVtNFNVQTlibmVKOGcweWJMeVR0c3pvc2ZMVFItazRsNVYyNWw5Rm5VYUVscDY1M2tUYmxJenln?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkEyWE03SFVMYkdVeDBSdmNnT2JsWVNvY0ZXRGUzN3FOZm9kRkVZVUJ0RFRDSjVwTEw0YlJ2VkoyeFVGbnBFUDZaSUROc0FURHdHQW84MWx6LVMtUDhuWU4xQ29JQVZJd2lDTmNwRWVtNFNVQTlibmVKOGcweWJMeVR0c3pvc2ZMVFItazRsNVYyNWw5Rm5VYUVscDY1M2tUYmxJenln",
+      "source": "Electric Cars Report",
+      "date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "summary": "Renault is expanding its vehicle-to-grid (V2G) technology deployment to multi-family apartment complexes in Europe. This initiative unlocks new decentralized flexibility reserves from residential fleets.",
+      "angle": "Scaling V2G into multi-dwelling buildings represents a key frontier for urban grid flexibility."
+    },
+    {
       "pillar": "EU Policy",
       "scope": "national",
       "relevance_score": 4,
@@ -64,6 +77,45 @@
       "published_date": "2026-12-24",
       "summary": "New tariff proposals aim to provide heavily discounted energy rates to consumers in regions with high renewable generation output.",
       "angle": "Illustrates the shift toward location-based dynamic pricing to incentivize local consumption when renewable generation peaks."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Best Home Battery to Lower Electricity Bills in 2027: Top Picks for Homes That Already Have Solar",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcE9SanpqLVFabXNvdGlNWnhjMThvY3FyMm1OZ29uZG5FZndsVU1Jb2l5WngtZE1rcmNhcGdLVUdfTVRrM3pKMnl1Q0FKNUUyYWFlLU5WNlJvYlhuSmdQNDBGdlo1OUpUZmpUYlhJX1h2aVF1WjAyMFFLT3ZRQjRzbzlkaEpWSTltZkxsTll5X0k2eHJXVjRaSXBpbUJfbVlDNVd5b09Fa1hwRHRaWXNqVE53VzdRM1cwbHJmelRwSkpZeWxvbVhEYy10bU5NaEllbTY00gHgAUFVX3lxTE9ZV056aFZheU9vOVBPZU9idTd3THkxN1hOMFA0eXBZdVJmUlFrZVlRNmNiMDlSZUlCcW1CSVRndDY2dFdPdk9rS01vdnBMaWh6djVqSWZPQVVpUnjJcTVwN3ZFbXdzUjdGNmU3V3JlRTZpYVp6eHk1VkpQNFQ4NlZkRWJGX1AxRUF5a281ZFRyQ0hzaWljM2JLUkphdDNEWDluUkxuTGVEUkRPMGtoZ2dVcC1WR2xweHVpbWNKTjItbzBybE03aWFyTHVtcWdRRkNTeHVXanZ4UnVXbHZKdTQx?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcE9SanpqLVFabXNvdGlNWnhjMThvY3FyMm1OZ29uZG5FZndsVU1Jb2l5WngtZE1rcmNhcGdLVUdfTVRrM3pKMnl1Q0FKNUUyYWFlLU5WNlJvYlhuSmdQNDBGdlo1OUpUZmpUYlhJX1h2aVF1WjAyMFFLT3ZRQjRzbzlkaEpWSTltZkxsTll5X0k2eHJXVjRaSXBpbUJfbVlDNVd5b09Fa1hwRHRaWXNqVE53VzdRM1cwbHJmelRwSkpZeWxvbVhEYy10bU5NaEllbTY00gHgAUFVX3lxTE9ZV056aFZheU9vOVBPZU9idTd3THkxN1hOMFA0eXBZdVJmUlFrZVlRNmNiMDlSZUlCcW1CSVRndDY2dFdPdk9rS01vdnBMaWh6djVqSWZPQVVpUnjJcTVwN3ZFbXdzUjdGNmU3V3JlRTZpYVp6eHk1VkpQNFQ4NlZkRWJGX1AxRUF5a281ZFRyQ0hzaWljM2JLUkphdDNEWDluUkxuTGVEUkRPMGtoZ2dVcC1WR2xweHVpbWNKTjItbzBybE03aWFyTHVtcWdRRkNTeHVXanZ4UnVXbHZKdTQx",
+      "source": "Analytics Insight",
+      "date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "summary": "Consumer adoption of home storage batteries is surging as households seek protection from volatile electricity tariffs. These systems enable proactive load shifting at the edge.",
+      "angle": "Prosumer battery uptake is accelerating demand-side flexibility potentials."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "eu_regional",
+      "relevance_score": 4,
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0RFU0NGejY0UjhaLVNjTWV6ZTkwUG9YbFBxdUZqMHI1REZEY2s3QXRSbF81YkI0endWeDBiTFE0bjg2OHFSZktRWG53d0ItUGctVUlIalh4SldoSVlTTS1jM1l1MHBackxCOXBVVm05ZHpQQTVIT1BEVEJKX0NuY1lvZnU?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0RFU0NGejY0UjhaLVNjTWV6ZTkwUG9YbFBxdUZqMHI1REZEY2s3QXRSbF81YkI0endWeDBiTFE0bjg2OHFSZktRWG53d0ItUGctVUlIalh4SldoSVlTTS1jM1l1MHBackxCOXBVVm05ZHpQQTVIT1BEVEJKX0NuY1lvZnU",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "summary": "A Dutch court has halted sales of Meta's smart glasses over data privacy concerns. This highlights mounting regulatory pressure on connected IoT devices in Europe.",
+      "angle": "Stricter EU data compliance enforcement impacts connected consumer technology deployment."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "national",
+      "relevance_score": 3,
+      "title": "'Take pic by January 1' Martin Lewis message for Octopus British Gas EON customers",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0VkdDVScV9CN0U4QzlXOVk1cDdKaW1aV2JfWFk2VTZPem5GR0I0WG0wVUhKLXZwYUVHX29JOEt4MlRPa2NuaTl2OTFEOHlGcWViT25xN01SWnNab2lXVzFBZ2ltMVM0VlFNZ2wxeHdRTi1RQ2hiMEpiVlpiNEVUbTdneGUyU1NPZlEzUNIBkgFBVV95cUxPLWhNNm95Y1ZBdEtCUWVkSTRYTmFhSGhMNEZVZWZrNFg5QjJfSDluU3Y2aE01d05LR2RaMGJDU0pTY2ZNRnRoQXhIU1Jka0RYVm9URVdILU5iUk1HaVZJX3pqLTdyYnBibXAySGZscktBa1FuUFJZUzE1Y0VIeDNaZ2ExQjVJZVo5RUtSQm9xbTQ1QQ?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0VkdDVScV9CN0U4QzlXOVk1cDdKaW1aV2JfWFk2VTZPem5GR0I0WG0wVUhKLXZwYUVHX29JOEt4MlRPa2NuaTl2OTFEOHlGcWViT25xN01SWnNab2lXVzFBZ2ltMVM0VlFNZ2wxeHdRTi1RQ2hiMEpiVlpiNEVUbTdneGUyU1NPZlEzUNIBkgFBVV95cUxPLWhNNm95Y1ZBdEtCUWVkSTRYTmFhSGhMNEZVZWZrNFg5QjJfSDluU3Y2aE01d05LR2RaMGJDU0pTY2ZNRnRoQXhIU1Jka0RYVm9URVdILU5iUk1HaVZJX3pqLTdyYnBibXAySGZscktBa1FuUFJZUzE1Y0VIeDNaZ2ExQjVJZVo5RUtSQm9xbTQ1QQ",
+      "source": "The Mirror",
+      "date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "summary": "UK consumer advocates advise households to submit meter readings ahead of tariff shifts. Accurate metering remains foundational for time-of-use pricing execution.",
+      "angle": "Emphasizes the operational reliance of dynamic tariffs on smart meter data integrity."
     }
   ],
   "2026-12-22": [

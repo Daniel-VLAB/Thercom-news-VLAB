@@ -15,10 +15,26 @@ from Logic import (
 )
 
 
+def _resolve_max_age_days() -> int:
+    event_name = (os.environ.get("GITHUB_EVENT_NAME") or "").strip().lower()
+    raw_days = (os.environ.get("MAX_AGE_DAYS") or "").strip()
+
+    if raw_days:
+        try:
+            return max(1, min(30, int(raw_days)))
+        except ValueError:
+            _log(f"[CONFIG] Invalid MAX_AGE_DAYS={raw_days!r}, using event default")
+
+    if event_name == "schedule":
+        return 1
+    return 7
+
+
 def main() -> None:
     supabase_url = os.environ["SUPABASE_URL"]
     supabase_key = os.environ["SUPABASE_SERVICE_KEY"]
     target_user_id = (os.environ.get("TARGET_USER_ID") or "").strip()
+    max_age_days = _resolve_max_age_days()
     sb = create_client(supabase_url, supabase_key)
 
     now_utc = datetime.now(timezone.utc)
@@ -31,7 +47,10 @@ def main() -> None:
 
     configs_resp = query.execute()
     configs: list[dict[str, Any]] = configs_resp.data or []
-    _log(f"[SUPABASE] Found {len(configs)} user config(s) to process")
+    _log(
+        f"[SUPABASE] Found {len(configs)} user config(s) to process "
+        f"(max_age_days={max_age_days})"
+    )
 
     for cfg in configs:
         user_id = cfg["user_id"]
@@ -43,7 +62,9 @@ def main() -> None:
         prompt_template = (cfg.get("prompt_template") or "").strip()
 
         _log(f"[USER {user_id}] Fetching news for {len(keywords)} keywords...")
-        candidates, date_by_norm_url = fetch_news(keywords=keywords, max_age_days=7)
+        candidates, date_by_norm_url = fetch_news(
+            keywords=keywords, max_age_days=max_age_days
+        )
         if not candidates:
             _log(f"[USER {user_id}] No candidates found for {today_str}")
             continue

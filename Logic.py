@@ -14,11 +14,7 @@ import feedparser
 from google import genai
 from google.genai import types
 
-KEYWORDS_FILE = "KEYWORDS.txt"
-PILLARS_FILE = "PILLARS.txt"
-PROMPT_FILE = "PROMPT.txt"
-
-DEFAULT_KEYWORDS: list[str] = [
+KEYWORDS: list[str] = [
     "SAREF OR SAREF4ENER",
     '"smart home" interoperability energy',
     '"heat pump" UK OR Europe',
@@ -35,48 +31,12 @@ DEFAULT_KEYWORDS: list[str] = [
     "site:current-news.co.uk flexibility OR grid OR heat pump",
 ]
 
-DEFAULT_PILLARS: list[str] = [
+PILLARS: list[str] = [
     "Interoperability",
     "Grid Flexibility",
     "EU Policy",
     "Market & Pilots",
 ]
-
-DEFAULT_PROMPT_TEMPLATE: str = (
-    "You are an editorial analyst for THERCOM-BRIDGE / ODEON (smart energy, "
-    "grid flexibility, interoperability standards, and EU energy policy).\n"
-    "Select up to 20 of the most relevant articles from the input list and return ONLY a JSON array.\n"
-    "Only keep articles with relevance_score >= 3 (drop anything scored 1 or 2).\n"
-    "For each selected item, include these exact keys:\n"
-    "- pillar: one of {pillars_list}\n"
-    "- scope: objective publisher reach, one of 'global', 'eu_regional', 'national', 'local'\n"
-    "- relevance_score: integer 3..5 (5 = directly actionable smart-energy/interoperability/EU policy)\n"
-    "- title: article title\n"
-    "- url: exact url from input\n"
-    "- source: exact source from input\n"
-    "- published_date: exact YYYY-MM-DD published_date from input\n"
-    "- summary: concise 1-2 sentence summary\n"
-    "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
-    "Input articles:\n{input_articles_json}"
-)
-
-GENERIC_PROMPT_WRAPPER: str = (
-    "You are an editorial news analyst. Focus on the following brief:\n"
-    "{user_brief}\n\n"
-    "Select up to 20 of the most relevant articles from the input list and return ONLY a JSON array.\n"
-    "Only keep articles with relevance_score >= 3 (drop anything scored 1 or 2).\n"
-    "For each selected item, include these exact keys:\n"
-    "- pillar: one of {pillars_list}\n"
-    "- scope: objective publisher reach, one of 'global', 'eu_regional', 'national', 'local'\n"
-    "- relevance_score: integer 3..5 (5 = directly matches the brief)\n"
-    "- title: article title\n"
-    "- url: exact url from input\n"
-    "- source: exact source from input\n"
-    "- published_date: exact YYYY-MM-DD published_date from input\n"
-    "- summary: concise 1-2 sentence summary\n"
-    "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
-    "Input articles:\n{input_articles_json}"
-)
 
 SCOPES: list[str] = ["global", "eu_regional", "national", "local"]
 
@@ -87,118 +47,52 @@ SCOPE_LABELS: dict[str, str] = {
     "local": "Local",
 }
 
-SCOPE_WEIGHTS: dict[str, int] = {
-    "global": 4,
-    "eu_regional": 3,
-    "national": 2,
-    "local": 1,
-}
-
 MODELS_TO_TRY: list[str] = [
     "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-    "gemini-3.6-flash",
     "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.1-flash-lite",
     "gemini-4-hydrogen",
 ]
 
 MAX_ARTICLES_PER_KEYWORD = 8
-MAX_AGE_DAYS = 14
+MAX_AGE_DAYS = 1
 ARCHIVE_DAYS = 30
-MIN_RELEVANCE_SCORE = 3
 MAX_RETRY_ROUNDS = 12
 MAX_RETRY_SECONDS = 240
+
+ARTICLE_SCHEMA: dict[str, Any] = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {
+            "pillar": {"type": "STRING", "enum": PILLARS},
+            "scope": {"type": "STRING", "enum": SCOPES},
+            "relevance_score": {"type": "INTEGER"},
+            "title": {"type": "STRING"},
+            "url": {"type": "STRING"},
+            "source": {"type": "STRING"},
+            "published_date": {"type": "STRING"},
+            "summary": {"type": "STRING"},
+            "angle": {"type": "STRING"},
+        },
+        "required": [
+            "pillar",
+            "scope",
+            "relevance_score",
+            "title",
+            "url",
+            "source",
+            "published_date",
+            "summary",
+            "angle",
+        ],
+    },
+}
 
 
 def _log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
-
-
-def _read_lines_file(path: str, fallback: list[str], label: str) -> list[str]:
-    if not os.path.exists(path):
-        return list(fallback)
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            items = [
-                line.strip()
-                for line in f
-                if line.strip() and not line.strip().lstrip().startswith("#")
-            ]
-        if items:
-            _log(f"[{label}] Loaded {len(items)} entries from {path}")
-            return items
-    except Exception as exc:
-        _log(f"[{label}] Failed reading {path} ({exc}), using defaults")
-    return list(fallback)
-
-
-def load_keywords(path: str = KEYWORDS_FILE) -> list[str]:
-    return _read_lines_file(path, DEFAULT_KEYWORDS, "KEYWORDS")
-
-
-def load_pillars(path: str = PILLARS_FILE) -> list[str]:
-    return _read_lines_file(path, DEFAULT_PILLARS, "PILLARS")
-
-
-def load_prompt_template(path: str = PROMPT_FILE) -> str:
-    if not os.path.exists(path):
-        return DEFAULT_PROMPT_TEMPLATE
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            content = f.read().strip()
-        if content:
-            _log(f"[PROMPT] Loaded template from {path}")
-            return content
-    except Exception as exc:
-        _log(f"[PROMPT] Failed reading {path} ({exc}), using default template")
-    return DEFAULT_PROMPT_TEMPLATE
-
-
-def build_article_schema(pillars: list[str]) -> dict[str, Any]:
-    return {
-        "type": "ARRAY",
-        "items": {
-            "type": "OBJECT",
-            "properties": {
-                "pillar": {"type": "STRING", "enum": pillars},
-                "scope": {"type": "STRING", "enum": SCOPES},
-                "relevance_score": {"type": "INTEGER"},
-                "title": {"type": "STRING"},
-                "url": {"type": "STRING"},
-                "source": {"type": "STRING"},
-                "published_date": {"type": "STRING"},
-                "summary": {"type": "STRING"},
-                "angle": {"type": "STRING"},
-            },
-            "required": [
-                "pillar",
-                "scope",
-                "relevance_score",
-                "title",
-                "url",
-                "source",
-                "published_date",
-                "summary",
-                "angle",
-            ],
-        },
-    }
-
-
-def _render_prompt(
-    template: str, pillars: list[str], compact_input: list[dict[str, str]]
-) -> str:
-    pillars_formatted = ", ".join(f"'{p}'" for p in pillars)
-    articles_json = json.dumps(compact_input, ensure_ascii=False)
-    rendered = template.replace("{pillars_list}", pillars_formatted)
-    if "{input_articles_json}" in rendered:
-        return rendered.replace("{input_articles_json}", articles_json)
-    return f"{rendered}\n\nInput articles:\n{articles_json}"
-
-
-KEYWORDS: list[str] = DEFAULT_KEYWORDS
-PILLARS: list[str] = DEFAULT_PILLARS
-ARTICLE_SCHEMA: dict[str, Any] = build_article_schema(DEFAULT_PILLARS)
 
 
 def normalize_title(title: str) -> str:
@@ -247,10 +141,13 @@ def _entry_to_utc_dt(entry: Any) -> datetime | None:
 def fetch_news(
     keywords: list[str] | None = None,
     max_age_days: int = MAX_AGE_DAYS,
+    only_today: bool = True,
 ) -> tuple[list[dict[str, str]], dict[str, str]]:
-    """Fetch RSS candidates and return (candidates, url_to_published_date_map)."""
-    queries = keywords if keywords else load_keywords(KEYWORDS_FILE)
-    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    """Fetch RSS candidates for the current day only and return (candidates, url_to_published_date_map)."""
+    queries = keywords if keywords else KEYWORDS
+    now_utc = datetime.now(timezone.utc)
+    today_str = now_utc.strftime("%Y-%m-%d")
+    cutoff = now_utc - timedelta(days=max_age_days)
 
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
@@ -258,7 +155,8 @@ def fetch_news(
     date_by_norm_url: dict[str, str] = {}
 
     for kw in queries:
-        encoded = urllib.parse.quote_plus(kw)
+        query_with_window = f"{kw} when:1d" if only_today else kw
+        encoded = urllib.parse.quote_plus(query_with_window)
         feed_url = (
             f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
         )
@@ -270,7 +168,11 @@ def fetch_news(
                 break
 
             pub_dt = _entry_to_utc_dt(entry)
-            if pub_dt and pub_dt < cutoff:
+            if not pub_dt:
+                continue
+            if only_today and pub_dt.strftime("%Y-%m-%d") != today_str:
+                continue
+            if not only_today and pub_dt < cutoff:
                 continue
 
             raw_title = (getattr(entry, "title", "") or "").strip()
@@ -286,11 +188,7 @@ def fetch_news(
                 continue
 
             title, source = _split_google_news_title(raw_title)
-            pub_date_str = (
-                pub_dt.strftime("%Y-%m-%d")
-                if pub_dt
-                else datetime.now(timezone.utc).strftime("%Y-%m-%d")
-            )
+            pub_date_str = pub_dt.strftime("%Y-%m-%d")
 
             seen_urls.add(norm_url)
             seen_titles.add(norm_title)
@@ -308,7 +206,7 @@ def fetch_news(
                 }
             )
 
-    _log(f"[RSS] Total unique candidates fetched: {len(candidates)}")
+    _log(f"[RSS] Total unique candidates fetched for {today_str}: {len(candidates)}")
     return candidates, date_by_norm_url
 
 
@@ -338,7 +236,6 @@ def sort_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
         articles,
         key=lambda a: (
             _coerce_score(a.get("relevance_score", 3)),
-            SCOPE_WEIGHTS.get(_coerce_scope(a.get("scope")), 2),
             str(a.get("published_date", "")),
         ),
         reverse=True,
@@ -358,8 +255,6 @@ def curate_articles(
     candidates: list[dict[str, str]],
     date_by_norm_url: dict[str, str],
     edition_date: str,
-    pillars: list[str] | None = None,
-    prompt_template: str | None = None,
 ) -> list[dict[str, Any]]:
     if not candidates:
         return []
@@ -367,20 +262,6 @@ def curate_articles(
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not api_key:
         raise RuntimeError("Missing GEMINI_API_KEY / GOOGLE_API_KEY")
-
-    active_pillars = [p.strip() for p in (pillars or []) if p and p.strip()]
-    if not active_pillars:
-        active_pillars = load_pillars(PILLARS_FILE)
-    schema = build_article_schema(active_pillars)
-
-    custom_prompt = (prompt_template or "").strip()
-    if custom_prompt:
-        if "{pillars_list}" in custom_prompt or "{input_articles_json}" in custom_prompt:
-            active_template = custom_prompt
-        else:
-            active_template = GENERIC_PROMPT_WRAPPER.replace("{user_brief}", custom_prompt)
-    else:
-        active_template = load_prompt_template(PROMPT_FILE)
 
     compact_input = [
         {
@@ -392,12 +273,25 @@ def curate_articles(
         }
         for c in candidates[:60]
     ]
-    prompt = _render_prompt(active_template, active_pillars, compact_input)
 
-    client = genai.Client(
-        api_key=api_key,
-        http_options=types.HttpOptions(timeout=45_000),
+    prompt = (
+        "You are an editorial analyst for THERCOM-BRIDGE / ODEON (smart energy, "
+        "grid flexibility, interoperability standards, and EU energy policy).\n"
+        "Select up to 20 of the most relevant articles from the input list and return ONLY a JSON array.\n"
+        "For each selected item, include these exact keys:\n"
+        "- pillar: one of 'Interoperability', 'Grid Flexibility', 'EU Policy', 'Market & Pilots'\n"
+        "- scope: objective publisher reach, one of 'global', 'eu_regional', 'national', 'local'\n"
+        "- relevance_score: integer 1..5 (5 = directly actionable smart-energy/interoperability/EU policy)\n"
+        "- title: article title\n"
+        "- url: exact url from input\n"
+        "- source: exact source from input\n"
+        "- published_date: exact YYYY-MM-DD published_date from input\n"
+        "- summary: concise 1-2 sentence summary\n"
+        "- angle: 1 short sentence on strategic/editorial takeaway\n\n"
+        f"Input articles:\n{json.dumps(compact_input, ensure_ascii=False)}"
     )
+
+    client = genai.Client(api_key=api_key)
     deadline = time.monotonic() + MAX_RETRY_SECONDS
     last_error: Exception | None = None
 
@@ -414,10 +308,9 @@ def curate_articles(
                         cfg_kwargs: dict[str, Any] = {
                             "response_mime_type": "application/json",
                             "temperature": 0.2,
-                            "thinking_config": types.ThinkingConfig(thinking_level="low"),
                         }
                         if use_schema:
-                            cfg_kwargs["response_schema"] = schema
+                            cfg_kwargs["response_schema"] = ARTICLE_SCHEMA
 
                         response = client.models.generate_content(
                             model=model_name,
@@ -436,10 +329,6 @@ def curate_articles(
                         for row in parsed:
                             if not isinstance(row, dict):
                                 continue
-                            score = _coerce_score(row.get("relevance_score"))
-                            if score < MIN_RELEVANCE_SCORE:
-                                continue
-
                             url = str(row.get("url") or "").strip()
                             title = str(row.get("title") or "").strip()
                             if not url or not title:
@@ -452,8 +341,8 @@ def curate_articles(
                             seen_ids.add(dedup_key)
 
                             pillar = row.get("pillar")
-                            if pillar not in active_pillars:
-                                pillar = active_pillars[0]
+                            if pillar not in PILLARS:
+                                pillar = PILLARS[0]
 
                             pub_date = (
                                 date_by_norm_url.get(norm_u)
@@ -465,14 +354,16 @@ def curate_articles(
                                 {
                                     "pillar": pillar,
                                     "scope": _coerce_scope(row.get("scope")),
-                                    "relevance_score": score,
+                                    "relevance_score": _coerce_score(
+                                        row.get("relevance_score")
+                                    ),
                                     "title": title,
                                     "url": url,
                                     "norm_url": norm_u,
                                     "source": str(
                                         row.get("source") or "News Feed"
                                     ).strip(),
-                                    "date": edition_date,
+                                    "date": pub_date,
                                     "published_date": pub_date,
                                     "summary": str(row.get("summary") or "").strip(),
                                     "angle": str(row.get("angle") or "").strip(),
@@ -489,8 +380,6 @@ def curate_articles(
                         _log(
                             f"[CURATE] round {round_num} {model_name} (schema={use_schema}) error: {exc}"
                         )
-                        if "503" in str(exc) or "UNAVAILABLE" in str(exc):
-                            break
 
             wait_s = min(30.0, (2 ** min(round_num, 4)) + random.uniform(0.5, 2.0))
             _log(f"[CURATE] Round {round_num} failed, retrying in {wait_s:.1f}s...")
@@ -501,3 +390,81 @@ def curate_articles(
     raise RuntimeError(
         f"Gemini curation failed after {MAX_RETRY_ROUNDS} rounds"
     ) from last_error
+
+
+def reorganize_archive_by_day(
+    archive_path: str = "data/archive.json",
+    new_articles: list[dict[str, Any]] | None = None,
+    keep_days: int = ARCHIVE_DAYS,
+) -> dict[str, list[dict[str, Any]]]:
+    """
+    Retroactively reorganize archive.json so every article is grouped under its
+    actual published_date (YYYY-MM-DD), deduplicated, and sorted newest-day-first.
+    """
+    all_articles: list[dict[str, Any]] = []
+
+    if os.path.exists(archive_path):
+        try:
+            with open(archive_path, "r", encoding="utf-8") as f:
+                raw = json.load(f)
+
+            if isinstance(raw, list):
+                all_articles.extend(x for x in raw if isinstance(x, dict))
+            elif isinstance(raw, dict):
+                if isinstance(raw.get("editions"), list):
+                    for ed in raw["editions"]:
+                        if isinstance(ed, dict) and isinstance(ed.get("articles"), list):
+                            all_articles.extend(
+                                x for x in ed["articles"] if isinstance(x, dict)
+                            )
+                else:
+                    for val in raw.values():
+                        if isinstance(val, list):
+                            all_articles.extend(x for x in val if isinstance(x, dict))
+        except Exception as exc:
+            _log(f"[ARCHIVE] Could not read {archive_path} ({exc}), starting fresh")
+
+    if new_articles:
+        all_articles.extend(new_articles)
+
+    cutoff_str = (datetime.now(timezone.utc) - timedelta(days=keep_days)).strftime(
+        "%Y-%m-%d"
+    )
+
+    by_day: dict[str, list[dict[str, Any]]] = {}
+    seen_global: set[str] = set()
+
+    for art in all_articles:
+        day = str(art.get("published_date") or art.get("date") or "").strip()[:10]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", day):
+            continue
+        if day < cutoff_str:
+            continue
+
+        norm_u = art.get("norm_url") or normalize_url(str(art.get("url") or ""))
+        norm_t = normalize_title(str(art.get("title") or ""))
+        dedup_key = norm_u or norm_t
+        if not dedup_key or dedup_key in seen_global:
+            continue
+        seen_global.add(dedup_key)
+
+        art_copy = dict(art)
+        art_copy["date"] = day
+        art_copy["published_date"] = day
+        art_copy["norm_url"] = norm_u
+        by_day.setdefault(day, []).append(art_copy)
+
+    # Sort editions newest day first, and articles inside each day by score/date
+    sorted_archive: dict[str, list[dict[str, Any]]] = {
+        day: sort_articles(items)
+        for day, items in sorted(by_day.items(), key=lambda kv: kv[0], reverse=True)
+    }
+
+    os.makedirs(os.path.dirname(archive_path) or ".", exist_ok=True)
+    with open(archive_path, "w", encoding="utf-8") as f:
+        json.dump(sorted_archive, f, ensure_ascii=False, indent=2)
+
+    _log(
+        f"[ARCHIVE] Reorganized {len(seen_global)} articles across {len(sorted_archive)} days in {archive_path}"
+    )
+    return sorted_archive

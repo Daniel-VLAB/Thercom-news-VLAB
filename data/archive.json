@@ -1,4 +1,45 @@
 {
+  "2026-12-25": [
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "Bosch Home Comfort Developer Portal",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2RDNLTGxOZ09pNUZsZHJFc3B0c2ZyYmNrbF9BUmMzS0dJSG1QdEVfem1SdFJPZS1pTVBWdWtHTFFRQ0szNm13dkpoYXB5TW5NaGZMMmZPTnNpRm9EM2RvTmpxclIteVF3Rk96V0oyYVE5M09GUjc1WQ?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2RDNLTGxOZ09pNUZsZHJFc3B0c2ZyYmNrbF9BUmMzS0dJSG1QdEVfem1SdFJPZS1pTVBWdWtHTFFRQ0szNm13dkpoYXB5TW5NaGZMMmZPTnNpRm9EM2RvTmpxclIteVF3Rk96V0oyYVE5M09GUjc1WQ",
+      "source": "App Developer Magazine",
+      "date": "2026-12-25",
+      "published_date": "2026-12-25",
+      "summary": "Bosch has launched its Home Comfort Developer Portal to expand smart heating device integrations and developer APIs. This platform facilitates third-party software connectivity and advanced smart home energy automation.",
+      "angle": "Open developer portals are essential for scaling cross-vendor smart heating interoperability."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "global",
+      "relevance_score": 3,
+      "title": "Scheduled Power Outlet Timers Market Growth Driven by Renewable Storage and Automation Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTFDRHczTGh2MVdfREpPY0kxMHdOZk5jNldIcjUycmtRWnY0YTFRNU5oZnVXRXZ3TXFEMDdMTmVIVlVPZFVwRXl3djQxTjFsXzIzd3l0R0NWdWk0TXhBV1FBYTFVcUZSSEtWZ3laRHV5MzZYSGdVd05QMmdOeGtlemVYTkxEZjJKdTh5dmswRVhIY0ZEMmcydWMxb2FIOGdRa3pTWG1FWmc3bHRXU3BRYm1mRnZENU9SRUlDUUp3bFhzVC1QLU16bw?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTFDRHczTGh2MVdfREpPY0kxMHdOZk5jNldIcjUycmtRWnY0YTFRNU5oZnVXRXZ3TXFEMDdMTmVIVlVPZFVwRXl3djQxTjFsXzIzd3l0R0NWdWk0TXhBV1FBYTFVcUZSSEtWZ3laRHV5MzZYSGdVd05QMmdOeGtlemVYTkxEZjJKdTh5dmswRVhIY0ZEMmcydWMxb2FIOGdRa3pTWG1FWmc3bHRXU3BRYm1mRnZENU9SRUlDUUp3bFhzVC1QLU16bw",
+      "source": "IndexBox",
+      "date": "2026-12-25",
+      "published_date": "2026-12-25",
+      "summary": "A market analysis indicates that scheduled power outlet timers and automated load-shifting devices will experience significant growth through 2035. This trend is closely tied to the rise of decentralized renewable storage and consumer demand for home energy automation.",
+      "angle": "Basic load automation hardware remains a foundational stepping stone for residential demand response."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 3,
+      "title": "Five things you need to know about smart meters – by expert installer Joe",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdzaXhxNzczMW41N2hQTzNfYzBRNG1BSHlnTTMzZlRaVi1yZ09Ib01hcVlBX2JaQ3RPaHlYcWs3R19UVlVFY0h1ZUpkUmZKVHVhaWs5Mm9jbkF5SXVwN3YtdDMwY3FNTVhzOHNMYzFFRWNldktiVEtqN2VaT3U0UEpuc2xWMTVx?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdzaXhxNzczMW41N2hQTzNfYzBRNG1BSHlnTTMzZlRaVi1yZ09Ib01hcVlBX2JaQ3RPaHlYcWs3R19UVlVFY0h1ZUpkUmZKVHVhaWs5Mm9jbkF5SXVwN3YtdDMwY3FNTVhzOHNMYzFFRWNldktiVEtqN2VaT3U0UEpuc2xWMTVx",
+      "source": "The Sun",
+      "date": "2026-12-25",
+      "published_date": "2026-12-25",
+      "summary": "An expert installer outlines key operational aspects of smart meters for UK households. The guide addresses common consumer questions regarding data privacy, installation processes, and energy tracking.",
+      "angle": "Consumer education on smart meter infrastructure is vital for widespread adoption of time-of-use tariffs."
+    }
+  ],
   "2026-12-24": [
     {
       "pillar": "Grid Flexibility",

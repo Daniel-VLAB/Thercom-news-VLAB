@@ -1,4 +1,32 @@
 {
+  "2026-12-26": [
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 5,
+      "title": "Google launches Antigravity, Linux releases Mint 27, Home Assistant gets a new app, and more: News roundup",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXA2RVdETnFJNWlpN00tbjdCT0xwbnFSZXNSU0lrdjFtWTBaWkJHeUxRdVlpWXJvYllHSFZsYkR0WW5TdHcxaThFbFgyb3pPb3dTNGFfMUxNdC0yM0F0RkQ5SnFTS3hiS3gyUlpFV0U4VDJOV0E4cmwwQTBvcjBrTVpGajA2cnN5U1J2MEFvUU9DMmdfSFpkZTRNMGtpWDRr?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXA2RVdETnFJNWlpN00tbjdCT0xwbnFSZXNSU0lrdjFtWTBaWkJHeUxRdVlpWXJvYllHSFZsYkR0WW5TdHcxaThFbFgyb3pPb3dTNGFfMUxNdC0yM0F0RkQ5SnFTS3hiS3gyUlpFV0U4VDJOV0E4cmwwQTBvcjBrTVpGajA2cnN5U1J2MEFvUU9DMmdfSFpkZTRNMGtpWDRr",
+      "source": "How-To Geek",
+      "date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "summary": "Recent software releases include updates to Home Assistant and its companion app, enhancing consumer-grade smart home platforms.",
+      "angle": "Open-source automation platforms like Home Assistant drive interoperability for behind-the-meter energy management systems."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Lloyd’s Gas Highlights £7,500 Government Grant For Heating Pump Upgrades",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWYxejFxbmpXWVNsUWZmT0hIMGJSVHhPNHVBVnU3angwUm5BeC05TVlfX25PQXNCYnFuQUtYRTRvYlJ2VDhocmVxWGgtcklKRjJ6TERWVDgtOXBuSGhkRDhZTHNUdmY3c2ZjRWd1bnM3d3YyTmV4UUhSRWViZGFld0Y2TE4tMF9CTUl2cUhTTmtXWGt2YlpyT01VWkV6OFB6aGZSdDlxS1pKY2c?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWYxejFxbmpXWVNsUWZmT0hIMGJSVHhPNHVBVnU3angwUm5BeC05TVlfX25PQXNCYnFuQUtYRTRvYlJ2VDhocmVxWGgtcklKRjJ6TERWVDgtOXBuSGhkRDhZTHNUdmY3c2ZjRWd1bnM3d3YyTmV4UUhSRWViZGFld0Y2TE4tMF9CTUl2cUhTTmtXWGt2YlpyT01VWkV6OFB6aGZSdDlxS1pKY2c",
+      "source": "The National Law Review",
+      "date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "summary": "The UK government continues to incentivize heating pump upgrades via the £7,500 grant scheme, impacting household decarbonization pathways.",
+      "angle": "Subsidies like the Boiler Upgrade Scheme directly drive heat pump market penetration and consumer adoption."
+    }
+  ],
   "2026-12-25": [
     {
       "pillar": "Interoperability",

@@ -1,4 +1,71 @@
 {
+  "2026-12-27": [
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "eu_regional",
+      "relevance_score": 4,
+      "title": "LG takes its ThinQ Pro building AI platform from North America to Korea and Europe",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2QwZlhCcnRyU08wamFka1RiaFk5U3ZGRHg5UnpWaTlsV2s5MWNNUzl2S2gyZEFVRF9ETlhzLVhKaDJLWXBZVVBuUmRjV29laUlxUks0MWctQXRZSlZkSTdfb2I4U1Bjb3Q0cVZfN3NXRFdKVFdhZURhaFVtREpUOXRwcVMzQ1RmRUJQUFRHelFUNkNXZ3o1Q3NMWWNfd2NsWjhKWlRoVmpxNEF1UHctZUk5bWNMWldkd1M2UFVR?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2QwZlhCcnRyU08wamFka1RiaFk5U3ZGRHg5UnpWaTlsV2s5MWNNUzl2S2gyZEFVRF9ETlhzLVhKaDJLWXBZVVBuUmRjV29laUlxUks0MWctQXRZSlZkSTdfb2I4U1Bjb3Q0cVZfN3NXRFdKVFdhZURhaFVtREpUOXRwcVMzQ1RmRUJQUFRHelFUNkNXZ3o1Q3NMWWNfd2NsWjhKWlRoVmpxNEF1UHctZUk5bWNMWldkd1M2UFVR",
+      "source": "Business Upturn",
+      "date": "2026-12-27",
+      "published_date": "2026-12-27",
+      "summary": "LG Electronics is expanding its ThinQ Pro integrated building AI management platform into Europe following initial success in North America. The system optimizes connected appliance loads for enhanced domestic flexibility.",
+      "angle": "Expansion of proprietary AI platforms into European smart homes signals rising private-sector competition in demand-side flexibility."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "£6m boost for chargers on England’s busiest roads as government eyes cheaper smart charging",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWZQR1lkT3VJRzlkUW5rNnF3ZTNxWDFZSzFfTGkwdUN6X2RtcUN6QmtTanR2T0tmZTZEb0kycVppQmVCUEgtanVaVGg3WTA0NTVGeDhNc2hDYVNwcEw1dEF0NGJRQmFKZnltc1AzcTdFbzB2X0RhMkhFbkdYRDVJWjA2ZTVPc21LWmtqMEdJX05UWEFaQnhPQUR3?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWZQR1lkT3VJRzlkUW5rNnF3ZTNxWDFZSzFfTGkwdUN6X2RtcUN6QmtTanR2T0tmZTZEb0kycVppQmVCUEgtanVaVGg3WTA0NTVGeDhNc2hDYVNwcEw1dEF0NGJRQmFKZnltc1AzcTdFbzB2X0RhMkhFbkdYRDVJWjA2ZTVPc21LWmtqMEdJX05UWEFaQnhPQUR3",
+      "source": "EV Powered",
+      "date": "2026-12-27",
+      "published_date": "2026-12-27",
+      "summary": "The UK government has committed six million pounds to fast-track roadside EV chargers while actively promoting smart charging integration. The initiative aims to reduce peak grid stress and lower costs for consumers.",
+      "angle": "Public funding for smart EV infrastructure highlights national policy alignment with grid load balancing."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 3,
+      "title": "Home Assistant Gets an Official Cross-Platform Installer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1NZWFpBS0dtOER6T05LTG01ODNPSHFJcU5zdHRKUmJyZFktNF9aZnhGS2JUeXBCRGpiVWNoWGxZRGwxYVpMNjZLSFZBeUZFbEVpQjF2QlB1MTlLM0JEcXdPMmVvUG9hMjdIODZuYm00Y3E1OEp3d2xwUndBWFVfU1JyWWQ?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1NZWFpBS0dtOER6T05LTG01ODNPSHFJcU5zdHRKUmJyZFktNF9aZnhGS2JUeXBCRGpiVWNoWGxZRGwxYVpMNjZLSFZBeUZFbEVpQjF2QlB1MTlLM0JEcXdPMmVvUG9hMjdIODZuYm00Y3E1OEp3d2xwUndBWFVfU1JyWWQ",
+      "source": "Linuxiac",
+      "date": "2026-12-27",
+      "published_date": "2026-12-27",
+      "summary": "Home Assistant has released an official cross-platform installer, simplifying deployment for open-source smart home integration ecosystems. This improves local device orchestration capabilities across diverse hardware.",
+      "angle": "Enhanced open-source software installation tools lower entry barriers for multi-vendor smart home interoperability."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 3,
+      "title": "Egypt triples Horizon Europe research funding in first year as associate, but one grant is over a third of it",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YOEFfU3NmUTVnZVl5SzVOTExlM21RNkxkeUgxM3B5elp1eWxzRVBfajJGQU14STluNG8xYWEtR0VOMVNGdmEwU3RQMVpPSFVrTUwzREhPTVFxRkxCZEtmdmduM2psMEpPMVlkYWY2emk2VGh6ZGpkV0lSVmM?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YOEFfU3NmUTVnZVl5SzVOTExlM21RNkxkeUgxM3B5elp1eWxzRVBfajJGQU14STluNG8xYWEtR0VOMVNGdmEwU3RQMVpPSFVrTUwzREhPTVFxRkxCZEtmdmduM2psMEpPMVlkYWY2emk2VGh6ZGpkV0lSVmM",
+      "source": "CASRAI",
+      "date": "2026-12-27",
+      "published_date": "2026-12-27",
+      "summary": "Egypt successfully tripled its research funding draw under the Horizon Europe framework during its first year as an associated country. A significant share of the capital went toward major energy and infrastructure grants.",
+      "angle": "Widening geographical participation in Horizon Europe broadens the collaborative research base for green energy innovations."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 3,
+      "title": "Dom Littlewood's five checks to cut energy bills before January 2027 price cap rise",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOER3NlFPR3FRd0tNN3h2VDJTblJHaEdDM1UwWWdCeTdfMW1ocERJeFdKdG1JbkxNX3YzMTJqeHVLVnJrR1JoVVE2LUQtdHZyZFdRSFdjbEhyZmNXeFZwY0xwYUJyazhfZVlBNDRwRjlXT0h0MlpnejA1SURNODVwcHFUQWYyYTZHZkFmTHRqMkJDU1R5YnFwLWNn0gGfAUFVX3lxTFBrOTRiWEg1QUVhNE5GMm5rSy14anh4bkpVUm5nRDhURmI3X1EzYlZfQXVGSHZJVnFlNHVyQTQ3S0lheXFkMUtwekdoZDFvbVRXUlBVbUV4LXhpSGRqZGs5X0JjdElWQnRyOHJyTzF4c1JTY1VISmFBQk5ZeGJSRkJjanFBaExzZ3ViUVBTU3doNXNKcWZGRE50YV9MTkVyMA?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOER3NlFPR3FRd0tNN3h2VDJTblJHaEdDM1UwWWdCeTdfMW1ocERJeFdKdG1JbkxNX3YzMTJqeHVLVnJrR1JoVVE2LUQtdHZyZFdRSFdjbEhyZmNXeFZwY0xwYUJyazhfZVlBNDRwRjlXT0h0MlpnejA1SURNODVwcHFUQWYyYTZHZkFmTHRqMkJDU1R5YnFwLWNn0gGfAUFVX3lxTFBrOTRiWEg1QUVhNE5GMm5rSy14anh4bkpVUm5nRDhURmI3X1EzYlZfQXVGSHZJVnFlNHVyQTQ3S0lheXFkMUtwekdoZDFvbVRXUlBVbUV4LXhpSGRqZGs5X0JjdElWQnRyOHJyTzF4c1JTY1VISmFBQk5ZeGJSRkJjanFBaExzZ3ViUVBTU3doNXNKcWZGRE50YV9MTkVyMA",
+      "source": "Daily Express",
+      "date": "2026-12-27",
+      "published_date": "2026-12-27",
+      "summary": "Consumer media highlights practical energy-saving audits and smart meter utilization in response to impending energy price cap increases in the UK. Public awareness remains high regarding direct tariff management.",
+      "angle": "Consumer guides emphasizing bill reduction reinforce the commercial value of smart metering and dynamic tariffs."
+    }
+  ],
   "2026-12-26": [
     {
       "pillar": "Interoperability",

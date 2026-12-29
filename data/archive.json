@@ -1,4 +1,123 @@
 {
+  "2026-12-29": [
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 5,
+      "title": "Zimi (ASX:ZMM) Receives Pre-Orders for New Matter Smart Home Range",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWpLWDVpSHphazJvRldfb2Z3WlRqSkVqQ3NJd0pNYnJIc0c5NFJKZVA2RmktUWtVZWEwc2hWdkJNZHRmRGxRS01QRFlkSUF3dVpTQ0NZYkRDQ21mTWJackowRmNzMTMtdmVGN29aYUg5S0VXYVhEMXBENENlczJwYVdSUnZnYlhOVUlyMTRGTzJwVzNobzhVejVua1J3MlI4bmZyYi1NX2M0QzlYY1E?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWpLWDVpSHphazJvRldfb2Z3WlRqSkVqQ3NJd0pNYnJIc0c5NFJKZVA2RmktUWtVZWEwc2hWdkJNZHRmRGxRS01QRFlkSUF3dVpTQ0NZYkRDQ21mTWJackowRmNzMTMtdmVGN29aYUg5S0VXYVhEMXBENENlczJwYVdSUnZnYlhOVUlyMTRGTzJwVzNobzhVejVua1J3MlI4bmZyYi1NX2M0QzlYY1E",
+      "source": "Kalkine Media",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "Zimi reports strong commercial pre-orders for its new Matter-compliant smart home product lineup. This highlights the ongoing market adoption of universal interoperability standards for connected devices.",
+      "angle": "Matter standard adoption continues to accelerate commercial deployment in residential automation."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 5,
+      "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd01PX3Byb1hxMFBzVzc3R2RmTzFLcFJSWEl3djhhNlFERlEtZ3F5UmtWUUZPaW1SZ2FkbHRXV1pJeE5EVTRodGVUWjZnanp0Z1MzNmjPOFJOQ0hrejUyZDV0blNqTk91S2toVVN0UVRyMzBnTjZRWTkwbDFackhiNzMtSGFKWXZzMWVjb1VDSXlSejBsRndFYTVIeVBVMS1rZnpMWEZtYTVDWlRYQlZ6WWZNdXg?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd01PX3Byb1hxMFBzVzc3R2RmTzFLcFJSWEl3djhhNlFERlEtZ3F5UmtWUUZPaW1SZ2FkbHRXV1pJeE5EVTRodGVUWjZnanp0Z1MzNmjPOFJOQ0hrejUyZDV0blNqTk91S2toVVN0UVRyMzBnTjZRWTkwbDFackhiNzMtSGFKWXZzMWVjb1VDSXlSejBsRndFYTVIeVBVMS1rZnpMWEZtYTVDWlRYQlZ6WWZNdXg",
+      "source": "pv magazine Global",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "The UK solar market sets new records as plug-in balcony photovoltaic systems unlock localized residential generation segments. Regulatory alignment remains critical for scaling these distributed assets.",
+      "angle": "Balcony PV expansion necessitates streamlined grid connection rules across European markets."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "eu_regional",
+      "relevance_score": 5,
+      "title": "NextFloat offshore wind project receives Horizon Europe “go” decision",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0gya2xqMF9NS0VhTGZLamRzSDBQVHVlX1ZzVUlLWWZFdEtSR2NaVHVNV1NHaTZUOVBuZnZfWkZmTmdCcjRQaWoxODBISjZ4TXdLSUhJcUtHOHdFZ0E2aGQySW1zYktCX29URmVEYmVnWXk3UlBPLXpYXzVIejdXZ2xhemFKczRhc1BsZFFJVERVR0phWTdmbExSSU1pSDBYOU9SM2pQdnRsSWREVk10VXM1UDdQN1lLZVhQOS1wMFlIZ0lmbmc?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0gya2xqMF9NS0VhTGZLamRzSDBQVHVlX1ZzVUlLWWZFdEtSR2NaVHVNV1NHaTZUOVBuZnZfWkZmTmdCcjRQaWoxODBISjZ4TXdLSUhJcUtHOHdFZ0E2aGQySW1zYktCX29URmVEYmVnWXk3UlBPLXpYXzVIejdXZ2xhemFKczRhc1BsZFFJVERVR0phWTdmbExSSU1pSDBYOU9SM2pQdnRsSWREVk10VXM1UDdQN1lLZVhQOS1wMFlIZ0lmbmc",
+      "source": "Offshore Magazine",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "The NextFloat offshore wind initiative secures backing under the Horizon Europe framework to advance floating wind technologies. This funding supports large-scale renewable generation integration.",
+      "angle": "Horizon Europe funding plays a pivotal role in scaling offshore renewable generation capabilities."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "UK Government Says the Smart Meters They Forced Brits to Install Are Cyberattack Vulnerable",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcm9RMElfZkFoV21VVUprbGIwU3dnekFlamFoWVJRa1hhTWFjRnlCbmJWczIyNVF0RnVyblZWam9nNEZFR01vWHBlWXZCM1l0elFneW56MUEtLUNqeG8tSHVGWThGc09yMzhpMW43YURwcmNDVnB3cTZhckVMTG9IZDdQODZFSnl0NVJBMUdncDZpbWNmLTNrdEd6dnZmUEw5TDRMUW9NMTJWNUwxYjZKdnNDUm5adUl2VVZGM3BnQUIzVTdHcFpvdDY4bEFHVWp5a2FiNXl1Yw?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcm9RMElfZkFoV21VVUprbGIwU3dnekFlamFoWVJRa1hhTWFjRnlCbmJWczIyNVF0RnVyblZWam9nNEZFR01vWHBlWXZCM1l0elFneW56MUEtLUNqeG8tSHVGWThGc09yMzhpMW43YURwcmNDVnB3cTZhckVMTG9IZDdQODZFSnl0NVJBMUdncDZpbWNmLTNrdEd6dnZmUEw5TDRMUW9NMTJWNUwxYjZKdnNDUm5adUl2VVZGM3BnQUIzVTdHcFpvdDY4bEFHVWp5a2FiNXl1Yw",
+      "source": "HotAir",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "Concerns have emerged over cybersecurity vulnerabilities in mandated UK smart meter installations. This underscores the critical need for robust security frameworks in national metering infrastructure.",
+      "angle": "Cybersecurity resilience of smart metering infrastructure is paramount as grid connectivity deepens."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "How layered cybersecurity and AI could help protect next-generation power grids",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSUFQdW5ZN190NlZmakVIcVF0TjNGVS1aM3BxbDhJdnpfU2VlVTFlakpOVXQxTnMyNzFBTXVYeFB4alU0WEI5eHZLZG0yMVBjeHhBck9kLWhvT2tN?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSUFQdW5ZN190NlZmakVIcVF0TjNGVS1aM3BxbDhJdnpfU2VlVTFlakpOVXQxTnMyNzFBTXVYeFB4alU0WEI5eHZLZG0yMVBjeHhBck9kLWhvT2tN",
+      "source": "EurekAlert!",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "Researchers propose layered artificial intelligence and cybersecurity models to safeguard modern, decentralized electrical grids. Protecting automated nodes is essential for maintaining grid stability.",
+      "angle": "AI-driven grid protection mechanisms ensure secure operations for decentralized flexibility assets."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "Tessera ESP32 Home Assistant Touchscreens",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHJ2TFI4bkFmeXZrT3VJOWhVd3N2MkhQVVdoby13bDJpUlkwWVBVQUJzVjBFVndheWZ6cUtUQU5HT09CeENXWTJiR0p1d0kyb2lBdUo5YjBxSVc1dDFfY1cxYWFycmxYY0Jfem5aX04zZWFUUDJXRmk4X1dTQmtGMA?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHJ2TFI4bkFmeXZrT3VJOWhVd3N2MkhQVVdoby13bDJpUlkwWVBVQUJzVjBFVndheWZ6cUtUQU5HT09CeENXWTJiR0p1d0kyb2lBdUo5YjBxSVc1dDFfY1cxYWFycmxYY0Jfem5aX04zZWFUUDJXRmk4X1dTQmtGMA",
+      "source": "App Developer Magazine",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "New ESP32-based hardware integrations extend the reach of open-source Home Assistant platforms. Such tools facilitate decentralized, local energy management and monitoring.",
+      "angle": "Open-source hardware ecosystems empower localized and flexible home energy management."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "Using Bluetooth-only smart home devices? I found a clever way to control them remotely",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHBxdkJUcE50Vm95Z3NDZVRXTnZTTUs4bktVdlFuVVhNel8ta01mVHV0dEFmbVJFUWtJMmxtNHhMaVlab1lraUl1eElNUTA2cjJCNE5NSXlnaDdsUXBaMkFRSDFBbVJ3WXFaVG9JdnRGNUFRX1FkYmZ6SldxS2l1czV3bk5mblBpM3VYSDRNTmljU2NrQVE?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHBxdkJUcE50Vm95Z3NDZVRXTnZTTUs4bktVdlFuVVhNel8ta01mVHV0dEFmbVJFUWtJMmxtNHhMaVlab1lraUl1eElNUTA2cjJCNE5NSXlnaDdsUXBaMkFRSDFBbVJ3WXFaVG9JdnRGNUFRX1FkYmZ6SldxS2l1czV3bk5mblBpM3VYSDRNTmljU2NrQVE",
+      "source": "ZDNET",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "A practical exploration of bridging Bluetooth smart devices to broader networks demonstrates workaround solutions for proprietary protocol limits. Interoperability at the edge remains a vital hurdle.",
+      "angle": "Overcoming protocol silos at the edge is crucial for unified smart building integration."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "Open-source ESP32 cube enables local voice control",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9TemRmVUZaTDVrcl9iQ1AyTmo5ZGtIbHdiLUdNZmtVY1JaaWJRaVBYR3pmR3RwSnJVYzZfeTVEWGJsZFMxSUpPemxIaWlqNVF3SHRSMnJpZERjc1BUZTNOWUdzTnAwOFBxNElwa2F0TG1oZ00tZXBKN3FhTGQ2a1MxWVd1bUdweFQyTU1MNDZYZw?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9TemRmVUZaTDVrcl9iQ1AyTmo5ZGtIbHdiLUdNZmtVY1JaaWJRaVBYR3pmR3RwSnJVYzZfeTVEWGJsZFMxSUpPemxIaWlqNVF3SHRSMnJpZERjc1BUZTNOWUdzTnAwOFBxNElwa2F0TG1oZ00tZXBKN3FhTGQ2a1MxWVd1bUdweFQyTU1MNDZYZw",
+      "source": "Adafruit",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "An open-source ESP32 device offers localized voice control capabilities without cloud dependencies. Local processing enhances data privacy and reliability for automated smart systems.",
+      "angle": "Localised processing models strengthen privacy and operational reliability in smart homes."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "global",
+      "relevance_score": 3,
+      "title": "Samsung starts charging for SmartThings external integrations and business APIs",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nb1lSdE5SYVpuRm1sU0ZKaXhvOGRSSHJXUGE5cDlXeW1BZnFBRm1GTXFfTGtoQVNrczgxUFkyQnlva1M0QXFoLVJWb19Ba1ZjVmJUSHoxb3pUYjhXY0hyNVBJNndoaWF5ckU5WUZvVlk?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nb1lSdE5SYVpuRm1sU0ZKaXhvOGRSSHJXUGE5cDlXeW1BZnFBRm1GTXFfTGtoQVNrczgxUFkyQnlva1M0QXFoLVJWb19Ba1ZjVmJUSHoxb3pUYjhXY0hyNVBJNndoaWF5ckU5WUZvVlk",
+      "source": "머니투데이",
+      "date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "summary": "Samsung introduces monetization fees for external SmartThings business APIs and integrations. This shift could impact how third-party smart energy services aggregate connected devices.",
+      "angle": "API monetization models may shift developer dynamics away from closed smart home ecosystems."
+    }
+  ],
   "2026-12-28": [
     {
       "pillar": "Market & Pilots",

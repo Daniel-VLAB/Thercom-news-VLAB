@@ -1,4 +1,58 @@
 {
+  "2026-12-30": [
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "national",
+      "relevance_score": 5,
+      "title": "Britain's grid could handle heat pumps in 30% of homes – if we stop treating them like boilers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnl4RjQ2cktSUlFIM0VjTnpTOVFSanc0ZGY5LThVTm1UQ0Y3RXBqRDJ5U0h5SU9wZG1kYkd0ZnlfTDV0bHVUUXdWei1UYzZHdWRDdU90cnduRzFJVVRlbld6WUgzMzdvOGV4d19ldkJTXzNmNWNuNElrSkFXZUFDQzFybS12T04tbHc2U1lsM0RjZENCMVdmWFMzLUlPWF92c3hDbXloS0g2RWdxeVZCck9XZlZJaFFrcnIwdU1zVUVTbXlwV2UwaXNCQ1ZEdw?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnl4RjQ2cktSUlFIM0VjTnpTOVFSanc0ZGY5LThVTm1UQ0Y3RXBqRDJ5U0h5SU9wZG1kYkd0ZnlfTDV0bHVUUXdWei1UYzZHdWRDdU90cnduRzFJVVRlbld6WUgzMzdvOGV4d19ldkJTXzNmNWNuNElrSkFXZUFDQzFybS12T04tbHc2U1lsM0RjZENCMVdmWFMzLUlPWF92c3hDbXloS0g2RWdxeVZCck9XZlZJaFFrcnIwdU1zVUVTbXlwV2UwaXNCQ1ZEdw",
+      "source": "Energy Live News",
+      "date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "summary": "Analyzing the integration of heat pumps into the UK grid, this article highlights how flexible operation and smart controls can prevent grid overload. It argues that treating heat pumps as flexible assets rather than traditional boilers is vital for future capacity.",
+      "angle": "Highlights the necessity of shifting heat pump operation strategies to support grid flexibility and massive electrification."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "local",
+      "relevance_score": 4,
+      "title": "Homeowner baffled as Tesla Powerwall waits three hours to start charging during discounted rates",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONF91eVhycEZmZ0lHZXRNSWRHQldjekJqZWNlT2RYdUUtYXhKTXZOc25KSUR3OEQ2ZDBveVRYbW5Ud2xBRUpobWhaQ18xbVZGal9JTmhMQWg2dFc2NmFQZDk5bjc2TmVIaHE4VWZacTJoQjA5ZnpKLS1zVUdXc0pYemtvWi02b0lxYXJGOUNHdDh5TGZpR2c?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONF91eVhycEZmZ0lHZXRNSWRHQldjekJqZWNlT2RYdUUtYXhKTXZOc25KSUR3OEQ2ZDBveVRYbW5Ud2xBRUpobWhaQ18xbVZGal9JTmhMQWg2dFc2NmFQZDk5bjc2TmVIaHE4VWZacTJoQjA5ZnpKLS1zVUdXc0pYemtvWi02b0lxYXJGOUNHdDh5TGZpR2c",
+      "source": "The Cool Down",
+      "date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "summary": "A real-world look at home battery automation reveals challenges in how dynamic tariffs and smart energy management systems interact. Delays in charging during off-peak periods point to optimization gaps in residential flexibility assets.",
+      "angle": "Exposes consumer-facing friction in dynamic tariff automation for residential battery storage."
+    },
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 4,
+      "title": "Cutting Down on Smart Home Clutter",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVZmMnhYSTZpb3UxRlpKWk1wSlUtMEZfNjRuaEhNalZ5QjNmcjliTzFmS1JraWcxNmtrZmE3eDJKVUZSdlNGUmFaQTBxVkxuRlRiUkcxTS1vdjZCOWpRTnJiMlJ5b2pGNjhXaEdwQV9IS0Rlc0lFYTNGbGh6eEJHamdn?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVZmMnhYSTZpb3UxRlpKWk1wSlUtMEZfNjRuaEhNalZ5QjNmcjliTzFmS1JraWcxNmtrZmE3eDJKVUZSdlNGUmFaQTBxVkxuRlRiUkcxTS1vdjZCOWpRTnJiMlJ5b2pGNjhXaEdwQV9IS0Rlc0lFYTNGbGh6eEJHamdn",
+      "source": "Hackster.io",
+      "date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "summary": "This piece explores open-source approaches and consolidation methods to streamline smart home ecosystems. It highlights the ongoing need for universal standards to reduce hardware and protocol fragmentation.",
+      "angle": "Emphasizes the role of unified communication frameworks in cutting smart home device clutter."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 4,
+      "title": "Hybrid planes, helpful microbes and robot colleagues: what 2027 could bring",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUC0xblpiajhHNjV0amFkWk4yMVpySkdESzFROGtmakE2b21TNUdhdThsWWVUTTF6OWx0N2RqajV4U0Q2LW0waGZfNEhEbWtXQ0ZHUUYxN2RzOFJZQVZXSHBoeFlUU2w2V1ItdkRrU2NhOWpaZ1BlUmkyMHI0U0dDc3JsRHp5MmI1LVRpanAwQXZXZUMyY0Q4N1BpUlBXZHN6MHBlQ2l0ZnJQd0JBNy1tUWFnVEVkUWZDbG12TjVjampISEtINGpIa0lXLUJmT1lTX1p0N0t0ZmF4VmpfTHFKSA?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUC0xblpiajhHNjV0amFkWk4yMVpySkdESzFROGtmakE2b21TNUdhdThsWWVUTTF6OWx0N2RqajV4U0Q2LW0waGZfNEhEbWtXQ0ZHUUYxN2RzOFJZQVZXSHBoeFlUU2w2V1ItdkRrU2NhOWpaZ1BlUmkyMHI0U0dDc3JsRHp5MmI1LVRpanAwQXZXZUMyY0Q4N1BpUlBXZHN6MHBlQ2l0ZnJQd0JBNy1tUWFnVEVkUWZDbG12TjVjampISEtINGpIa0lXLUJmT1lTX1p0N0t0ZmF4VmpfTHFKSA",
+      "source": "projects.research-and-innovation.ec.europa.eu",
+      "date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "summary": "An official EU research overview outlining technological priorities for the coming year, touching on smart infrastructure and sustainable transitions. It showcases upcoming framework initiatives funded by Horizon Europe.",
+      "angle": "Provides a direct window into upcoming EU research funding and technological priorities for smart energy systems."
+    }
+  ],
   "2026-12-29": [
     {
       "pillar": "Interoperability",

@@ -1,4 +1,71 @@
 {
+  "2026-12-31": [
+    {
+      "pillar": "Interoperability",
+      "scope": "global",
+      "relevance_score": 5,
+      "title": "Why 2027 Could Be The Year Home Assistant Goes Mainstream",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUlhqeENsdFVxc1pobHhITERhSGZBN1FmWnZ2MlFWQW9mZnRtQ2ZXa3dPRUtlTFhEMVpzbV9mZzhYNTZtd1lRYnE5Sm1rSjVQNVZ1TXZRLVRCT0k1eTBtcFVNYm1GRGplaDhXa2N5SG93R19XSkd3YklNZEZvVnhwOF9Kb09RTTRlZ2NpaWktTzNDM3AwOHliaTM0ZnpzV3JZR1FzLU1kRVhRY3NxNTA2cQ?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUlhqeENsdFVxc1pobHhITERhSGZBN1FmWnZ2MlFWQW9mZnRtQ2ZXa3dPRUtlTFhEMVpzbV9mZzhYNTZtd1lRYnE5Sm1rSjVQNVZ1TXZRLVRCT0k1eTBtcFVNYm1GRGplaDhXa2N5SG93R19XSkd3YklNZEZvVnhwOF9Kb09RTTRlZ2NpaWktTzNDM3AwOHliaTM0ZnpzV3JZR1FzLU1kRVhRY3NxNTA2cQ",
+      "source": "Forbes",
+      "date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "summary": "Open-source smart home automation platform Home Assistant is projected to achieve widespread commercial adoption.",
+      "angle": "Open-source interoperability layers are becoming essential for unifying fragmented smart energy devices."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Homeowner weighs $3,540 solar upgrade that could help them earn more money selling power to the grid",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVFyTGEwSGF3WTc2NVlEdjdRbkRTN3gyejNBdmxUZ0FVMGtwcEhKeVEtc19NNnR6OFN5aXdBVHJnMTJ3V1lPc0h3VUdmRlFSN2Q2ZXhsai1lR1J3enhQa09YZF9mOU5YeE1CNF9xd3RFMmxsWGhlYkg3blZJTUxXbGxYR0xodV9xTVdR?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVFyTGEwSGF3WTc2NVlEdjdRbkRTN3gyejNBdmxUZ0FVMGtwcEhKeVEtc19NNnR6OFN5aXdBVHJnMTJ3V1lPc0h3VUdmRlFSN2Q2ZXhsai1lR1J3enhQa09YZF9mOU5YeE1CNF9xd3RFMmxsWGhlYkg3blZJTUxXbGxYR0xodV9xTVdR",
+      "source": "The Cool Down",
+      "date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "summary": "A homeowner evaluates a solar system upgrade focused on maximizing grid export revenues.",
+      "angle": "Highlights consumer adoption drivers for dynamic grid interaction and peer-to-peer export models."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Households urged to send in energy meter readings on New Year’s Eve to save money",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlUxcmdJR2JES2UzTVBpak9OUDI2d2xhUFZKRTlvdllYNi1hVlRWQXdmZ05meGRuaTlacHpfX2FSbWZqOVNKc2xlSnNPa1JEZWRuLUJtTWRnOHFCVjJvY2psb0FaTE5EUklnQlRSQzY3ekZ2Sm1ZSWJjeGR3NE5tUUktWmhLLW9ZbHV6TDlKMHZIeGJmMXJTTkl3em1kZw?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlUxcmdJR2JES2UzTVBpak9OUDI2d2xhUFZKRTlvdllYNi1hVlRWQXdmZ05meGRuaTlacHpfX2FSbWZqOVNKc2xlSnNPa1JEZWRuLUJtTWRnOHFCVjJvY2psb0FaTE5EUklnQlRSQzY3ekZ2Sm1ZSWJjeGR3NE5tUUktWmhLLW9ZbHV6TDlKMHZIeGJmMXJTTkl3em1kZw",
+      "source": "The Independent",
+      "date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "summary": "UK households are encouraged to submit meter readings ahead of price cap changes to avoid overpaying.",
+      "angle": "Emphasizes the critical role of granular consumption data and accurate metering in consumer energy billing."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Homeowners warned of hidden electricity costs of keeping backup batteries ready for outages",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1B4a3ZvdTQxR3FZMXVma3dyRHV6TWFxbjNOZy1Mb0FFYmNfVm1RdDhITlhSTms0OGhNWkFqN2d2bExtemZHZjhyNXFNa05obGgyZkJ3ZGU2ZklhYnBleGoxenVaQjhQWkd3QmJQNnlvdURrM0tTUy1yQWprMTlVaktIOWs1UQ?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1B4a3ZvdTQxR3FZMXVma3dyRHV6TWFxbjNOZy1Mb0FFYmNfVm1RdDhITlhSTms0OGhNWkFqN2d2bExtemZHZjhyNXFNa05obGgyZkJ3ZGU2ZklhYnBleGoxenVaQjhQWkd3QmJQNnlvdURrM0tTUy1yQWprMTlVaktIOWs1UQ",
+      "source": "The Cool Down",
+      "date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "summary": "Analysis reveals unexpected energy overhead costs associated with maintaining home backup battery readiness.",
+      "angle": "Points out efficiency losses in behind-the-meter storage assets that impact net grid flexibility value."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 4,
+      "title": "India-EU Ties Enter New Phase After Historic FTA, Research and Defence Cooperation Set to Expand in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkJfZ0laTXlEbFp6VVlCcEdRWWllWjRvam42bUc5WDRLY29WNHliZXdHWE9HcUl3aXJzRzVpQWhBNXlEazJYTmxtTUNjLWxzMk9DeXZsQ2xnang2NWJySmtSVWFaNnZoX1JURW1ncmk0ZW90QXdod3RydGsxNndITm5VSk92bk96eTZFQ1RCQ3p2aExCV0laY0xkLUhoc09tSXhoUkNIY0hKamJYT1J2RS1xcHoxLVRRdFRLVWNpcTlqdTFpdlZBUg?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkJfZ0laTXlEbFp6VVlCcEdRWWllWjRvam42bUc5WDRLY29WNHliZXdHWE9HcUl3aXJzRzVpQWhBNXlEazJYTmxtTUNjLWxzMk9DeXZsQ2xnang2NWJySmtSVWFaNnZoX1JURW1ncmk0ZW90QXdod3RydGsxNndITm5VSk92bk96eTZFQ1RCQ3p2aExCV0laY0xkLUhoc09tSXhoUkNIY0hKamJYT1J2RS1xcHoxLVRRdFRLVWNpcTlqdTFpdlZBUg",
+      "source": "DD News",
+      "date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "summary": "The EU and India solidify a free trade agreement with expanded frameworks for joint research and climate partnerships.",
+      "angle": "Broad international cooperation agreements create pathways for cross-border clean tech standards alignment."
+    }
+  ],
   "2026-12-30": [
     {
       "pillar": "Grid Flexibility",

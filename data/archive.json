@@ -1,4 +1,84 @@
 {
+  "2027-01-01": [
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 5,
+      "title": "UK’s association to Horizon Europe – three years on our partnership in science and research has strengthened",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGkzampxdGlPaFQxUUNqcGt0MFM3Y3BYSDJaRlBtUzZDSk05eXNnN2N3Z2l3QURHaWh5NTIwXzNaZXpnQnlRdXplRGROcUNhZUN3MUwyNzZ3LUxPVFZzUnFBbjhfeXF5LUJRYWwwcG9udlJsRlQ4TEhnMTF2YWh4d2dwdkNWVjZlUW4xTUllZDFUN2hJQXVUVjhUZTQtMWJ6ZjNIYndnQVpYNkU2QUl4Nk9GMmgxa3piaDF6OUFReDBYMUR3b0hpWlNIUzJ4LTVlSkFnZVNZaDBHRlRTWmtpbVBsc2wyMjNF?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGkzampxdGlPaFQxUUNqcGt0MFM3Y3BYSDJaRlBtUzZDSk05eXNnN2N3Z2l3QURHaWh5NTIwXzNaZXpnQnlRdXplRGROcUNhZUN3MUwyNzZ3LUxPVFZzUnFBbjhfeXF5LUJRYWwwcG9udlJsRlQ4TEhnMTF2YWh4d2dwdkNWVjZlUW4xTUllZDFUN2hJQXVUVjhUZTQtMWJ6ZjNIYndnQVpYNkU2QUl4Nk9GMmgxa3piaDF6OUFReDBYMUR3b0hpWlNIUzJ4LTVlSkFnZVNZaDBHRlRTWmtpbVBsc2wyMjNF",
+      "source": "EEAS",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "The ongoing collaboration under Horizon Europe highlights cross-border scientific partnerships in advanced research fields including energy and digital innovation. This framework continues to fund critical smart-energy developments.",
+      "angle": "Horizon Europe remains a cornerstone policy instrument for funding cross-border smart-energy and digital transition projects."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0dLeTFGY3h3LTNUUnBYNU9vVDVHZU1PLV83ZDFIQzFDR24xWnlWVEJScF9YOWNsaG4xbjJqWE9vQVVPclNiOHh0UEZWLVFSZDRjamd2WVVwMEVRaEtfM0tudlBkMGxURXhGbmFKaEFDbVNNc3dIZG5mU1BkWE5DUlpIbjU5enNKOUptNldBU2MtNkdlM0Y3YmVrblFBTEc0Y1p1QnhhZkE4cUlK?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0dLeTFGY3h3LTNUUnBYNU9vVDVHZU1PLV83ZDFIQzFDR24xWnlWVEJScF9YOWNsaG4xbjJqWE9vQVVPclNiOHh0UEZWLVFSZDRjamd2WVVwMEVRaEtfM0tudlBkMGxURXhGbmFKaEFDbVNNc3dIZG5mU1BkWE5DUlpIbjU5enNKOUptNldBU2MtNkdlM0Y3YmVrblFBTEc0Y1p1QnhhZkE4cUlK",
+      "source": "Carbon Brief",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "Rising power consumption from electric vehicles and data centres is driving up UK electricity demand, highlighting the strain on national grids. This trend underscores the urgent need for robust grid flexibility measures and demand-side response strategies.",
+      "angle": "Surging EV and data centre loads make grid flexibility and dynamic load shifting critical for system stability."
+    },
+    {
+      "pillar": "Grid Flexibility",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Electric cars and air con push up Britain’s electricity demand",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdF9BbUZhMkQ1bW85TlpMS1ZLS09sY0ZFX2pCaHZSc0xnVEotSkY4NlY4M0ZLbkRHTVhBd09wajNIcW4zQW0xaHlRTXE2TU1oUWp4cFYwMmRZb1hreE1pS3Z2Mjc0MVBIWTZKTVhHb2NWMC1XQXdJcnVhbUdTa0VwRmZkSzM4SU5YMUNsNnlwY2VWOXYwcGFNOENGNWlFTk5YNlJnd2w5aDBQR1ltYmg4?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdF9BbUZhMkQ1bW85TlpMS1ZLS09sY0ZFX2pCaHZSc0xnVEotSkY4NlY4M0ZLbkRHTVhBd09wajNIcW4zQW0xaHlRTXE2TU1oUWp4cFYwMmRZb1hreE1pS3Z2Mjc0MVBIWTZKTVhHb2NWMC1XQXdJcnVhbUdTa0VwRmZkSzM4SU5YMUNsNnlwY2VWOXYwcGFNOENGNWlFTk5YNlJnd2w5aDBQR1ltYmg4",
+      "source": "The Times",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "Increased adoption of electric vehicles and cooling systems is driving record peaks in British electricity demand. Grid operators must implement advanced flexibility mechanisms to manage these localized and seasonal load spikes.",
+      "angle": "Growing summer and vehicle-charging loads validate the push toward smart charging and flexible grid operations."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "Retired mill worker Graham tracks energy use with smart meter and finds cheaper tariff",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXhTTEhNR1czSllfNnpYYldyTGo3Y2Z4Qkx5V3hnMy1kWUlnQ1dwYVhKOC1hMzlrcnItdE9rcDJKYW42b3N2XzFoeU5WRHl3TWcyNFJ5cVBEVEhKWWpraUdUVHgxM3pyX1NfQlVCZ1NqLVl4VGJkMzBpSE5Cd3NhM3MzQlg?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXhTTEhNR1czSllfNnpYYldyTGo3Y2Z4Qkx5V3hnMy1kWUlnQ1dwYVhKOC1hMzlrcnItdE9rcDJKYW42b3N2XzFoeU5WRHl3TWcyNFJ5cVBEVEhKWWpraUdUVHgxM3pyX1NfQlVCZ1NqLVl4VGJkMzBpSE5Cd3NhM3MzQlg",
+      "source": "The Sun",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "Consumer adoption of smart meters enables households to track usage and transition to dynamic, cheaper tariffs. This grassroots engagement demonstrates the value of smart metering infrastructure in shifting consumer demand.",
+      "angle": "Smart meter data empowers consumers to embrace time-of-use tariffs, validating demand-side flexibility concepts."
+    },
+    {
+      "pillar": "Market & Pilots",
+      "scope": "national",
+      "relevance_score": 4,
+      "title": "ScottishPower customers offered 40 hours of half-price electricity this January",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzJMeExhcGs2TnA2MEdEWVlQTXdKbTVFRTdTeEh0WVZrbk9IRTVLYzU5eElyc2Jkck9RaVI5Nk9UeDN0Um85cnVjY2ctekFpV0VTMWFud2lpMkxORk13UjFXUWNnUURsNzRDZlJWMzlPSFlpbXRQLWE5dzlUSkZhOFZCM21MTUVnanZ6N1A0bzBlZEtMaTNuMkpFUTkzcUE?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzJMeExhcGs2TnA2MEdEWVlQTXdKbTVFRTdTeEh0WVZrbk9IRTVLYzU5eElyc2Jkck9RaVI5Nk9UeDN0Um85cnVjY2ctekFpV0VTMWFud2lpMkxORk13UjFXUWNnUURsNzRDZlJWMzlPSFlpbXRQLWE5dzlUSkZhOFZCM21MTUVnanZ6N1A0bzBlZEtMaTNuMkpFUTkzcUE",
+      "source": "Glasgow Times",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "Utilities are using targeted promotional campaigns to incentivize customers to shift energy usage during specific windows. Such pilot offerings showcase how dynamic pricing can mitigate peak demand pressures.",
+      "angle": "Time-limited half-price electricity offers are effective commercial pilots for driving flexible consumer behavior."
+    },
+    {
+      "pillar": "EU Policy",
+      "scope": "eu_regional",
+      "relevance_score": 4,
+      "title": "SAS launches the PROMETHEUS project: artificial intelligence to accelerate the development of materials for the production of green hydrogen",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TT3YzbXNiY1RhUks4Y1JwNzNLdXppRU1fZl82UWZCbkdEMkhRRGNESlRYY3dEc1RQREcyNEVVTE9ENFJubDQzdWdlbGYtZFRBaWlkY2lPNk5ZNXFFdzhFb1U0MmdNX24tMEd3Z0FOYVJDUFI3cFBwNWY3WFc?oc=5",
+      "norm_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TT3YzbXNiY1RhUks4Y1JwNzNLdXppRU1fZl82UWZCbkdEMkhRRGNESlRYY3dEc1RQREcyNEVVTE9ENFJubDQzdWdlbGYtZFRBaWlkY2lPNk5ZNXFFdzhFb1U0MmdNX24tMEd3Z0FOYVJDUFI3cFBwNWY3WFc",
+      "source": "Slovenská akadémia vied",
+      "date": "2027-01-01",
+      "published_date": "2027-01-01",
+      "summary": "The PROMETHEUS project integrates artificial intelligence to fast-track material science for green hydrogen generation. This initiative aligns with broader European technological sovereignty and clean energy deployment goals.",
+      "angle": "AI-driven material discovery projects highlight the intersection of digital innovation and EU clean energy policy."
+    }
+  ],
   "2026-12-31": [
     {
       "pillar": "Interoperability",
